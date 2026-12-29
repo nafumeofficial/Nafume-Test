@@ -265,7 +265,7 @@
         productId: p.id, name: p.displayName || p.name, sku: p.sku || p.id,
         inventoryQuantity: rec.inventoryQuantity, stockStatus: rec.stockStatus,
         lowStockThreshold: rec.lowStockThreshold, allowBackorder: !!rec.allowBackorder,
-        price: p.price || prices.sell, mrp: prices.mrp,
+        price: p.price || prices.sell, mrp: p.mrp || prices.mrp,
         lowStock: rec.stockStatus === "low_stock" || rec.stockStatus === "out_of_stock"
       };
     });

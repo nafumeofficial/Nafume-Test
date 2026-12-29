@@ -103,6 +103,14 @@
 
   /* ── markup ───────────────────────────────────────────────────────────── */
 
+  /* The popup brings its own styles: not every page that shows it loads launch.css. */
+  (function loadStyles() {
+    var link = document.createElement("link");
+    link.rel = "stylesheet";
+    link.href = "/css/lead-popup.css";
+    document.head.appendChild(link);
+  })();
+
   function buildDialog() {
     var wrap = document.createElement("div");
     wrap.className = "nf-lead-popup";

@@ -111,9 +111,6 @@
   <url><loc>https://www.nafume.com/pages/collections/build-your-own-box</loc><lastmod>2026-06-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 
   <!-- Collection SEO landing pages -->
-  <url><loc>https://www.nafume.com/pages/collections/perfumes-for-men</loc><lastmod>2026-06-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.nafume.com/pages/collections/perfumes-for-women</loc><lastmod>2026-06-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.nafume.com/pages/collections/unisex-perfumes</loc><lastmod>2026-06-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.nafume.com/pages/collections/office-everyday-perfumes</loc><lastmod>2026-06-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.nafume.com/pages/collections/date-night-perfumes</loc><lastmod>2026-06-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.nafume.com/pages/collections/fresh-aquatic-perfumes</loc><lastmod>2026-06-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -165,4 +162,24 @@
   <url><loc>https://www.nafume.com/pages/products/signature</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.nafume.com/pages/products/forest</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.nafume.com/pages/products/honey-oud</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.nafume.com/pages/shop-by/occasion</loc></url>
+  <url><loc>https://www.nafume.com/pages/shop-by/occasion-daily-wear</loc></url>
+  <url><loc>https://www.nafume.com/pages/shop-by/occasion-office</loc></url>
+  <url><loc>https://www.nafume.com/pages/shop-by/occasion-date-night</loc></url>
+  <url><loc>https://www.nafume.com/pages/shop-by/occasion-party</loc></url>
+  <url><loc>https://www.nafume.com/pages/shop-by/occasion-wedding</loc></url>
+  <url><loc>https://www.nafume.com/pages/shop-by/occasion-travel</loc></url>
+  <url><loc>https://www.nafume.com/pages/shop-by/personality</loc></url>
+  <url><loc>https://www.nafume.com/pages/shop-by/personality-sophisticated</loc></url>
+  <url><loc>https://www.nafume.com/pages/shop-by/personality-bold</loc></url>
+  <url><loc>https://www.nafume.com/pages/shop-by/personality-romantic</loc></url>
+  <url><loc>https://www.nafume.com/pages/shop-by/personality-mysterious</loc></url>
+  <url><loc>https://www.nafume.com/pages/shop-by/personality-energetic</loc></url>
+  <url><loc>https://www.nafume.com/pages/shop-by/personality-warm</loc></url>
+  <url><loc>https://www.nafume.com/pages/shop-by/notes</loc></url>
+  <url><loc>https://www.nafume.com/pages/shop-by/notes-fresh-aquatic</loc></url>
+  <url><loc>https://www.nafume.com/pages/shop-by/notes-woody-aromatic</loc></url>
+  <url><loc>https://www.nafume.com/pages/shop-by/notes-oud-oriental</loc></url>
+  <url><loc>https://www.nafume.com/pages/shop-by/notes-gourmand-amber</loc></url>
+  <url><loc>https://www.nafume.com/pages/shop-by/notes-floral-fruity</loc></url>
 </urlset>

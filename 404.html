@@ -12,7 +12,7 @@
     <!-- Icons -->
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
     <!-- Central Styles -->
-    <link href="css/style.css" rel="stylesheet"/>
+    <link href="/css/style.css" rel="stylesheet"/>
     <script id="tailwind-config">
         /* Guarded: the Tailwind CDN is a third party. If it fails to load,
          `tailwind` is undefined and this block threw an uncaught
@@ -63,7 +63,7 @@
 
     <!-- 2. ANNOUNCEMENT BAR -->
     <div class="nf-ann">
-      <div class="nf-ann-track">SUMMER SALE &nbsp;•&nbsp; &#8377;799 EACH &nbsp;•&nbsp; FREE SHIPPING ABOVE &#8377;999 &nbsp;•&nbsp; SECURE ONLINE PAYMENT &amp; COD &nbsp;•&nbsp; FOLLOW NAFUME ON INSTAGRAM &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;SUMMER SALE &nbsp;•&nbsp; &#8377;799 EACH &nbsp;•&nbsp; FREE SHIPPING ABOVE &#8377;999 &nbsp;•&nbsp; SECURE ONLINE PAYMENT &amp; COD &nbsp;•&nbsp; FOLLOW NAFUME ON INSTAGRAM &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+      <div class="nf-ann-track">Free shipping above &#8377;999&nbsp;&nbsp;&middot;&nbsp;&nbsp;Any 3 perfumes for &#8377;2,199</div>
     </div>
 
     <!-- 3. HEADER (logo row + nav row) -->
@@ -80,7 +80,7 @@
         </div>
         <a href="/" class="nf-logo">NAFUME</a>
         <div class="nf-header-right">
-          <a href="pages/account/account" class="nf-icon-btn nf-account-btn" aria-label="Account">
+          <a href="/pages/account/account" class="nf-icon-btn nf-account-btn" aria-label="Account">
             <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.582-7 8-7s8 3 8 7"/></svg>
           </a>
           <button class="nf-icon-btn" onclick="toggleCart()" aria-label="View cart">
@@ -92,12 +92,18 @@
       <!-- Nav Row -->
       <nav class="nf-nav-row" aria-label="Main navigation">
         <a href="/" class="nf-nav-link">HOME</a>
-        <a href="pages/collections/shop" class="nf-nav-link">NEW LAUNCHES</a>
-        <a href="pages/products/seduction" class="nf-nav-link">SEDUCTION</a>
-        <a href="pages/products/dark-oud" class="nf-nav-link">DARK OUD</a>
-        <a href="pages/products/red-spirit" class="nf-nav-link">RED SPIRIT</a>
-        <a href="pages/products/aqua-manthan" class="nf-nav-link">AQUA MANTHAN</a>
-        <a href="pages/products/all-day-misfit" class="nf-nav-link">ALL DAY</a>
+        <a href="/#best-sellers" class="nf-nav-link">BEST SELLERS</a>
+        <a href="/#new-launches" class="nf-nav-link">NEW LAUNCHES</a>
+        <div class="nf-drop">
+          <button type="button" class="nf-nav-link" aria-haspopup="true">SHOP BY &#9662;</button>
+          <div class="nf-drop-menu">
+            <a href="/pages/shop-by/notes.html">Shop by Notes</a>
+            <a href="/pages/shop-by/occasion.html">Shop by Occasion</a>
+            <a href="/pages/shop-by/personality.html">Shop by Personality</a>
+          </div>
+        </div>
+        <a href="/pages/collections/collections.html" class="nf-nav-link" data-collection-nav="1">COLLECTIONS</a>
+        <a href="/pages/collections/gifting.html" class="nf-nav-link" data-collection-nav="1">GIFTING</a>
         <a href="https://www.instagram.com/nafume.official?igsh=djk0OHY0dnlmeXJ5" target="_blank" rel="noopener noreferrer" class="nf-nav-link">INSTAGRAM</a>
       </nav>
     </header>
@@ -112,13 +118,14 @@
       </div>
       <nav class="nf-drawer-nav">
         <a href="/" class="nf-drawer-link">Home</a>
-        <a href="pages/collections/shop" class="nf-drawer-link">New Launches</a>
-        <a href="pages/products/seduction" class="nf-drawer-link">Seduction</a>
-        <a href="pages/products/dark-oud" class="nf-drawer-link">Dark Oud</a>
-        <a href="pages/products/red-spirit" class="nf-drawer-link">Red Spirit</a>
-        <a href="pages/products/aqua-manthan" class="nf-drawer-link">Aqua Manthan</a>
-        <a href="pages/products/all-day-misfit" class="nf-drawer-link">All Day</a>
-        <a href="https://www.instagram.com/nafume.official?igsh=djk0OHY0dnlmeXJ5" target="_blank" rel="noopener noreferrer" class="nf-drawer-link">Instagram &#8599;</a>
+        <a href="/#best-sellers" class="nf-drawer-link">Best Sellers</a>
+        <a href="/#new-launches" class="nf-drawer-link">New Launches</a>
+        <a href="/pages/shop-by/notes.html" class="nf-drawer-link">Shop by Notes</a>
+        <a href="/pages/shop-by/occasion.html" class="nf-drawer-link">Shop by Occasion</a>
+        <a href="/pages/shop-by/personality.html" class="nf-drawer-link">Shop by Personality</a>
+        <a href="/pages/collections/collections.html" class="nf-drawer-link" data-collection-nav="1">Collections</a>
+        <a href="/pages/collections/gifting.html" class="nf-drawer-link" data-collection-nav="1">Gifting</a>
+        <a href="https://www.instagram.com/nafume.official?igsh=djk0OHY0dnlmeXJ5" target="_blank" rel="noopener noreferrer" class="nf-drawer-link">Instagram ↗</a>
       </nav>
     </div>
     <!-- 5. SEARCH DRAWER -->
@@ -164,7 +171,7 @@
                 <a href="/" class="flex-grow inline-flex justify-center items-center px-6 py-4 bg-primary text-white text-label-sm font-semibold uppercase tracking-widest hover:scale-[1.02] hover:bg-[#222] transition-all">
                     Return to Home
                 </a>
-                <a href="pages/collections/shop" class="flex-grow inline-flex justify-center items-center px-6 py-4 bg-transparent border border-primary text-primary text-label-sm font-semibold uppercase tracking-widest hover:bg-primary hover:text-white transition-all">
+                <a href="/pages/collections/shop" class="flex-grow inline-flex justify-center items-center px-6 py-4 bg-transparent border border-primary text-primary text-label-sm font-semibold uppercase tracking-widest hover:bg-primary hover:text-white transition-all">
                     Browse All Perfumes
                 </a>
             </div>
@@ -176,8 +183,8 @@
     <div id="global-footer"></div>
 
     <!-- GLOBAL SCRIPTS -->
-    <script src="js/state.js"></script>
-    <script src="js/app.js"></script>
-    <script src="js/launch.js"></script>
+    <script src="/js/state.js"></script>
+    <script src="/js/app.js"></script>
+    <script src="/js/launch.js"></script>
 </body>
 </html>

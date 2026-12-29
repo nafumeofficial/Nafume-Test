@@ -24,7 +24,7 @@ const NAFUME_PRODUCTS = [
         heartNotes: "Bulgarian Rose, Jasmine, Tuberose",
         baseNotes: "Warm Amber, Sandalwood, Musk",
         price50ml: 799,
-        mrp50ml: 1499,
+        mrp50ml: 1299,
         image: "/assets/images/products/seduction/01.jpg",
         howToUse: "Apply to pulse points — wrists, neck, and behind ears. Best applied right after showering on warm skin for maximum longevity.",
         ingredients: "Premium fragrance oils in a smooth alcohol base. Phthalate-free, triclosan-free, and never tested on animals."
@@ -40,7 +40,7 @@ const NAFUME_PRODUCTS = [
         heartNotes: "Aged Oud, Dark Leather, Rose Absolute",
         baseNotes: "Amber, Frankincense, Patchouli, Vetiver",
         price50ml: 799,
-        mrp50ml: 1499,
+        mrp50ml: 1299,
         image: "/assets/images/products/dark-oud/01.jpg",
         howToUse: "2–3 sprays is all you need. Apply to chest and wrists. The concentration is powerful — less is more.",
         ingredients: "Premium fragrance oils in a smooth alcohol base. Phthalate-free, triclosan-free, and never tested on animals."
@@ -56,7 +56,7 @@ const NAFUME_PRODUCTS = [
         heartNotes: "Cedarwood, Vetiver, Bulgarian Rose",
         baseNotes: "Tonka Bean, Dark Musk, Vanilla",
         price50ml: 799,
-        mrp50ml: 1499,
+        mrp50ml: 1299,
         image: "/assets/images/products/red-spirit/01.jpg",
         howToUse: "Spray 2–3 times on the chest and wrists. The warmth of your pulse points amplifies the spice notes beautifully throughout the day.",
         ingredients: "Premium fragrance oils in a smooth alcohol base. Phthalate-free, triclosan-free, and never tested on animals."
@@ -72,7 +72,7 @@ const NAFUME_PRODUCTS = [
         heartNotes: "Marine Accord, Green Tea, White Jasmine",
         baseNotes: "Cedarwood, Ambergris, Clean Musk",
         price50ml: 799,
-        mrp50ml: 1499,
+        mrp50ml: 1299,
         image: "/assets/images/products/aqua-manthan/01.jpg",
         howToUse: "Spray generously on chest and neck after a shower. The marine accord blooms even more refreshingly in heat.",
         ingredients: "Premium fragrance oils in a smooth alcohol base. Phthalate-free, triclosan-free, and never tested on animals."
@@ -88,7 +88,7 @@ const NAFUME_PRODUCTS = [
         heartNotes: "Tobacco Leaf, Bourbon Vanilla, Caramel",
         baseNotes: "Sandalwood, Patchouli, Warm Musk",
         price50ml: 799,
-        mrp50ml: 1499,
+        mrp50ml: 1299,
         image: "/assets/images/products/all-day-misfit/01.jpg",
         howToUse: "Apply on pulse points and the back of the neck. The gourmand notes develop beautifully over time — let it breathe and evolve on your skin.",
         ingredients: "Premium fragrance oils in a smooth alcohol base. Phthalate-free, triclosan-free, and never tested on animals."

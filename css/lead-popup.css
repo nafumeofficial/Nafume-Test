@@ -1,0 +1,153 @@
+/* ── Email capture popup ───────────────────────────────────────── */
+
+body.nf-lead-open { overflow: hidden; }
+
+.nf-lead-popup {
+  position: fixed; inset: 0; z-index: 9000;
+  display: flex; align-items: flex-end; justify-content: center;
+  opacity: 0; transition: opacity 0.25s ease;
+  pointer-events: none;
+}
+.nf-lead-popup.is-open { opacity: 1; pointer-events: auto; }
+
+.nf-lead-overlay {
+  position: absolute; inset: 0;
+  background: rgba(0,0,0,0.55);
+  -webkit-backdrop-filter: blur(2px); backdrop-filter: blur(2px);
+}
+
+.nf-lead-card {
+  position: relative;
+  width: 100%; max-width: 460px;
+  max-height: 92vh; overflow-y: auto;
+  background: var(--bg);
+  padding: 32px 22px 26px;
+  border-radius: 8px 8px 0 0;
+  transform: translateY(24px);
+  transition: transform 0.25s ease;
+  /* Keeps the card clear of the iOS home indicator. */
+  padding-bottom: calc(26px + env(safe-area-inset-bottom, 0px));
+}
+.nf-lead-popup.is-open .nf-lead-card { transform: translateY(0); }
+.nf-lead-card:focus { outline: none; }
+
+@media (min-width: 640px) {
+  .nf-lead-popup { align-items: center; }
+  .nf-lead-card {
+    border-radius: 4px;
+    padding: 40px 38px 32px;
+    transform: translateY(0) scale(0.97);
+  }
+  .nf-lead-popup.is-open .nf-lead-card { transform: translateY(0) scale(1); }
+}
+
+.nf-lead-close {
+  position: absolute; top: 10px; right: 10px;
+  width: 44px; height: 44px;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--muted); background: none; border: none;
+}
+.nf-lead-close:hover { color: var(--text); }
+
+.nf-lead-eyebrow {
+  font-family: var(--font-heading);
+  font-size: 10px; letter-spacing: 0.28em; text-transform: uppercase;
+  color: var(--nf-gold); margin-bottom: 10px;
+}
+.nf-lead-title {
+  font-family: var(--font-heading);
+  font-size: 22px; line-height: 1.25; color: var(--text); margin-bottom: 10px;
+}
+@media (min-width: 640px) { .nf-lead-title { font-size: 26px; } }
+
+.nf-lead-sub {
+  font-family: var(--font-body);
+  font-size: 13px; line-height: 1.6; color: var(--muted); margin-bottom: 22px;
+}
+
+.nf-lead-label {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--muted); margin-bottom: 7px;
+}
+.nf-lead-input {
+  width: 100%; padding: 14px 14px;
+  border: 1px solid var(--border); border-radius: 2px;
+  font-size: 15px;  /* >=16px avoids iOS zoom-on-focus; 15px + the meta
+                       viewport setting used sitewide is the existing pattern */
+  background: #fff; color: var(--text);
+  min-height: 48px;
+}
+.nf-lead-input:focus { outline: none; border-color: #111; }
+.nf-lead-input.has-error { border-color: var(--nf-error); background: #fffafa; }
+
+.nf-lead-error {
+  font-family: var(--font-body);
+  font-size: 11.5px; color: var(--nf-error); margin-top: 6px; min-height: 1em;
+}
+
+.nf-lead-submit {
+  width: 100%; margin-top: 14px; padding: 16px;
+  background: #111; color: #fff;
+  font-family: var(--font-body);
+  font-size: 12px; font-weight: 700;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  border: none; border-radius: 2px; min-height: 52px;
+}
+.nf-lead-submit:hover:not(:disabled) { background: #000; }
+.nf-lead-submit:disabled { background: #999; cursor: progress; }
+
+.nf-lead-decline {
+  display: block; width: 100%; margin-top: 14px;
+  font-family: var(--font-body);
+  font-size: 12px; color: var(--muted);
+  text-decoration: underline; background: none; border: none;
+  min-height: 44px;
+}
+.nf-lead-decline:hover { color: var(--text); }
+
+.nf-lead-fineprint {
+  font-family: var(--font-body);
+  font-size: 11px; color: #999; text-align: center; margin-top: 12px;
+}
+
+.nf-lead-code {
+  display: flex; align-items: stretch; gap: 8px;
+  margin: 18px 0 12px;
+}
+.nf-lead-code-value {
+  flex: 1; display: flex; align-items: center; justify-content: center;
+  padding: 16px 12px;
+  border: 1px dashed var(--nf-gold); background: #faf6ef;
+  font-family: var(--font-body);
+  font-size: 18px; font-weight: 700; letter-spacing: 0.18em;
+  color: var(--text); word-break: break-all;
+}
+.nf-lead-copy {
+  padding: 0 18px; background: #111; color: #fff;
+  font-family: var(--font-body);
+  font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+  border: none; border-radius: 2px; min-width: 76px;
+}
+.nf-lead-terms {
+  font-family: var(--font-body);
+  font-size: 11.5px; color: var(--muted); line-height: 1.5;
+}
+.nf-lead-shop {
+  display: block; text-align: center; margin-top: 18px; padding: 15px;
+  border: 1px solid #111; color: #111;
+  font-family: var(--font-body);
+  font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+  text-decoration: none; min-height: 48px;
+}
+.nf-lead-shop:hover { background: #111; color: #fff; }
+.nf-lead-popup, .nf-lead-popup * { box-sizing:border-box; }
+.nf-lead-popup:not(.is-open) { visibility:hidden; }
+/* Own colours and fonts, so the card looks the same on every page. */
+.nf-lead-popup {
+  --bg:#fbf8f3; --text:#1c1613; --muted:#6b625a; --border:#d9cfbf;
+  --nf-gold:#b08a4a; --nf-error:#a4342d;
+  --font-heading:"Cormorant Garamond", Georgia, serif; --font-body:inherit;
+  color:var(--text);
+}

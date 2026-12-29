@@ -61,7 +61,7 @@ const LAUNCH_CONFIG = {
   mrp:                   1499,
   sellingPrice:          799,
   discountLabel:         "38% OFF",
-  saleLabel:             "Summer Sale",
+  saleLabel:             "Launch Offer",
   freeShippingThreshold: 999,
   shippingCost:          99,
   shippingNote:          "Free shipping above ₹999"
@@ -70,11 +70,13 @@ window.LAUNCH_CONFIG = LAUNCH_CONFIG;
 
 // A product may carry its own selling price; otherwise the flat price applies.
 function priceOf(p) { return (p && p.price) || LAUNCH_CONFIG.sellingPrice; }
+function mrpOf(p) { return (p && p.mrp) || LAUNCH_CONFIG.mrp; }
 
 // ─── Product catalogue ────────────────────────────────────────────
 const LAUNCH_PRODUCTS = [
   {
     id:          "seduction",
+    mrp:         1299,
     slug: "/pages/products/seduction.html",
     name:        "Seduction",
     displayName: "SEDUCTION 50ML",
@@ -130,6 +132,7 @@ const LAUNCH_PRODUCTS = [
   },
   {
     id:          "dark-oud",
+    mrp:         1299,
     slug: "/pages/products/dark-oud.html",
     name:        "Dark Oud",
     displayName: "DARK OUD 50ML",
@@ -181,6 +184,7 @@ const LAUNCH_PRODUCTS = [
   },
   {
     id:          "red-spirit",
+    mrp:         1299,
     slug: "/pages/products/red-spirit.html",
     name:        "Red Spirit",
     displayName: "RED SPIRIT 50ML",
@@ -231,6 +235,7 @@ const LAUNCH_PRODUCTS = [
   },
   {
     id:          "aqua-manthan",
+    mrp:         1299,
     slug: "/pages/products/aqua-manthan.html",
     name:        "Aqua Manthan",
     displayName: "AQUA MANTHAN 50ML",
@@ -281,6 +286,7 @@ const LAUNCH_PRODUCTS = [
   },
   {
     id:          "all-day-misfit",
+    mrp:         1299,
     slug: "/pages/products/all-day-misfit.html",
     name:        "All Day",
     displayName: "ALL DAY 50ML",
@@ -1288,6 +1294,11 @@ const LAUNCH_PRODUCTS = [
   }
 ];
 window.LAUNCH_PRODUCTS = LAUNCH_PRODUCTS;
+/* The "% OFF" label always matches the price and MRP shown beside it. */
+Object.keys(LAUNCH_PRODUCTS).forEach(function (id) {
+  var p = LAUNCH_PRODUCTS[id];
+  p.discountLabel = Math.round((1 - priceOf(p) / mrpOf(p)) * 100) + "% OFF";
+});
 
 // ─── Cart storage  (isolated key — does not touch main website cart) ─
 let launchCart = [];
@@ -1655,7 +1666,7 @@ function renderLaunchGrid(containerId, products, context) {
         cardRatingHtml(p.id) +
         '<div class="prod-card-price">' +
           '<span class="price-sell">&#8377;' + priceOf(p).toLocaleString("en-IN") + '</span>' +
-          '<span class="price-mrp">MRP &#8377;' + LAUNCH_CONFIG.mrp.toLocaleString("en-IN") + '</span>' +
+          '<span class="price-mrp">MRP &#8377;' + mrpOf(p).toLocaleString("en-IN") + '</span>' +
         '</div>' +
         '<button class="prod-card-atc" id="atc-' + p.id + '" onclick="handleGridAdd(\'' + p.id + '\',this)">' +
           'Add to Cart' +
@@ -1700,21 +1711,23 @@ function initProductPage(productId) {
   var galleryImgs = (p.gallery && p.gallery.length) ? p.gallery : [p.image];
   var galleryAltList = (p.galleryAlt && p.galleryAlt.length) ? p.galleryAlt : null;
 
-  var galleryHtml = '<div class="product-gallery">' +
-    galleryImgs.map(function(src, idx) {
-      var isLast = idx === galleryImgs.length - 1;
-      var isFull = isLast && (galleryImgs.length % 2 === 1);
-      var altText = galleryAltList && galleryAltList[idx] ? galleryAltList[idx] : 'NAFUME ' + p.name + ' perfume';
-      return '<div class="product-gallery-item' + (isFull ? ' product-gallery-full' : '') + '">' +
-        '<img src="' + src + '" alt="' + altText + '"' +
-        ' class="product-gallery-img"' +
-        ' loading="' + (idx === 0 ? 'eager' : 'lazy') + '"' +
-        (idx === 0 ? ' fetchpriority="high"' : '') +
-        ' decoding="async"' +
-        ' width="1500" height="1500"' +
-      '>' +
-      '</div>';
-    }).join('') +
+  // One large swipeable image with thumbnails underneath.
+  var altOf = function (i) { return galleryAltList && galleryAltList[i] ? galleryAltList[i] : 'NAFUME ' + p.name + ' perfume'; };
+  var galleryHtml = '<div class="pg">' +
+    '<div class="pg-stage">' +
+      '<div class="pg-track" id="pg-track">' +
+        galleryImgs.map(function (src, i) {
+          return '<div class="pg-slide"><img src="' + src + '" alt="' + altOf(i) + '" loading="' + (i === 0 ? 'eager' : 'lazy') + '" decoding="async" width="1500" height="1500"></div>';
+        }).join('') +
+      '</div>' +
+      '<button type="button" class="pg-arrow pg-prev" aria-label="Previous image" onclick="pgStep(-1)">&#8249;</button>' +
+      '<button type="button" class="pg-arrow pg-next" aria-label="Next image" onclick="pgStep(1)">&#8250;</button>' +
+    '</div>' +
+    '<div class="pg-thumbs">' +
+      galleryImgs.map(function (src, i) {
+        return '<button type="button" class="pg-thumb' + (i === 0 ? ' active' : '') + '" aria-label="Show image ' + (i + 1) + '" onclick="pgShow(' + i + ')"><img src="' + src + '" alt="" loading="lazy"></button>';
+      }).join('') +
+    '</div>' +
   '</div>';
 
   // Accordion data
@@ -1774,7 +1787,7 @@ function initProductPage(productId) {
       body: '<div class="acc-legal-grid">' +
           '<div class="acc-legal-row"><span class="acc-legal-label">Product Type</span><span class="acc-legal-val">Perfume</span></div>' +
           '<div class="acc-legal-row"><span class="acc-legal-label">Net Quantity</span><span class="acc-legal-val">50 ml</span></div>' +
-          '<div class="acc-legal-row"><span class="acc-legal-label">MRP (Incl. taxes)</span><span class="acc-legal-val">₹' + LAUNCH_CONFIG.mrp + '</span></div>' +
+          '<div class="acc-legal-row"><span class="acc-legal-label">MRP (Incl. taxes)</span><span class="acc-legal-val">₹' + mrpOf(p) + '</span></div>' +
           '<div class="acc-legal-row"><span class="acc-legal-label">Country of Origin</span><span class="acc-legal-val">India</span></div>' +
           '<div class="acc-legal-row"><span class="acc-legal-label">Manufacturer / Marketer</span><span class="acc-legal-val">NAFUME Artisan Luxe, Ashok Vihar, Delhi, India</span></div>' +
           '<div class="acc-legal-row"><span class="acc-legal-label">Customer Care</span><span class="acc-legal-val">nafume.official@gmail.com</span></div>' +
@@ -1811,7 +1824,7 @@ function initProductPage(productId) {
   // Price values
   var curr    = LAUNCH_CONFIG.currency;
   var sellStr = priceOf(p).toLocaleString('en-IN');
-  var mrpStr  = LAUNCH_CONFIG.mrp.toLocaleString('en-IN');
+  var mrpStr  = mrpOf(p).toLocaleString('en-IN');
 
   // ── Enhanced PDP (Fraganote-style) — applies to ALL products ───────────────
   // Reusable layout: every product page gets the eyebrow, gender badge, rating
@@ -1927,6 +1940,19 @@ function initProductPage(productId) {
       '<div class="pdp-info-col">' + panelHtml + '</div>' +
     '</div>';
 
+  // Gallery: thumbnails, arrows and swipe all stay in step.
+  var track = document.getElementById("pg-track");
+  var pgIndex = function () { return Math.round(track.scrollLeft / (track.clientWidth || 1)); };
+  window.pgShow = function (i) {
+    var n = track.children.length;
+    track.scrollTo({ left: ((i + n) % n) * track.clientWidth, behavior: "smooth" });
+  };
+  window.pgStep = function (d) { window.pgShow(pgIndex() + d); };
+  track.addEventListener("scroll", function () {
+    var at = pgIndex();
+    rootEl.querySelectorAll(".pg-thumb").forEach(function (t, i) { t.classList.toggle("active", i === at); });
+  }, { passive: true });
+
   // Qty / ATC handlers. Both the panel and the (enhanced) sticky bottom bar
   // share window._pdpQty, so their quantity displays and buttons stay in sync.
   window._pdpQty = 1;
@@ -2008,7 +2034,7 @@ function initProductPage(productId) {
                 cardRatingHtml(op.id) +
                 '<div class="prod-card-price">' +
                   '<span class="price-sell">₹' + priceOf(op) + '</span>' +
-                  '<span class="price-mrp">MRP ₹' + LAUNCH_CONFIG.mrp + '</span>' +
+                  '<span class="price-mrp">MRP ₹' + mrpOf(op) + '</span>' +
                 '</div>' +
                 '<button class="prod-card-atc" onclick="handleGridAdd(\'' + op.id + '\',this)">Add to Cart</button>' +
               '</div>' +
@@ -2052,7 +2078,7 @@ function buildPdpBuyBar(p) {
 
   var curr = LAUNCH_CONFIG.currency;
   var sell = priceOf(p).toLocaleString("en-IN");
-  var mrp  = LAUNCH_CONFIG.mrp.toLocaleString("en-IN");
+  var mrp  = mrpOf(p).toLocaleString("en-IN");
 
   var bar = document.createElement("div");
   bar.className = "pdp-buy-bar";
@@ -2167,8 +2193,8 @@ function renderProductPairings(p) {
         '<a href="' + op.slug + '" class="prod-card-name">' + op.displayName + '</a>' +
         '<p class="prod-card-family">' + op.family + '</p>' +
         '<div class="prod-card-price">' +
-          '<span class="price-sell">' + curr + priceOf(p).toLocaleString("en-IN") + '</span>' +
-          '<span class="price-mrp">MRP ' + curr + LAUNCH_CONFIG.mrp.toLocaleString("en-IN") + '</span>' +
+          '<span class="price-sell">' + curr + priceOf(op).toLocaleString("en-IN") + '</span>' +
+          '<span class="price-mrp">MRP ' + curr + mrpOf(op).toLocaleString("en-IN") + '</span>' +
         '</div>' +
         '<div class="pairing-actions">' +
           '<button class="prod-card-atc" onclick="handleUpsellAdd(\'' + op.id + '\',this)">Add to Cart</button>' +
@@ -2226,64 +2252,50 @@ function renderProductSeoSections(p) {
   var existing = document.getElementById("pdp-seo");
   if (existing) existing.parentNode.removeChild(existing);
 
-  var bestFor = (p.occasions || []).map(function (o) { return '<span class="acc-tag">' + o + '</span>'; }).join('');
-  var moods   = (p.feelings  || []).map(function (f) { return '<span class="acc-tag">' + f + '</span>'; }).join('');
-  var giftLine = p.isGiftable
-    ? '<li>Comes in premium packaging — a thoughtful gift for birthdays, anniversaries and special occasions.</li>' : '';
+  // Notes and the story already sit beside the buy button, so this part does not repeat them.
+  var tones = {"all-day-misfit": "#393013", "aqua-manthan": "#211e2d", "black-orchid": "#262526", "cafe-date": "#391c13", "dark-fantasy": "#262626", "dark-oud": "#262526", "elite": "#1d242e", "forest": "#2c2f1c", "fresh": "#1a2c31", "honey-oud": "#382413", "lavender-oud": "#2b1833", "nafume-blue": "#132739", "red-spirit": "#391315", "seduction": "#35171c", "signature": "#132939", "spicy-oud": "#262526", "vanilla-vibe": "#352617"};
+  var id = p.id;
+  var folder = String(p.image || "").split("/").slice(-2)[0];
+  var gallery = p.gallery || [p.image];
+  var photo = (p.mrp === 1299 && gallery[2]) ? gallery[2] : gallery[0];
+  var row = function (label, value) {
+    return value ? '<div class="pf-row"><dt>' + label + '</dt><dd>' + value + '</dd></div>' : '';
+  };
 
-  var faqHtml = buildProductFaqs(p).map(function (f) {
-    return '<div class="pdp-seo-faq-item">' +
-      '<p class="pdp-seo-faq-q">' + f.q + '</p>' +
-      '<p class="pdp-seo-faq-a">' + f.a + '</p>' +
-    '</div>';
-  }).join('');
+  // The page's written questions are the source; show them once, here.
+  var faqs = [];
+  var written = document.querySelector('section[aria-label^="Frequently asked questions about"]');
+  if (written) {
+    Array.prototype.forEach.call(written.querySelectorAll("h3"), function (h) {
+      var a = h.nextElementSibling;
+      if (a) faqs.push({ q: h.textContent, a: a.innerHTML });
+    });
+    if (faqs.length) written.parentNode.removeChild(written);
+  }
+  if (!faqs.length) faqs = buildProductFaqs(p);
 
   var section = document.createElement("section");
   section.id = "pdp-seo";
-  section.className = "pdp-seo-section";
   section.innerHTML =
-    '<div class="pdp-seo-wrap">' +
-      // A. Description depth
-      '<div class="pdp-seo-block">' +
-        '<h2 class="pdp-seo-title">About ' + p.name + '</h2>' +
-        '<p class="pdp-seo-text">' + (p.description || '') + '</p>' +
-        '<p class="pdp-seo-text">' + (p.whyLove || '') + '</p>' +
-        '<ul class="pdp-seo-list">' +
-          '<li>Scent family: <strong>' + (p.family || 'Perfume') + '</strong></li>' +
-          '<li>Notes: ' + (p.topNotes || '') + ' · ' + (p.heartNotes || '') + ' · ' + (p.baseNotes || '') + '</li>' +
-          '<li>Highly concentrated · 50ml · noticeable without being overwhelming</li>' +
-          giftLine +
-        '</ul>' +
+    '<div class="pf" style="background:' + (tones[folder] || tones[id] || "#1c1613") + '">' +
+      '<div class="pf-photo"><img src="' + photo + '" alt="' + p.name + ' by NAFUME" loading="lazy"></div>' +
+      '<div class="pf-text">' +
+        '<h2 class="pf-head">' + (p.feelings || [p.name]).map(function (f) { return '<span>' + f + '.</span>'; }).join('') + '</h2>' +
+        '<dl class="pf-list">' +
+          row("Wear it for", (p.occasions || []).join(", ")) +
+          row("Scent family", String(p.family || "").replace(" | ", ", ")) +
+          row("How to apply", p.usage) +
+        '</dl>' +
       '</div>' +
-      // C. Best for
-      (bestFor || moods ?
-      '<div class="pdp-seo-block">' +
-        '<h2 class="pdp-seo-title">Best For</h2>' +
-        (bestFor ? '<div class="acc-tags">' + bestFor + '</div>' : '') +
-        (moods ? '<p class="acc-label-sm" style="margin-top:12px">The Mood</p><div class="acc-tags">' + moods + '</div>' : '') +
-      '</div>' : '') +
-      // B. How to wear
-      '<div class="pdp-seo-block">' +
-        '<h2 class="pdp-seo-title">How to Wear</h2>' +
-        '<ul class="pdp-seo-list">' +
-          '<li>Apply to pulse points — wrists, neck and behind the ears.</li>' +
-          '<li>Do not rub your wrists together; it can break down the scent.</li>' +
-          '<li>Spray after a shower or over a light moisturiser for longer wear.</li>' +
-          '<li>Store away from direct heat and sunlight to protect the fragrance.</li>' +
-        '</ul>' +
+    '</div>' +
+    '<div class="pq">' +
+      '<div class="pq-side">' +
+        '<h2>Questions about ' + p.name + '</h2>' +
+        '<p>Something else? <a href="/pages/support/contact.html">Write to us</a> or read <a href="/pages/support/faqs.html">all FAQs</a>.</p>' +
       '</div>' +
-      // D. FAQ
-      '<div class="pdp-seo-block">' +
-        '<h2 class="pdp-seo-title">Frequently Asked Questions</h2>' +
-        faqHtml +
-      '</div>' +
-      // Internal links
-      '<div class="pdp-seo-links">' +
-        '<a href="/pages/collections/collection.html?collection=' + (p.primaryCollection || 'best-sellers') + '">More like this</a>' +
-        '<a href="/pages/collections/shop.html">Shop all perfumes</a>' +
-        (p.isGiftable ? '<a href="/pages/collections/gifting.html">Gifting</a>' : '') +
-        '<a href="/pages/collections/collections.html">Explore Collections</a>' +
-      '</div>' +
+      '<div class="pq-list">' + faqs.map(function (f) {
+        return '<details><summary>' + f.q + '</summary><p>' + f.a + '</p></details>';
+      }).join('') + '</div>' +
     '</div>';
 
   anchor.parentNode.insertBefore(section, anchor);
@@ -2303,7 +2315,7 @@ function applyProductSeo(p) {
       image:       p.image,
       slug:        p.slug,
       price:       price,
-      mrp:         LAUNCH_CONFIG.mrp,
+      mrp:         mrpOf(p),
       stockStatus: "in_stock",
       isGiftable:  !!p.isGiftable
     };
@@ -3384,9 +3396,9 @@ function renderGlobalFooter() {
 
   function buildLogos(hidden) {
     var items = [
-      ['WhatsApp Order Confirmation', 'chat'],
+      ['Cash on Delivery Available', 'chat'],
       ['Free Shipping Above ₹999', 'local_shipping'],
-      ['Summer Sale from ₹799', 'sell'],
+      ['New Launches from ₹799', 'sell'],
       ['Secure Order Details', 'lock'],
       ['Premium Long-Lasting Perfume', 'water_drop'],
       ['Made for Indian Weather', 'wb_sunny'],
@@ -3443,14 +3455,13 @@ function renderGlobalFooter() {
     '      <li><strong>Designed for Indian Weather</strong><br>Heat and humidity can reduce fragrance performance. NAFUME perfumes are designed with Indian conditions in mind, helping the scent feel present, balanced, and wearable.</li>',
     '      <li><strong>Premium Notes and Smooth Blends</strong><br>Each fragrance is built around carefully selected notes, giving every perfume its own personality — from seductive fruity musk to bold oud, fresh aquatic energy, and modern spicy woods.</li>',
     '      <li><strong>Luxury Feel at Practical Pricing</strong><br>NAFUME makes premium perfume more accessible through thoughtful pricing, seasonal offers, and direct WhatsApp ordering.</li>',
-    '      <li><strong>Simple WhatsApp Order Experience</strong><br>Choose your fragrance, add it to cart, fill shipping details, and confirm your order directly on WhatsApp.</li>',
     '    </ul>',
     '    <h3 class="read-more-subheading">Explore Perfumes by Fragrance Family</h3>',
     '    <ul class="read-more-list">',
     '      <li><strong>Fresh and Aquatic Perfumes</strong><br>Clean, cooling, and energetic fragrances ideal for daily wear, office use, summer days, and travel.</li>',
     '      <li><strong>Woody and Oud Fragrances</strong><br>Deep, rich, and powerful scents designed for evenings, weddings, formal events, and statement moments.</li>',
     '      <li><strong>Fruity and Musky Perfumes</strong><br>Sweet, smooth, and confident fragrances that feel playful, attractive, and memorable.</li>',
-    '      <li><strong>Spicy and Modern Masculine Fragrances</strong><br>Bold and energetic blends made for daily wear, parties, night outs, and all-season confidence.</li>',
+    '      <li><strong>Spicy and Modern Fragrances</strong><br>Bold and energetic blends made for daily wear, parties, night outs, and all-season confidence.</li>',
     '      <li><strong>Unisex-Style Everyday Perfumes</strong><br>Versatile scent profiles that can suit different moods, personalities, and occasions.</li>',
     '    </ul>',
     '    <h3 class="read-more-subheading">What Makes NAFUME Different</h3>',
@@ -3477,32 +3488,14 @@ function renderGlobalFooter() {
     '      <a href="/pages/support/contact.html" class="footer-link">Contact Us</a>',
     '      <a href="mailto:nafume.official@gmail.com" class="footer-link">nafume.official@gmail.com</a>',
     '      <a href="/pages/brand/about.html" class="footer-link">About NAFUME</a>',
-    '      <h5 class="footer-title" style="margin-top:24px;">Fragrances</h5>',
-    '      <a href="/pages/products/seduction.html" class="footer-link">Seduction</a>',
-    '      <a href="/pages/products/dark-oud.html" class="footer-link">Dark Oud</a>',
-    '      <a href="/pages/products/red-spirit.html" class="footer-link">Red Spirit</a>',
-    '      <a href="/pages/products/aqua-manthan.html" class="footer-link">Aqua Manthan</a>',
-    '      <a href="/pages/products/all-day-misfit.html" class="footer-link">All Day</a>',
-    '      <a href="/pages/products/vanilla-vibe.html" class="footer-link">Vanilla Vibe</a>',
-    '      <a href="/pages/products/fresh.html" class="footer-link">Fresh</a>',
-    '      <a href="/pages/products/lavender-oud.html" class="footer-link">Lavender Oud</a>',
-    '      <a href="/pages/products/elite.html" class="footer-link">Elite</a>',
-    '      <a href="/pages/products/dark-fantasy.html" class="footer-link">Dark Fantasy</a>',
-    '      <a href="/pages/products/spicy-oud.html" class="footer-link">Spicy Oud</a>',
-    '      <a href="/pages/products/black-orchid.html" class="footer-link">Black Orchid</a>',
-    '      <a href="/pages/products/nafume-blue.html" class="footer-link">Blue</a>',
-    '      <a href="/pages/products/cafe-date.html" class="footer-link">Cafe Date</a>',
-    '      <a href="/pages/products/signature.html" class="footer-link">Signature</a>',
-    '      <a href="/pages/products/forest.html" class="footer-link">Forest</a>',
-    '      <a href="/pages/products/honey-oud.html" class="footer-link">Honey Oud</a>',
+    '      <a href="/pages/shop-by/occasion.html" class="footer-link">Shop by Occasion</a>',
+    '      <a href="/pages/shop-by/personality.html" class="footer-link">Shop by Personality</a>',
+    '      <a href="/pages/shop-by/notes.html" class="footer-link">Shop by Notes</a>',
     '    </div>',
     /* Column 2 — Shop by collection */
     '    <div class="footer-column">',
     '      <h5 class="footer-title">Shop</h5>',
     '      <a href="/pages/collections/shop.html" class="footer-link">Shop All Perfumes</a>',
-    '      <a href="/pages/collections/perfumes-for-men.html" class="footer-link">Perfumes for Men</a>',
-    '      <a href="/pages/collections/perfumes-for-women.html" class="footer-link">Perfumes for Women</a>',
-    '      <a href="/pages/collections/unisex-perfumes.html" class="footer-link">Unisex Perfumes</a>',
     '      <a href="/pages/collections/office-everyday-perfumes.html" class="footer-link">Office &amp; Everyday</a>',
     '      <a href="/pages/collections/date-night-perfumes.html" class="footer-link">Date Night Perfumes</a>',
     '      <a href="/pages/collections/fresh-aquatic-perfumes.html" class="footer-link">Fresh &amp; Aquatic</a>',
@@ -4126,4 +4119,21 @@ function initCheckoutAccountUI() {
   s.src = "/js/commerce/analytics.js";
   s.async = true;
   document.head.appendChild(s);
+})();
+
+/* Load the site search (see js/search.js). */
+(function () {
+  if (typeof document === "undefined" || !document.head) return;
+  var s = document.createElement("script");
+  s.src = "/js/search.js";
+  document.head.appendChild(s);
+})();
+
+/* Heading font used by the newer sections, on every page that loads this file. */
+(function () {
+  if (typeof document === "undefined" || !document.head) return;
+  var f = document.createElement("link");
+  f.rel = "stylesheet";
+  f.href = "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&display=swap";
+  document.head.appendChild(f);
 })();

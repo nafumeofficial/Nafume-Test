@@ -43,7 +43,7 @@
     mrp:                   1499,
     freeShippingThreshold: 999,
     shippingCost:          99,
-    defaultSaleText: "Summer Sale — from ₹799 · Free shipping above ₹999",
+    defaultSaleText: "New Launches — from ₹799 · Free shipping above ₹999",
 
     // ── localStorage keys ───────────────────────────────────────────────────
     storageKeys: {

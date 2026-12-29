@@ -1,0 +1,53 @@
+.ns-wrap { position:fixed; inset:0; z-index:8000; }
+.ns-wrap[hidden] { display:none; }
+.ns-shade { position:absolute; inset:0; background:rgba(10,6,4,.6); backdrop-filter:blur(4px); }
+.ns-panel { position:relative; box-sizing:border-box; max-height:100%; overflow-y:auto; overscroll-behavior:contain; background:#1a1310; color:#f6ede1; padding:26px max(20px, calc(50% - 570px)) 36px; box-shadow:0 30px 60px rgba(0,0,0,.35); animation:ns-drop .35s ease both; }
+@keyframes ns-drop { from { opacity:0; transform:translateY(-18px); } to { opacity:1; transform:none; } }
+.ns-bar { display:flex; align-items:center; gap:12px; border-bottom:1px solid rgba(246,237,225,.28); }
+.ns-bar:focus-within { border-bottom-color:#d8b97e; }
+.ns-wrap .ns-input { flex:1; min-width:0; border:0; border-radius:0; outline:0; box-shadow:none; background:none; padding:10px 0 14px; font-family:"Cormorant Garamond", Georgia, serif; font-size:clamp(24px,3.4vw,44px); font-weight:500; color:#f6ede1; }
+.ns-input::placeholder { color:rgba(246,237,225,.45); }
+.ns-input::-webkit-search-cancel-button { display:none; }
+.ns-close { width:44px; height:44px; border:1px solid rgba(246,237,225,.28); border-radius:50%; background:none; font-size:24px; line-height:1; color:#f6ede1; cursor:pointer; flex:0 0 auto; }
+.ns-close:hover { background:#f6ede1; color:#1a1310; }
+.ns-moods { display:flex; gap:clamp(14px,3vw,34px); overflow-x:auto; scrollbar-width:none; padding:24px 2px 6px; justify-content:safe center; }
+.ns-chip { flex:0 0 auto; display:flex; flex-direction:column; align-items:center; gap:9px; border:0; background:none; padding:0; color:#f6ede1; font-size:12px; cursor:pointer; }
+.ns-chip img { width:74px; height:74px; border-radius:50%; object-fit:cover; border:2px solid transparent; padding:3px; transition:border-color .2s, transform .2s; }
+.ns-chip:hover img { transform:scale(1.07); }
+.ns-chip.is-on img { border-color:#d8b97e; }
+.ns-chip.is-on span { color:#d8b97e; }
+.ns-body { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,3.4fr); gap:26px; margin-top:26px; align-items:start; }
+.ns-body.ns-results { grid-template-columns:minmax(0,1fr); }
+.ns-results .ns-offer { display:none; }
+.ns-offer { position:relative; align-self:stretch; min-height:320px; border-radius:16px; overflow:hidden; color:#fff; text-decoration:none; }
+.ns-offer img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition:transform .5s; }
+.ns-offer:hover img { transform:scale(1.04); }
+.ns-offer span { position:absolute; left:0; right:0; bottom:0; padding:60px 20px 20px; background:linear-gradient(transparent, rgba(20,8,8,.92)); }
+.ns-offer b { display:block; font-family:"Cormorant Garamond", Georgia, serif; font-weight:500; font-size:32px; line-height:1.05; }
+.ns-offer i { display:block; margin-top:10px; font-style:normal; font-size:12px; color:#d8b97e; }
+.ns-row { display:flex; align-items:baseline; justify-content:space-between; gap:12px; margin-bottom:14px; }
+.ns-title { margin:0; font-family:"Cormorant Garamond", Georgia, serif; font-size:26px; font-weight:500; }
+.ns-row a { font-size:12px; color:#d8b97e; text-underline-offset:4px; white-space:nowrap; }
+.ns-grid { display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:18px; }
+.ns-results .ns-grid { grid-template-columns:repeat(5, minmax(0,1fr)); }
+.ns-card { display:flex; flex-direction:column; gap:4px; text-decoration:none; color:#f6ede1; }
+.ns-card img { width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:16px; background:#fff; transition:transform .3s; }
+.ns-card:hover img { transform:translateY(-6px); }
+.ns-name { margin-top:8px; font-family:"Cormorant Garamond", Georgia, serif; font-size:20px; font-weight:600; text-transform:capitalize; }
+.ns-family, .ns-rating, .ns-rating i { font-size:11px; font-style:normal; color:rgba(246,237,225,.6); }
+.ns-rating { color:#d8b97e; }
+.ns-price { display:flex; flex-wrap:wrap; align-items:baseline; gap:7px; font-size:14px; }
+.ns-price s { font-size:11px; color:rgba(246,237,225,.45); }
+.ns-price em { font-style:normal; font-size:11px; color:#9fd3ae; }
+@media (max-width:900px) {
+  .ns-body { grid-template-columns:minmax(0,1fr); }
+  .ns-offer { display:none; }
+  .ns-grid, .ns-results .ns-grid { grid-template-columns:repeat(3, minmax(0,1fr)); }
+}
+@media (max-width:600px) {
+  .ns-panel { height:100%; padding:14px 16px 90px; }
+  .ns-moods { gap:12px; padding-top:18px; margin:0 -16px; padding-left:16px; padding-right:16px; }
+  .ns-chip img { width:60px; height:60px; }
+  .ns-grid, .ns-results .ns-grid { grid-template-columns:repeat(2, minmax(0,1fr)); gap:14px; }
+  .ns-name { font-size:17px; }
+}

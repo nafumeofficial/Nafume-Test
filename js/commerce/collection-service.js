@@ -22,7 +22,7 @@
       seoDescription: "Explore all 5 new launch perfumes from NAFUME. Premium Eau De Parfum blends crafted for Indian weather. Shop online, confirm on WhatsApp.",
       faqItems: [
         { q: "Are these perfumes really new?", a: "Yes. All 5 fragrances are from NAFUME's debut launch — crafted fresh with premium ingredients." },
-        { q: "Do new launches have discounts?", a: "Yes. New launch fragrances start from ₹799 during our Summer Sale (MRP ₹1,499)." }
+        { q: "Do new launches have discounts?", a: "Yes. New launch fragrances start from ₹799 for now (MRP ₹1,499)." }
       ]
     },
     {
@@ -39,54 +39,6 @@
       faqItems: [
         { q: "What makes a NAFUME perfume a bestseller?", a: "Our bestsellers are chosen based on repeat customer orders, positive reviews, and consistent positive feedback on longevity and scent quality." },
         { q: "Are bestsellers available for gifting?", a: "Yes. All our bestsellers are beautifully packaged and ideal for gifting." }
-      ]
-    },
-    {
-      slug:        "him",
-      title:       "For Him",
-      subtitle:    "Bold, confident fragrances for men",
-      description: "Fragrances crafted for men who make an impression. From the smoky intensity of Dark Oud to the fiery confidence of Red Spirit and the clean edge of Aqua Manthan.",
-      badge:       "Men",
-      type:        "gender",
-      sortOrder:   3,
-      icon:        "🕴️",
-      seoTitle:    "Best Perfumes for Men — NAFUME Artisan Luxe",
-      seoDescription: "Shop the best men's perfumes from NAFUME. Bold, long-lasting Eau De Parfum fragrances — Dark Oud, Red Spirit, Aqua Manthan, All Day.",
-      faqItems: [
-        { q: "Which NAFUME perfume is best for men?", a: "Dark Oud is our most intense masculine fragrance. Red Spirit for bold spicy confidence. Aqua Manthan for fresh everyday wear." },
-        { q: "Are these men's fragrances suitable for office wear?", a: "Aqua Manthan is ideal for office. Red Spirit and All Day work well for casual daytime and evening." }
-      ]
-    },
-    {
-      slug:        "her",
-      title:       "For Her",
-      subtitle:    "Sensual, elegant fragrances for women",
-      description: "Fragrances that celebrate femininity with depth. Seduction's floral-oriental warmth and Aqua Manthan's crisp freshness — for every woman's signature.",
-      badge:       "Women",
-      type:        "gender",
-      sortOrder:   4,
-      icon:        "💐",
-      seoTitle:    "Best Perfumes for Women — NAFUME Artisan Luxe",
-      seoDescription: "Shop the best women's perfumes from NAFUME. Floral, oriental, and fresh Eau De Parfum fragrances for every mood and occasion.",
-      faqItems: [
-        { q: "Which NAFUME perfume is best for women?", a: "Seduction is our most popular women's fragrance — warm floral-oriental with rose and amber. Aqua Manthan offers a fresh, clean alternative." },
-        { q: "Are these fragrances long-lasting on women's skin?", a: "Yes. NAFUME EDP formulas are designed for longevity. Apply to warm pulse points for best results." }
-      ]
-    },
-    {
-      slug:        "unisex",
-      title:       "Unisex Fragrances",
-      subtitle:    "Versatile scents that work for everyone",
-      description: "Modern, boundary-free fragrances that suit any personality. These scents are wearable, expressive, and work beautifully regardless of gender.",
-      badge:       "Unisex",
-      type:        "gender",
-      sortOrder:   5,
-      icon:        "♾️",
-      seoTitle:    "Unisex Perfumes — NAFUME Artisan Luxe",
-      seoDescription: "Explore NAFUME's unisex perfume collection. Versatile, gender-free fragrances that work beautifully for everyone.",
-      faqItems: [
-        { q: "What makes a perfume unisex?", a: "Unisex fragrances use scent profiles that feel balanced and expressive regardless of gender — think fresh, gourmand, and aromatic blends." },
-        { q: "Which NAFUME fragrances are best for couples?", a: "Aqua Manthan and All Day are popular couple choices. Both are versatile and work for different skin types." }
       ]
     },
     {
@@ -146,7 +98,7 @@
       type:        "scentFamily",
       sortOrder:   9,
       icon:        "🪵",
-      seoTitle:    "Oud Perfumes for Men — NAFUME Artisan Luxe",
+      seoTitle:    "Oud Perfumes — NAFUME Artisan Luxe",
       seoDescription: "Shop NAFUME's intense oud fragrances. Premium Oud Eau De Parfum with saffron, leather, and frankincense.",
       faqItems: [
         { q: "Is oud too strong for everyday wear?", a: "Dark Oud is designed as a statement fragrance — 2–3 sprays is all you need. Best for evenings, formal events, and winter." },
@@ -210,10 +162,10 @@
       title:            "Floral & Oud Duo",
       includedProductIds: ["seduction", "dark-oud"],
       price:            1499,
-      mrp:              2998,
+      mrp:              2598,
       discountPercent:  50,
       description:      "The contrast that commands attention — sensual floral meets intense oud.",
-      offerText:        "Save ₹1,499",
+      offerText:        "Save ₹1,099",
       isActive:         true,
       shopifyVariantId: null
     },
@@ -222,10 +174,10 @@
       title:            "Discovery Trio",
       includedProductIds: ["seduction", "aqua-manthan", "all-day-misfit"],
       price:            2199,
-      mrp:              4497,
+      mrp:              3897,
       discountPercent:  51,
       description:      "Three distinct personalities — find your signature from our best variety trio.",
-      offerText:        "Save ₹2,298",
+      offerText:        "Save ₹1,698",
       isActive:         true,
       shopifyVariantId: null
     },
@@ -234,10 +186,10 @@
       title:            "His Essentials Duo",
       includedProductIds: ["dark-oud", "red-spirit"],
       price:            1499,
-      mrp:              2998,
+      mrp:              2598,
       discountPercent:  50,
       description:      "The bold man's essential pair — deep oud for evenings, fiery spice for the day.",
-      offerText:        "Save ₹1,499",
+      offerText:        "Save ₹1,099",
       isActive:         true,
       shopifyVariantId: null
     },
@@ -246,10 +198,10 @@
       title:            "All-Rounder Trio",
       includedProductIds: ["aqua-manthan", "red-spirit", "dark-oud"],
       price:            2199,
-      mrp:              4497,
+      mrp:              3897,
       discountPercent:  51,
       description:      "Fresh for the day, spicy for the meeting, intense for the night — the complete arsenal.",
-      offerText:        "Save ₹2,298",
+      offerText:        "Save ₹1,698",
       isActive:         true,
       shopifyVariantId: null
     }
@@ -277,7 +229,7 @@
   }
 
   function getFeaturedCollections() {
-    var featured = ["best-sellers", "him", "her", "date-night", "fresh-aquatic", "oud-intense", "gifting", "build-your-own-box"];
+    var featured = ["best-sellers", "date-night", "fresh-aquatic", "oud-intense", "gifting", "build-your-own-box"];
     return featured.map(getCollectionBySlug).filter(Boolean);
   }
 
@@ -321,43 +273,28 @@
     },
     "best-sellers": {
       seoContentTitle: "Why These Are Our Best Sellers",
-      seoContentBody: "These are the NAFUME fragrances customers reach for again and again. They balance a premium scent profile with reliable, long-lasting performance — the kind of perfume that earns a compliment without being overpowering. If you want a safe, well-loved first choice, start here. Each is available from ₹799 during the Summer Sale and is beautifully packaged for gifting.",
-      relatedCollections: ["new-launches", "him", "her"]
-    },
-    "him": {
-      seoContentTitle: "Choosing a Perfume for Men",
-      seoContentBody: "Men's fragrances at NAFUME range from clean and office-friendly to bold and intense. For daily and office wear, Aqua Manthan keeps things fresh; for evenings and special occasions, Dark Oud and Red Spirit make a statement. Think about where you will wear it most — daytime calls for lighter, fresher scents, while evenings suit deeper, warmer ones.",
-      relatedCollections: ["oud-intense", "office-wear", "date-night"]
-    },
-    "her": {
-      seoContentTitle: "Choosing a Perfume for Women",
-      seoContentBody: "Women's fragrances at NAFUME move from crisp and fresh to warm and sensual. Seduction offers a rich floral-oriental character ideal for evenings and special moments, while Aqua Manthan brings a clean, everyday freshness. Pick based on the mood you want to carry through the day, and apply to warm pulse points for the best wear.",
-      relatedCollections: ["date-night", "fresh-aquatic", "gifting"]
-    },
-    "unisex": {
-      seoContentTitle: "Fragrances That Suit Everyone",
-      seoContentBody: "Unisex fragrances are built around versatile scent profiles that feel balanced on any wearer. They are a smart choice if you like sharing, gifting without guessing preferences, or simply want a scent that adapts across moods and occasions. Aqua Manthan, Red Spirit and All Day are easy, expressive everyday options.",
-      relatedCollections: ["office-wear", "fresh-aquatic", "best-sellers"]
+      seoContentBody: "These are the NAFUME fragrances customers reach for again and again. They balance a premium scent profile with reliable, long-lasting performance — the kind of perfume that earns a compliment without being overpowering. If you want a safe, well-loved first choice, start here. Each is available from ₹799 and is beautifully packaged for gifting.",
+      relatedCollections: ["new-launches"]
     },
     "office-wear": {
       seoContentTitle: "Best Perfumes for Office & Daily Wear",
       seoContentBody: "Office fragrances should feel polished, not loud. The picks here stay close and pleasant so they work in shared spaces and through a full workday. Aqua Manthan is the cleanest, most versatile choice; Red Spirit adds quiet confidence for meetings. Two light sprays are usually enough for all-day wear.",
-      relatedCollections: ["fresh-aquatic", "him", "best-sellers"]
+      relatedCollections: ["fresh-aquatic", "best-sellers"]
     },
     "date-night": {
       seoContentTitle: "Perfumes for Evenings & Special Occasions",
       seoContentBody: "Evening fragrances are richer and more memorable than daytime scents. Seduction brings a warm, romantic floral character; Dark Oud is deep and mysterious; Red Spirit adds a spicy edge. Apply to pulse points after a shower for the best wear, and let the scent settle for a few minutes before you head out.",
-      relatedCollections: ["oud-intense", "her", "gifting"]
+      relatedCollections: ["oud-intense", "gifting"]
     },
     "fresh-aquatic": {
       seoContentTitle: "About Fresh & Aquatic Perfumes",
       seoContentBody: "Fresh and aquatic fragrances are clean, cooling and energising — ideal for Indian summers, daily wear, the office and travel. Marine accords and citrus open bright and stay easy to wear, even in heat and humidity. If you prefer light, breathable scents over heavy ones, this is your family.",
-      relatedCollections: ["office-wear", "unisex", "best-sellers"]
+      relatedCollections: ["office-wear", "best-sellers"]
     },
     "oud-intense": {
       seoContentTitle: "About Oud & Intense Perfumes",
       seoContentBody: "Oud fragrances are deep, rich and made to be noticed. They suit evenings, weddings, formal events and cooler weather, where a warm, smoky character can truly bloom. A little goes a long way — two or three sprays are enough. If you love bold, statement scents, start with Dark Oud.",
-      relatedCollections: ["date-night", "him", "gifting"]
+      relatedCollections: ["date-night", "gifting"]
     },
     "gifting": {
       seoContentTitle: "Perfume Gifting Made Simple",

@@ -57,7 +57,8 @@
 
   function normalizeProduct(p) {
     if (!p) return null;
-    var discountPercent = MRP > 0 ? Math.round(((MRP - SELL) / MRP) * 100) : 0;
+    var mrp = p.mrp || MRP;
+    var discountPercent = mrp > 0 ? Math.round(((mrp - (p.price || SELL)) / mrp) * 100) : 0;
     return {
       id:             p.id,
       slug:           p.slug || (p.id + ""),
@@ -69,7 +70,7 @@
       size:           "50ml",
       concentration:  p.edp || "Eau De Parfum",
       price:          p.price || SELL,
-      mrp:            MRP,
+      mrp:            p.mrp || MRP,
       discountPercent: discountPercent,
       images:         (p.gallery && p.gallery.length) ? p.gallery.slice() : [p.image],
       notesTop:       p.topNotes   || "",
@@ -116,7 +117,7 @@
       name:      it.name  || (prod ? prod.name : ""),
       image:     it.image || (prod ? prod.images[0] : ""),
       price:     typeof it.price === "number" ? it.price : SELL,
-      mrp:       MRP,
+      mrp:       (prod && prod.mrp) || MRP,
       quantity:  it.qty || it.quantity || 1,
       size:      it.size || "50ml",
       variantId: it.variantId || null,   // TODO[shopify]: Storefront variant GID

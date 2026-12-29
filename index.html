@@ -34,7 +34,7 @@
     {"@context":"https://schema.org","@type":"WebSite","name":"NAFUME Artisan Luxe","url":"https://www.nafume.com/","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://www.nafume.com/pages/collections/shop.html?q={search_term_string}"},"query-input":"required name=search_term_string"}}
     </script>
     <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Are NAFUME fragrances long-lasting?","acceptedAnswer":{"@type":"Answer","text":"Yes. NAFUME perfumes are highly concentrated, long-lasting blends with a smooth dry-down, designed to perform well in Indian weather."}},{"@type":"Question","name":"Which NAFUME perfume should I choose?","acceptedAnswer":{"@type":"Answer","text":"Choose based on your personality and occasion. Seduction is floral and musky, Dark Oud is bold and woody, Red Spirit is spicy and aromatic, Aqua Manthan is fresh and aquatic, and All Day is sweet, modern and versatile."}},{"@type":"Question","name":"Are NAFUME perfumes suitable for Indian weather?","acceptedAnswer":{"@type":"Answer","text":"Yes. NAFUME fragrances are created with Indian heat and humidity in mind, so they feel wearable, balanced, and present through the day."}},{"@type":"Question","name":"How do I order from NAFUME?","acceptedAnswer":{"@type":"Answer","text":"Select your fragrance, add it to cart, fill your shipping details, and confirm your order directly on WhatsApp."}},{"@type":"Question","name":"Which NAFUME perfume is best for daily use?","acceptedAnswer":{"@type":"Answer","text":"Aqua Manthan is a fresh, clean choice for everyday and office wear. All Day is a warmer, versatile everyday option."}},{"@type":"Question","name":"Can I build a custom box?","acceptedAnswer":{"@type":"Answer","text":"You can build a custom box with up to three fragrances and confirm it on WhatsApp. Visit our build-your-own box page for details."}},{"@type":"Question","name":"How can I track my order?","acceptedAnswer":{"@type":"Answer","text":"Use the Track Order page and enter your order ID, phone number or AWB number. Courier tracking appears once your parcel is dispatched."}}]}
+    {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Are NAFUME fragrances long-lasting?","acceptedAnswer":{"@type":"Answer","text":"Yes. NAFUME perfumes are highly concentrated, long-lasting blends with a smooth dry-down, designed to perform well in Indian weather."}},{"@type":"Question","name":"Which NAFUME perfume should I choose?","acceptedAnswer":{"@type":"Answer","text":"Choose based on your personality and occasion. Seduction is floral and musky, Dark Oud is bold and woody, Red Spirit is spicy and aromatic, Aqua Manthan is fresh and aquatic, and All Day is sweet, modern and versatile."}},{"@type":"Question","name":"Are NAFUME perfumes suitable for Indian weather?","acceptedAnswer":{"@type":"Answer","text":"Yes. NAFUME fragrances are created with Indian heat and humidity in mind, so they feel wearable, balanced, and present through the day."}},{"@type":"Question","name":"How do I order from NAFUME?","acceptedAnswer":{"@type":"Answer","text":"Select your fragrance, add it to cart, fill your shipping details, and pay online or choose cash on delivery."}},{"@type":"Question","name":"Which NAFUME perfume is best for daily use?","acceptedAnswer":{"@type":"Answer","text":"Aqua Manthan is a fresh, clean choice for everyday and office wear. All Day is a warmer, versatile everyday option."}},{"@type":"Question","name":"Can I build a custom box?","acceptedAnswer":{"@type":"Answer","text":"You can build a custom box with up to three fragrances. Visit our build-your-own box page for details."}},{"@type":"Question","name":"How can I track my order?","acceptedAnswer":{"@type":"Answer","text":"Use the Track Order page and enter your order ID, phone number or AWB number. Courier tracking appears once your parcel is dispatched."}}]}
     </script>
     <script id="tailwind-config">
         /* The Tailwind CDN is a third party. If it fails to load, 	ailwind is
@@ -77,6 +77,8 @@
         }
     }
     </script>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="css/home.css"/>
 </head>
 <body class="antialiased min-h-screen flex flex-col selection:bg-accent-bronze selection:text-white relative bg-surface text-primary">
 
@@ -120,7 +122,7 @@
 
     <!-- 2. ANNOUNCEMENT BAR -->
     <div class="nf-ann">
-      <div class="nf-ann-track">SUMMER SALE &nbsp;•&nbsp; PERFUMES FROM ₹799 &nbsp;•&nbsp; FREE SHIPPING ABOVE ₹999 &nbsp;•&nbsp; SECURE ONLINE PAYMENT &amp; COD &nbsp;•&nbsp; FOLLOW NAFUME ON INSTAGRAM &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;SUMMER SALE &nbsp;•&nbsp; PERFUMES FROM ₹799 &nbsp;•&nbsp; FREE SHIPPING ABOVE ₹999 &nbsp;•&nbsp; SECURE ONLINE PAYMENT &amp; COD &nbsp;•&nbsp; FOLLOW NAFUME ON INSTAGRAM &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+      <div class="nf-ann-track">Free shipping above &#8377;999&nbsp;&nbsp;&middot;&nbsp;&nbsp;Any 3 perfumes for &#8377;2,199</div>
     </div>
 
     <!-- 3. HEADER (logo row + nav row) -->
@@ -148,13 +150,19 @@
       </div>
       <!-- Nav Row -->
       <nav class="nf-nav-row" aria-label="Main navigation">
-        <a href="/" class="nf-nav-link nf-active">HOME</a>
-        <a href="pages/collections/shop.html" class="nf-nav-link">NEW LAUNCHES</a>
-        <a href="pages/products/seduction.html" class="nf-nav-link">SEDUCTION</a>
-        <a href="pages/products/dark-oud.html" class="nf-nav-link">DARK OUD</a>
-        <a href="pages/products/red-spirit.html" class="nf-nav-link">RED SPIRIT</a>
-        <a href="pages/products/aqua-manthan.html" class="nf-nav-link">AQUA MANTHAN</a>
-        <a href="pages/products/all-day-misfit.html" class="nf-nav-link">ALL DAY</a>
+        <a href="/" class="nf-nav-link">HOME</a>
+        <a href="/#best-sellers" class="nf-nav-link">BEST SELLERS</a>
+        <a href="/#new-launches" class="nf-nav-link">NEW LAUNCHES</a>
+        <div class="nf-drop">
+          <button type="button" class="nf-nav-link" aria-haspopup="true">SHOP BY &#9662;</button>
+          <div class="nf-drop-menu">
+            <a href="/pages/shop-by/notes.html">Shop by Notes</a>
+            <a href="/pages/shop-by/occasion.html">Shop by Occasion</a>
+            <a href="/pages/shop-by/personality.html">Shop by Personality</a>
+          </div>
+        </div>
+        <a href="/pages/collections/collections.html" class="nf-nav-link" data-collection-nav="1">COLLECTIONS</a>
+        <a href="/pages/collections/gifting.html" class="nf-nav-link" data-collection-nav="1">GIFTING</a>
         <a href="https://www.instagram.com/nafume.official?igsh=djk0OHY0dnlmeXJ5" target="_blank" rel="noopener noreferrer" class="nf-nav-link">INSTAGRAM</a>
       </nav>
     </header>
@@ -169,12 +177,13 @@
       </div>
       <nav class="nf-drawer-nav">
         <a href="/" class="nf-drawer-link">Home</a>
-        <a href="pages/collections/shop.html" class="nf-drawer-link">New Launches</a>
-        <a href="pages/products/seduction.html" class="nf-drawer-link">Seduction</a>
-        <a href="pages/products/dark-oud.html" class="nf-drawer-link">Dark Oud</a>
-        <a href="pages/products/red-spirit.html" class="nf-drawer-link">Red Spirit</a>
-        <a href="pages/products/aqua-manthan.html" class="nf-drawer-link">Aqua Manthan</a>
-        <a href="pages/products/all-day-misfit.html" class="nf-drawer-link">All Day</a>
+        <a href="/#best-sellers" class="nf-drawer-link">Best Sellers</a>
+        <a href="/#new-launches" class="nf-drawer-link">New Launches</a>
+        <a href="/pages/shop-by/notes.html" class="nf-drawer-link">Shop by Notes</a>
+        <a href="/pages/shop-by/occasion.html" class="nf-drawer-link">Shop by Occasion</a>
+        <a href="/pages/shop-by/personality.html" class="nf-drawer-link">Shop by Personality</a>
+        <a href="/pages/collections/collections.html" class="nf-drawer-link" data-collection-nav="1">Collections</a>
+        <a href="/pages/collections/gifting.html" class="nf-drawer-link" data-collection-nav="1">Gifting</a>
         <a href="https://www.instagram.com/nafume.official?igsh=djk0OHY0dnlmeXJ5" target="_blank" rel="noopener noreferrer" class="nf-drawer-link">Instagram ↗</a>
       </nav>
     </div>
@@ -235,49 +244,82 @@
     <main class="flex-grow">
         
         <!-- HERO BANNER SLIDER -->
-        <section class="hero-banner-slider hero-banner-slider--promo" id="hero-banner-slider" aria-label="NAFUME fragrance highlights">
-
+        <section class="hero-banner-slider hero-banner-slider--ed" id="hero-banner-slider" aria-label="Offers and new launches">
             <div class="hero-slide active">
-                <a href="pages/products/seduction.html" class="hero-slide-link" aria-label="Shop Seduction — Floral Oriental premium perfume">
-                    <img src="assets/images/banners/banner-1.jpg" alt="NAFUME Seduction premium perfume — Floral Oriental long-lasting fragrance" loading="eager" fetchpriority="high" decoding="async" width="2434" height="887"/>
+                <a href="/pages/products/seduction.html" class="hero-slide-link ed ed--wine">
+                    <span class="ed-copy"><span class="ed-eyebrow">Bestseller</span><span class="ed-title">Seduction,<br>softly unforgettable</span><span class="ed-line">Bergamot, red fruits and musk. &#8377;799 for 50ml.</span><span class="ed-cta">Shop Seduction</span></span>
+                    <span class="ed-photo"><img fetchpriority="high" src="assets/images/products/seduction/03.jpg" alt="Model holding NAFUME Seduction" decoding="async"></span>
                 </a>
             </div>
-
-            <!-- Slides 2-5 previously pointed at banner-2…banner-5.jpg, none of
-                 which exist in assets/images/banners/ — four of the five hero
-                 slides were rendering as broken images. Repointed at the real
-                 files, which are named per product.
-                 Red Spirit has no banner asset, so its slide is not shown
-                 rather than inventing or mislabelling an image; add
-                 banner-red-spirit.jpg and restore the slide + a fifth dot when
-                 the artwork exists. -->
             <div class="hero-slide">
-                <a href="pages/products/dark-oud.html" class="hero-slide-link" aria-label="Shop Dark Oud — Woody Oud premium perfume">
-                    <img src="assets/images/banners/banner-dark-oud.jpg" alt="NAFUME Dark Oud premium perfume — Woody Oud long-lasting fragrance" loading="lazy" decoding="async"/>
+                <a href="/pages/shop-by/notes-oud-oriental.html" class="hero-slide-link ed ed--noir">
+                    <span class="ed-copy"><span class="ed-eyebrow">Winter Picks</span><span class="ed-title">Warm ouds<br>for cool evenings</span><span class="ed-line">Deep oud, spice and warm woods.</span><span class="ed-cta">Explore oud</span></span>
+                    <span class="ed-photo"><img src="assets/images/products/dark-oud/03.jpg" alt="Model holding NAFUME Dark Oud" decoding="async"></span>
                 </a>
             </div>
-
             <div class="hero-slide">
-                <a href="pages/products/aqua-manthan.html" class="hero-slide-link" aria-label="Shop Aqua Manthan — Fresh Aquatic premium perfume">
-                    <img src="assets/images/banners/banner-aqua.webp" alt="NAFUME Aqua Manthan premium perfume — Fresh Aquatic long-lasting fragrance" loading="lazy" decoding="async"/>
+                <a href="/pages/products/red-spirit.html" class="hero-slide-link ed ed--crimson">
+                    <span class="ed-copy"><span class="ed-eyebrow">Bold Pick</span><span class="ed-title">Red Spirit,<br>wear it boldly</span><span class="ed-line">Blood orange, absinthe and musk. &#8377;799 for 50ml.</span><span class="ed-cta">Shop Red Spirit</span></span>
+                    <span class="ed-photo"><img src="assets/images/products/red-spirit/03.jpg" alt="Model holding NAFUME Red Spirit" decoding="async"></span>
                 </a>
             </div>
-
             <div class="hero-slide">
-                <a href="pages/products/all-day-misfit.html" class="hero-slide-link" aria-label="Shop All Day — Gourmand Woody premium perfume">
-                    <img src="assets/images/banners/banner-all-day.jpg" alt="NAFUME All Day premium perfume — Gourmand Woody long-lasting fragrance" loading="lazy" decoding="async"/>
+                <a href="/pages/products/aqua-manthan.html" class="hero-slide-link ed ed--navy">
+                    <span class="ed-copy"><span class="ed-eyebrow">Fresh Pick</span><span class="ed-title">Aqua Manthan,<br>clean and cool</span><span class="ed-line">Mandarin, jasmine and oakwood. &#8377;799 for 50ml.</span><span class="ed-cta">Shop Aqua Manthan</span></span>
+                    <span class="ed-photo"><img src="assets/images/products/aqua-manthan/03.jpg" alt="Model holding NAFUME Aqua Manthan" decoding="async"></span>
                 </a>
             </div>
-
-            <div class="hero-slide-dots" id="hero-dots">
-                <button class="hero-dot active" data-slide="0" aria-label="Slide 1"></button>
-                <button class="hero-dot" data-slide="1" aria-label="Slide 2"></button>
-                <button class="hero-dot" data-slide="2" aria-label="Slide 3"></button>
-                <button class="hero-dot" data-slide="3" aria-label="Slide 4"></button>
+            <div class="hero-slide">
+                <a href="/pages/collections/build-your-own-box.html" class="hero-slide-link ed ed--mist">
+                    <span class="ed-copy"><span class="ed-eyebrow">Make Your Own Bundle</span><span class="ed-title">Three you love,<br>for &#8377;2,199</span><span class="ed-line">Mix and match any three from all seventeen.</span><span class="ed-cta">Build your bundle</span></span>
+                    <span class="ed-photo"><img src="assets/images/products/thumbnails/Aqua%20Manthan/image-2.jpg" alt="NAFUME Aqua Manthan perfume" decoding="async"></span>
+                </a>
             </div>
+            <div class="hero-slide">
+                <a href="#new-launches" class="hero-slide-link ed ed--sand">
+                    <span class="ed-copy"><span class="ed-eyebrow">New Year Edit</span><span class="ed-title">A new scent<br>for a new year</span><span class="ed-line">Twelve new perfumes have arrived. 50ml from &#8377;799.</span><span class="ed-cta">Shop new launches</span></span>
+                    <span class="ed-photo"><img src="assets/images/products/thumbnails/vanilla-vibe/image-1.jpg" alt="NAFUME Vanilla Vibe perfume" decoding="async"></span>
+                </a>
+            </div>
+            <div class="hero-slide-dots" id="hero-dots"><button class="hero-dot active" data-slide="0" aria-label="Slide 1"></button><button class="hero-dot" data-slide="1" aria-label="Slide 2"></button><button class="hero-dot" data-slide="2" aria-label="Slide 3"></button><button class="hero-dot" data-slide="3" aria-label="Slide 4"></button><button class="hero-dot" data-slide="4" aria-label="Slide 5"></button><button class="hero-dot" data-slide="5" aria-label="Slide 6"></button></div>
         </section>
 
-        <!-- WATCH AND BUY SECTION -->
+        <section class="promo-strip" aria-label="Offers"><div class="promo-track"><a href="#new-launches">New launches</a><a href="/pages/collections/build-your-own-box.html">Make your own bundle: any 3 for ₹2,199</a><a href="/pages/legal/shipping-policy.html">Free shipping above ₹999</a><a href="/pages/collections/gifting.html">Gifting</a><a href="#new-launches">New launches</a><a href="/pages/collections/build-your-own-box.html">Make your own bundle: any 3 for ₹2,199</a><a href="/pages/legal/shipping-policy.html">Free shipping above ₹999</a><a href="/pages/collections/gifting.html">Gifting</a><a href="#new-launches">New launches</a><a href="/pages/collections/build-your-own-box.html">Make your own bundle: any 3 for ₹2,199</a><a href="/pages/legal/shipping-policy.html">Free shipping above ₹999</a><a href="/pages/collections/gifting.html">Gifting</a><a href="#new-launches">New launches</a><a href="/pages/collections/build-your-own-box.html">Make your own bundle: any 3 for ₹2,199</a><a href="/pages/legal/shipping-policy.html">Free shipping above ₹999</a><a href="/pages/collections/gifting.html">Gifting</a></div></section>
+        <nav class="note-chips" aria-label="Shop by note"><a href="/pages/collections/shop.html">All</a><a href="/pages/shop-by/notes-fresh-aquatic.html">Fresh &amp; Aquatic</a><a href="/pages/shop-by/notes-woody-aromatic.html">Woody</a><a href="/pages/shop-by/notes-oud-oriental.html">Oud</a><a href="/pages/shop-by/notes-gourmand-amber.html">Gourmand &amp; Amber</a><a href="/pages/shop-by/notes-floral-fruity.html">Floral &amp; Fruity</a></nav>
+        <section class="moment" id="shop-the-moment">
+          <span id="best-sellers" class="moment-anchor"></span><span id="new-launches" class="moment-anchor"></span>
+          <h2 class="home-section-title">Shop the Moment</h2>
+          <div class="moment-tabs" role="tablist">
+            <button type="button" role="tab" data-tab="best" aria-selected="true">Best Sellers</button>
+            <button type="button" role="tab" data-tab="new" aria-selected="false">New Launches</button>
+            <button type="button" role="tab" data-tab="winter" aria-selected="false">Winter Picks</button>
+          </div>
+          <div class="moment-grid" id="moment-grid"></div>
+          <a class="moment-all" href="/pages/collections/shop.html">View all 17 perfumes</a>
+        </section>
+        
+
+        <section class="home-product-section" id="shop-by-occasion">
+          <div class="home-section-head"><h2 class="home-section-title">Shop by Occasion</h2><p class="home-section-subtitle">A fragrance for every moment of your day</p><a href="/pages/shop-by/occasion.html" class="home-section-cta">View all</a></div>
+          <div class="cat-tiles"><a class="cat-tile" href="/pages/shop-by/occasion-daily-wear.html"><img src="/assets/images/products/thumbnails/fresh/image-1.jpg" alt="" loading="lazy"><strong>Daily Wear</strong><span>Easy, clean scents for every day</span></a><a class="cat-tile" href="/pages/shop-by/occasion-office.html"><img src="/assets/images/products/thumbnails/signature/image-1.jpg" alt="" loading="lazy"><strong>Office &amp; Professional</strong><span>Polished and never overpowering</span></a><a class="cat-tile" href="/pages/shop-by/occasion-date-night.html"><img src="/assets/images/products/thumbnails/seduction/image-1.jpg" alt="" loading="lazy"><strong>Date Night &amp; Romantic</strong><span>Warm scents that draw people closer</span></a><a class="cat-tile" href="/pages/shop-by/occasion-party.html"><img src="/assets/images/products/thumbnails/Red%20Spirit/image-1.jpg" alt="" loading="lazy"><strong>Party &amp; Night Out</strong><span>Bold scents that carry through the night</span></a><a class="cat-tile" href="/pages/shop-by/occasion-wedding.html"><img src="/assets/images/products/thumbnails/honey-oud/image-1.jpg" alt="" loading="lazy"><strong>Weddings &amp; Special Occasions</strong><span>Rich ouds for the days that matter</span></a><a class="cat-tile" href="/pages/shop-by/occasion-travel.html"><img src="/assets/images/products/thumbnails/nafume-blue/image-1.jpg" alt="" loading="lazy"><strong>Travel &amp; Outdoor</strong><span>Light, airy and made to move</span></a></div>
+        </section>
+        <section class="duo" aria-label="Bundles and gifting">
+          <a class="bx" href="/pages/collections/build-your-own-box.html">
+            <span class="bx-copy">
+              <span class="bx-eyebrow">Make Your Own Bundle</span>
+              <span class="bx-title">Any 3 perfumes,<br><em>&#8377;2,199</em></span>
+              <span class="bx-line">Choose from all seventeen and save &#8377;198 or more.</span>
+              <span class="bx-cta">Build your bundle</span>
+            </span>
+            <span class="bx-tiles"><span class="bx-tile"><img src="assets/images/products/thumbnails/elite/image-1.jpg" alt="NAFUME Elite perfume" loading="lazy"><span>Elite</span></span><span class="bx-tile"><img src="assets/images/products/thumbnails/forest/image-1.jpg" alt="NAFUME Forest perfume" loading="lazy"><span>Forest</span></span><span class="bx-tile"><img src="assets/images/products/thumbnails/cafe-date/image-1.jpg" alt="NAFUME Cafe Date perfume" loading="lazy"><span>Cafe Date</span></span></span>
+          </a>
+          <a class="gf" href="/pages/collections/gifting.html">
+            <img src="assets/images/products/thumbnails/honey-oud/image-1.jpg" alt="" loading="lazy">
+            <span class="gf-text"><strong>Gifting</strong>Give a scent they&rsquo;ll keep</span>
+            <span class="gf-go">Shop gifts &rarr;</span>
+          </a>
+        </section>
+
         <section class="watch-buy-section" id="watch-and-buy">
             <div class="watch-buy-wrap">
                 <h2 class="watch-buy-heading">Watch and Buy</h2>
@@ -299,7 +341,7 @@
                                     <span class="watch-product-name">Seduction</span>
                                     <div class="watch-price-row">
                                         <span class="watch-product-price">&#8377;799</span>
-                                        <span class="watch-product-mrp">&#8377;1499</span>
+                                        <span class="watch-product-mrp">&#8377;1299</span>
                                     </div>
                                     <span class="watch-product-badge">38% off</span>
                                 </div>
@@ -317,7 +359,7 @@
                                     <span class="watch-product-name">Dark Oud</span>
                                     <div class="watch-price-row">
                                         <span class="watch-product-price">&#8377;799</span>
-                                        <span class="watch-product-mrp">&#8377;1499</span>
+                                        <span class="watch-product-mrp">&#8377;1299</span>
                                     </div>
                                     <span class="watch-product-badge">38% off</span>
                                 </div>
@@ -335,7 +377,7 @@
                                     <span class="watch-product-name">Red Spirit</span>
                                     <div class="watch-price-row">
                                         <span class="watch-product-price">&#8377;799</span>
-                                        <span class="watch-product-mrp">&#8377;1499</span>
+                                        <span class="watch-product-mrp">&#8377;1299</span>
                                     </div>
                                     <span class="watch-product-badge">38% off</span>
                                 </div>
@@ -353,7 +395,7 @@
                                     <span class="watch-product-name">All Day</span>
                                     <div class="watch-price-row">
                                         <span class="watch-product-price">&#8377;799</span>
-                                        <span class="watch-product-mrp">&#8377;1499</span>
+                                        <span class="watch-product-mrp">&#8377;1299</span>
                                     </div>
                                     <span class="watch-product-badge">38% off</span>
                                 </div>
@@ -371,7 +413,7 @@
                                     <span class="watch-product-name">Aqua Manthan</span>
                                     <div class="watch-price-row">
                                         <span class="watch-product-price">&#8377;799</span>
-                                        <span class="watch-product-mrp">&#8377;1499</span>
+                                        <span class="watch-product-mrp">&#8377;1299</span>
                                     </div>
                                     <span class="watch-product-badge">38% off</span>
                                 </div>
@@ -389,7 +431,7 @@
                                     <span class="watch-product-name">Seduction</span>
                                     <div class="watch-price-row">
                                         <span class="watch-product-price">&#8377;799</span>
-                                        <span class="watch-product-mrp">&#8377;1499</span>
+                                        <span class="watch-product-mrp">&#8377;1299</span>
                                     </div>
                                     <span class="watch-product-badge">38% off</span>
                                 </div>
@@ -405,662 +447,18 @@
             </div>
         </section>
 
-<!-- ═══════════════════════════════════════════════════════════
-             NEW LAUNCHES
-        ════════════════════════════════════════════════════════════ -->
-        <section class="home-product-section" id="new-fragrances-1">
-          <div class="home-section-head">
-            <h2 class="home-section-title">Just Launched</h2>
-          </div>
-          <div class="home-product-grid cols-3">
-
-            <!-- Seduction -->
-            <div class="home-product-card">
-              <a href="pages/products/vanilla-vibe.html" class="home-product-image-wrap">
-                <span class="home-product-badge">New</span>
-                <img class="home-product-image" src="assets/images/products/thumbnails/vanilla-vibe/image-1.jpg" alt="NAFUME Vanilla Vibe perfume 50ml" loading="lazy" decoding="async" width="600" height="600">
-                <img class="home-product-image--hover" src="assets/images/products/thumbnails/vanilla-vibe/image-2.jpg" alt="" loading="lazy" aria-hidden="true" decoding="async">
-              </a>
-              <div class="home-product-info">
-                <a href="pages/products/vanilla-vibe.html" class="home-product-title">Vanilla Vibe 50ML</a>
-                <p class="home-product-family">Gourmand | Vanilla</p>
-                <p class="home-product-price">&#8377;799 <span class="home-product-mrp">&#8377;1,499</span></p>
-                <button class="home-add-cart-btn" onclick="handleGridAdd('vanilla-vibe',this)">Add to Cart</button>
-              </div>
-            </div>
-            <div class="home-product-card">
-              <a href="pages/products/fresh.html" class="home-product-image-wrap">
-                <span class="home-product-badge">New</span>
-                <img class="home-product-image" src="assets/images/products/thumbnails/fresh/image-1.jpg" alt="NAFUME Fresh perfume 50ml" loading="lazy" decoding="async" width="600" height="600">
-                <img class="home-product-image--hover" src="assets/images/products/thumbnails/fresh/image-2.jpg" alt="" loading="lazy" aria-hidden="true" decoding="async">
-              </a>
-              <div class="home-product-info">
-                <a href="pages/products/fresh.html" class="home-product-title">Fresh 50ML</a>
-                <p class="home-product-family">Fresh | Aquatic</p>
-                <p class="home-product-price">&#8377;799 <span class="home-product-mrp">&#8377;1,499</span></p>
-                <button class="home-add-cart-btn" onclick="handleGridAdd('fresh',this)">Add to Cart</button>
-              </div>
-            </div>
-            <div class="home-product-card">
-              <a href="pages/products/lavender-oud.html" class="home-product-image-wrap">
-                <span class="home-product-badge">New</span>
-                <img class="home-product-image" src="assets/images/products/thumbnails/lavender-oud/image-1.jpg" alt="NAFUME Lavender Oud perfume 50ml" loading="lazy" decoding="async" width="600" height="600">
-                <img class="home-product-image--hover" src="assets/images/products/thumbnails/lavender-oud/image-2.jpg" alt="" loading="lazy" aria-hidden="true" decoding="async">
-              </a>
-              <div class="home-product-info">
-                <a href="pages/products/lavender-oud.html" class="home-product-title">Lavender Oud 50ML</a>
-                <p class="home-product-family">Aromatic | Oud</p>
-                <p class="home-product-price">&#8377;999 <span class="home-product-mrp">&#8377;1,499</span></p>
-                <button class="home-add-cart-btn" onclick="handleGridAdd('lavender-oud',this)">Add to Cart</button>
-              </div>
-            </div>
-            <div class="home-product-card">
-              <a href="pages/products/elite.html" class="home-product-image-wrap">
-                <span class="home-product-badge">New</span>
-                <img class="home-product-image" src="assets/images/products/thumbnails/elite/image-1.jpg" alt="NAFUME Elite perfume 50ml" loading="lazy" decoding="async" width="600" height="600">
-                <img class="home-product-image--hover" src="assets/images/products/thumbnails/elite/image-2.jpg" alt="" loading="lazy" aria-hidden="true" decoding="async">
-              </a>
-              <div class="home-product-info">
-                <a href="pages/products/elite.html" class="home-product-title">Elite 50ML</a>
-                <p class="home-product-family">Woody | Spicy</p>
-                <p class="home-product-price">&#8377;799 <span class="home-product-mrp">&#8377;1,499</span></p>
-                <button class="home-add-cart-btn" onclick="handleGridAdd('elite',this)">Add to Cart</button>
-              </div>
-            </div>
-            <div class="home-product-card">
-              <a href="pages/products/dark-fantasy.html" class="home-product-image-wrap">
-                <span class="home-product-badge">New</span>
-                <img class="home-product-image" src="assets/images/products/thumbnails/dark-fantasy/image-1.jpg" alt="NAFUME Dark Fantasy perfume 50ml" loading="lazy" decoding="async" width="600" height="600">
-                <img class="home-product-image--hover" src="assets/images/products/thumbnails/dark-fantasy/image-2.jpg" alt="" loading="lazy" aria-hidden="true" decoding="async">
-              </a>
-              <div class="home-product-info">
-                <a href="pages/products/dark-fantasy.html" class="home-product-title">Dark Fantasy 50ML</a>
-                <p class="home-product-family">Fresh | Woody</p>
-                <p class="home-product-price">&#8377;799 <span class="home-product-mrp">&#8377;1,499</span></p>
-                <button class="home-add-cart-btn" onclick="handleGridAdd('dark-fantasy',this)">Add to Cart</button>
-              </div>
-            </div>
-            <div class="home-product-card">
-              <a href="pages/products/spicy-oud.html" class="home-product-image-wrap">
-                <span class="home-product-badge">New</span>
-                <img class="home-product-image" src="assets/images/products/thumbnails/spicy-oud/image-1.jpg" alt="NAFUME Spicy Oud perfume 50ml" loading="lazy" decoding="async" width="600" height="600">
-                <img class="home-product-image--hover" src="assets/images/products/thumbnails/spicy-oud/image-2.jpg" alt="" loading="lazy" aria-hidden="true" decoding="async">
-              </a>
-              <div class="home-product-info">
-                <a href="pages/products/spicy-oud.html" class="home-product-title">Spicy Oud 50ML</a>
-                <p class="home-product-family">Spicy | Oud</p>
-                <p class="home-product-price">&#8377;799 <span class="home-product-mrp">&#8377;1,499</span></p>
-                <button class="home-add-cart-btn" onclick="handleGridAdd('spicy-oud',this)">Add to Cart</button>
-              </div>
-            </div>
-
-
-          </div>
+        <section class="home-product-section" id="shop-by-notes">
+          <div class="home-section-head"><h2 class="home-section-title">Shop by Notes</h2><p class="home-section-subtitle">Start with the notes you already love</p><a href="/pages/shop-by/notes.html" class="home-section-cta">View all</a></div>
+          <div class="cat-tiles"><a class="cat-tile" href="/pages/shop-by/notes-fresh-aquatic.html"><img src="/assets/images/products/thumbnails/nafume-blue/image-1.jpg" alt="" loading="lazy"><strong>Fresh &amp; Aquatic</strong><span>Citrus, sea breeze and clean air</span></a><a class="cat-tile" href="/pages/shop-by/notes-woody-aromatic.html"><img src="/assets/images/products/thumbnails/forest/image-1.jpg" alt="" loading="lazy"><strong>Woody &amp; Aromatic</strong><span>Cedar, herbs and dry woods</span></a><a class="cat-tile" href="/pages/shop-by/notes-oud-oriental.html"><img src="/assets/images/products/thumbnails/honey-oud/image-1.jpg" alt="" loading="lazy"><strong>Oud &amp; Oriental</strong><span>Deep oud with an eastern warmth</span></a><a class="cat-tile" href="/pages/shop-by/notes-gourmand-amber.html"><img src="/assets/images/products/thumbnails/cafe-date/image-1.jpg" alt="" loading="lazy"><strong>Gourmand &amp; Amber</strong><span>Vanilla, coffee and golden amber</span></a><a class="cat-tile" href="/pages/shop-by/notes-floral-fruity.html"><img src="/assets/images/products/thumbnails/black-orchid/image-1.jpg" alt="" loading="lazy"><strong>Floral &amp; Fruity</strong><span>Blooms with a juicy lift</span></a></div>
         </section>
 
-        <section class="home-product-section" id="new-fragrances-2">
-          <div class="home-section-head">
-            <h2 class="home-section-title">More New Arrivals</h2>
-          </div>
-          <div class="home-product-grid cols-3">
-
-            <!-- Seduction -->
-            <div class="home-product-card">
-              <a href="pages/products/black-orchid.html" class="home-product-image-wrap">
-                <span class="home-product-badge">New</span>
-                <img class="home-product-image" src="assets/images/products/thumbnails/black-orchid/image-1.jpg" alt="NAFUME Black Orchid perfume 50ml" loading="lazy" decoding="async" width="600" height="600">
-                <img class="home-product-image--hover" src="assets/images/products/thumbnails/black-orchid/image-2.jpg" alt="" loading="lazy" aria-hidden="true" decoding="async">
-              </a>
-              <div class="home-product-info">
-                <a href="pages/products/black-orchid.html" class="home-product-title">Black Orchid 50ML</a>
-                <p class="home-product-family">Floral | Woody</p>
-                <p class="home-product-price">&#8377;799 <span class="home-product-mrp">&#8377;1,499</span></p>
-                <button class="home-add-cart-btn" onclick="handleGridAdd('black-orchid',this)">Add to Cart</button>
-              </div>
-            </div>
-            <div class="home-product-card">
-              <a href="pages/products/nafume-blue.html" class="home-product-image-wrap">
-                <span class="home-product-badge">New</span>
-                <img class="home-product-image" src="assets/images/products/thumbnails/nafume-blue/image-1.jpg" alt="NAFUME Blue perfume 50ml" loading="lazy" decoding="async" width="600" height="600">
-                <img class="home-product-image--hover" src="assets/images/products/thumbnails/nafume-blue/image-2.jpg" alt="" loading="lazy" aria-hidden="true" decoding="async">
-              </a>
-              <div class="home-product-info">
-                <a href="pages/products/nafume-blue.html" class="home-product-title">Blue 50ML</a>
-                <p class="home-product-family">Fresh | Aquatic</p>
-                <p class="home-product-price">&#8377;799 <span class="home-product-mrp">&#8377;1,499</span></p>
-                <button class="home-add-cart-btn" onclick="handleGridAdd('nafume-blue',this)">Add to Cart</button>
-              </div>
-            </div>
-            <div class="home-product-card">
-              <a href="pages/products/cafe-date.html" class="home-product-image-wrap">
-                <span class="home-product-badge">New</span>
-                <img class="home-product-image" src="assets/images/products/thumbnails/cafe-date/image-1.jpg" alt="NAFUME Cafe Date perfume 50ml" loading="lazy" decoding="async" width="600" height="600">
-                <img class="home-product-image--hover" src="assets/images/products/thumbnails/cafe-date/image-2.jpg" alt="" loading="lazy" aria-hidden="true" decoding="async">
-              </a>
-              <div class="home-product-info">
-                <a href="pages/products/cafe-date.html" class="home-product-title">Cafe Date 50ML</a>
-                <p class="home-product-family">Gourmand | Spicy</p>
-                <p class="home-product-price">&#8377;999 <span class="home-product-mrp">&#8377;1,499</span></p>
-                <button class="home-add-cart-btn" onclick="handleGridAdd('cafe-date',this)">Add to Cart</button>
-              </div>
-            </div>
-            <div class="home-product-card">
-              <a href="pages/products/signature.html" class="home-product-image-wrap">
-                <span class="home-product-badge">New</span>
-                <img class="home-product-image" src="assets/images/products/thumbnails/signature/image-1.jpg" alt="NAFUME Signature perfume 50ml" loading="lazy" decoding="async" width="600" height="600">
-                <img class="home-product-image--hover" src="assets/images/products/thumbnails/signature/image-2.jpg" alt="" loading="lazy" aria-hidden="true" decoding="async">
-              </a>
-              <div class="home-product-info">
-                <a href="pages/products/signature.html" class="home-product-title">Signature 50ML</a>
-                <p class="home-product-family">Fresh | Woody</p>
-                <p class="home-product-price">&#8377;799 <span class="home-product-mrp">&#8377;1,499</span></p>
-                <button class="home-add-cart-btn" onclick="handleGridAdd('signature',this)">Add to Cart</button>
-              </div>
-            </div>
-            <div class="home-product-card">
-              <a href="pages/products/forest.html" class="home-product-image-wrap">
-                <span class="home-product-badge">New</span>
-                <img class="home-product-image" src="assets/images/products/thumbnails/forest/image-1.jpg" alt="NAFUME Forest perfume 50ml" loading="lazy" decoding="async" width="600" height="600">
-                <img class="home-product-image--hover" src="assets/images/products/thumbnails/forest/image-2.jpg" alt="" loading="lazy" aria-hidden="true" decoding="async">
-              </a>
-              <div class="home-product-info">
-                <a href="pages/products/forest.html" class="home-product-title">Forest 50ML</a>
-                <p class="home-product-family">Green | Woody</p>
-                <p class="home-product-price">&#8377;799 <span class="home-product-mrp">&#8377;1,499</span></p>
-                <button class="home-add-cart-btn" onclick="handleGridAdd('forest',this)">Add to Cart</button>
-              </div>
-            </div>
-            <div class="home-product-card">
-              <a href="pages/products/honey-oud.html" class="home-product-image-wrap">
-                <span class="home-product-badge">New</span>
-                <img class="home-product-image" src="assets/images/products/thumbnails/honey-oud/image-1.jpg" alt="NAFUME Honey Oud perfume 50ml" loading="lazy" decoding="async" width="600" height="600">
-                <img class="home-product-image--hover" src="assets/images/products/thumbnails/honey-oud/image-2.jpg" alt="" loading="lazy" aria-hidden="true" decoding="async">
-              </a>
-              <div class="home-product-info">
-                <a href="pages/products/honey-oud.html" class="home-product-title">Honey Oud 50ML</a>
-                <p class="home-product-family">Oud | Warm</p>
-                <p class="home-product-price">&#8377;799 <span class="home-product-mrp">&#8377;1,499</span></p>
-                <button class="home-add-cart-btn" onclick="handleGridAdd('honey-oud',this)">Add to Cart</button>
-              </div>
-            </div>
-
-
-          </div>
+        <section class="home-product-section" id="shop-by-personality">
+          <div class="home-section-head"><h2 class="home-section-title">Shop by Personality</h2><p class="home-section-subtitle">Find the scent that sounds like you</p><a href="/pages/shop-by/personality.html" class="home-section-cta">View all</a></div>
+          <div class="cat-tiles"><a class="cat-tile" href="/pages/shop-by/personality-sophisticated.html"><img src="/assets/images/products/thumbnails/signature/image-1.jpg" alt="" loading="lazy"><strong>The Sophisticated One</strong><span>Refined, composed, quietly confident</span></a><a class="cat-tile" href="/pages/shop-by/personality-bold.html"><img src="/assets/images/products/thumbnails/spicy-oud/image-1.jpg" alt="" loading="lazy"><strong>The Bold &amp; Dominant</strong><span>You want to be noticed</span></a><a class="cat-tile" href="/pages/shop-by/personality-romantic.html"><img src="/assets/images/products/thumbnails/seduction/image-1.jpg" alt="" loading="lazy"><strong>The Romantic One</strong><span>Soft warmth with a lasting trail</span></a><a class="cat-tile" href="/pages/shop-by/personality-mysterious.html"><img src="/assets/images/products/thumbnails/black-orchid/image-1.jpg" alt="" loading="lazy"><strong>The Mysterious One</strong><span>Deep, unusual and hard to place</span></a><a class="cat-tile" href="/pages/shop-by/personality-energetic.html"><img src="/assets/images/products/thumbnails/fresh/image-1.jpg" alt="" loading="lazy"><strong>The Fresh &amp; Energetic One</strong><span>Bright, crisp and always on the go</span></a><a class="cat-tile" href="/pages/shop-by/personality-warm.html"><img src="/assets/images/products/thumbnails/honey-oud/image-1.jpg" alt="" loading="lazy"><strong>The Warm &amp; Charming One</strong><span>Sweet, inviting and easy to love</span></a></div>
         </section>
 
-        <section class="home-product-section" id="new-launches">
-          <div class="home-section-head">
-            <h2 class="home-section-title">New Launches</h2>
-          </div>
-          <div class="home-product-grid cols-5">
+        <section class="usp-strip" aria-label="Why shop with NAFUME"><a href="/pages/brand/about.html"><strong>Long lasting</strong><span>Made for Indian weather</span></a><a href="/pages/legal/shipping-policy.html"><strong>Free shipping</strong><span>On orders above ₹999</span></a><a href="/pages/support/faq.html"><strong>COD available</strong><span>Or pay securely online</span></a><a href="/pages/collections/build-your-own-box.html"><strong>Build a bundle</strong><span>Any 3 for ₹2,199</span></a></section>
 
-            <!-- Seduction -->
-            <div class="home-product-card">
-              <a href="pages/products/seduction.html" class="home-product-image-wrap">
-                <span class="home-product-badge">New Launch</span>
-                <img class="home-product-image" src="assets/images/products/thumbnails/Seduction/image-1.jpg" alt="NAFUME Seduction premium perfume 50ml" loading="lazy" decoding="async" width="1254" height="1254">
-                <img class="home-product-image--hover" src="assets/images/products/thumbnails/Seduction/image-2.jpg" alt="" loading="lazy" aria-hidden="true" decoding="async">
-              </a>
-              <div class="home-product-info">
-                <a href="pages/products/seduction.html" class="home-product-title">Seduction 50ML</a>
-                <p class="home-product-family">Floral | Oriental</p>
-                <p class="home-product-price">&#8377;799 <span class="home-product-mrp">&#8377;1,499</span></p>
-                <button class="home-add-cart-btn" onclick="handleGridAdd('seduction',this)">Add to Cart</button>
-              </div>
-            </div>
-
-            <!-- Dark Oud -->
-            <div class="home-product-card">
-              <a href="pages/products/dark-oud.html" class="home-product-image-wrap">
-                <span class="home-product-badge">New Launch</span>
-                <img class="home-product-image" src="assets/images/products/thumbnails/Dark%20Oud/image-1.jpg" alt="NAFUME Dark Oud premium perfume 50ml" loading="lazy" decoding="async" width="1254" height="1254">
-                <img class="home-product-image--hover" src="assets/images/products/thumbnails/Dark%20Oud/image-2.jpg" alt="" loading="lazy" aria-hidden="true" decoding="async">
-              </a>
-              <div class="home-product-info">
-                <a href="pages/products/dark-oud.html" class="home-product-title">Dark Oud 50ML</a>
-                <p class="home-product-family">Woody | Oud</p>
-                <p class="home-product-price">&#8377;799 <span class="home-product-mrp">&#8377;1,499</span></p>
-                <button class="home-add-cart-btn" onclick="handleGridAdd('dark-oud',this)">Add to Cart</button>
-              </div>
-            </div>
-
-            <!-- Red Spirit -->
-            <div class="home-product-card">
-              <a href="pages/products/red-spirit.html" class="home-product-image-wrap">
-                <span class="home-product-badge">New Launch</span>
-                <img class="home-product-image" src="assets/images/products/thumbnails/Red%20Spirit/image-1.jpg" alt="NAFUME Red Spirit premium perfume 50ml" loading="lazy" decoding="async" width="1254" height="1254">
-                <img class="home-product-image--hover" src="assets/images/products/thumbnails/Red%20Spirit/image-2.jpg" alt="" loading="lazy" aria-hidden="true" decoding="async">
-              </a>
-              <div class="home-product-info">
-                <a href="pages/products/red-spirit.html" class="home-product-title">Red Spirit 50ML</a>
-                <p class="home-product-family">Spicy | Aromatic</p>
-                <p class="home-product-price">&#8377;799 <span class="home-product-mrp">&#8377;1,499</span></p>
-                <button class="home-add-cart-btn" onclick="handleGridAdd('red-spirit',this)">Add to Cart</button>
-              </div>
-            </div>
-
-            <!-- Aqua Manthan -->
-            <div class="home-product-card">
-              <a href="pages/products/aqua-manthan.html" class="home-product-image-wrap">
-                <span class="home-product-badge">New Launch</span>
-                <img class="home-product-image" src="assets/images/products/thumbnails/Aqua%20Manthan/image-1.jpg" alt="NAFUME Aqua Manthan premium perfume 50ml" loading="lazy" decoding="async" width="1254" height="1254">
-                <img class="home-product-image--hover" src="assets/images/products/thumbnails/Aqua%20Manthan/image-2.jpg" alt="" loading="lazy" aria-hidden="true" decoding="async">
-              </a>
-              <div class="home-product-info">
-                <a href="pages/products/aqua-manthan.html" class="home-product-title">Aqua Manthan 50ML</a>
-                <p class="home-product-family">Fresh | Aquatic</p>
-                <p class="home-product-price">&#8377;799 <span class="home-product-mrp">&#8377;1,499</span></p>
-                <button class="home-add-cart-btn" onclick="handleGridAdd('aqua-manthan',this)">Add to Cart</button>
-              </div>
-            </div>
-
-            <!-- All Day -->
-            <div class="home-product-card">
-              <a href="pages/products/all-day-misfit.html" class="home-product-image-wrap">
-                <span class="home-product-badge">New Launch</span>
-                <img class="home-product-image" src="assets/images/products/thumbnails/All%20Day%20Misfit/image-1.jpg" alt="NAFUME All Day premium perfume 50ml" loading="lazy" decoding="async" width="1254" height="1254">
-                <img class="home-product-image--hover" src="assets/images/products/thumbnails/All%20Day%20Misfit/image-2.jpg" alt="" loading="lazy" aria-hidden="true" decoding="async">
-              </a>
-              <div class="home-product-info">
-                <a href="pages/products/all-day-misfit.html" class="home-product-title">All Day 50ML</a>
-                <p class="home-product-family">Gourmand | Woody</p>
-                <p class="home-product-price">&#8377;799 <span class="home-product-mrp">&#8377;1,499</span></p>
-                <button class="home-add-cart-btn" onclick="handleGridAdd('all-day-misfit',this)">Add to Cart</button>
-              </div>
-            </div>
-
-          </div>
-        </section>
-
-        <!-- ═══════════════════════════════════════════════════════════
-             BEST SELLERS
-        ════════════════════════════════════════════════════════════ -->
-        <section class="home-product-section" id="best-sellers">
-          <div class="home-section-head">
-            <h2 class="home-section-title">Best Sellers</h2>
-          </div>
-          <div class="home-product-grid">
-
-            <!-- Seduction — BESTSELLER -->
-            <div class="home-product-card">
-              <a href="pages/products/seduction.html" class="home-product-image-wrap">
-                <span class="home-product-badge badge-dark">Bestseller</span>
-                <img class="home-product-image" src="assets/images/products/thumbnails/Seduction/image-1.jpg" alt="NAFUME Seduction premium perfume 50ml" loading="lazy" decoding="async" width="1254" height="1254">
-                <img class="home-product-image--hover" src="assets/images/products/thumbnails/Seduction/image-2.jpg" alt="" loading="lazy" aria-hidden="true" decoding="async">
-              </a>
-              <div class="home-product-info">
-                <a href="pages/products/seduction.html" class="home-product-title">Seduction 50ML</a>
-                <p class="home-product-family">Floral | Oriental</p>
-                <p class="home-product-price">&#8377;799 <span class="home-product-mrp">&#8377;1,499</span></p>
-                <button class="home-add-cart-btn" onclick="handleGridAdd('seduction',this)">Add to Cart</button>
-              </div>
-            </div>
-
-            <!-- Dark Oud — POPULAR CHOICE -->
-            <div class="home-product-card">
-              <a href="pages/products/dark-oud.html" class="home-product-image-wrap">
-                <span class="home-product-badge badge-gold">Popular Choice</span>
-                <img class="home-product-image" src="assets/images/products/thumbnails/Dark%20Oud/image-1.jpg" alt="NAFUME Dark Oud premium perfume 50ml" loading="lazy" decoding="async" width="1254" height="1254">
-                <img class="home-product-image--hover" src="assets/images/products/thumbnails/Dark%20Oud/image-2.jpg" alt="" loading="lazy" aria-hidden="true" decoding="async">
-              </a>
-              <div class="home-product-info">
-                <a href="pages/products/dark-oud.html" class="home-product-title">Dark Oud 50ML</a>
-                <p class="home-product-family">Woody | Oud</p>
-                <p class="home-product-price">&#8377;799 <span class="home-product-mrp">&#8377;1,499</span></p>
-                <button class="home-add-cart-btn" onclick="handleGridAdd('dark-oud',this)">Add to Cart</button>
-              </div>
-            </div>
-
-            <!-- Red Spirit — POPULAR CHOICE -->
-            <div class="home-product-card">
-              <a href="pages/products/red-spirit.html" class="home-product-image-wrap">
-                <span class="home-product-badge badge-gold">Popular Choice</span>
-                <img class="home-product-image" src="assets/images/products/thumbnails/Red%20Spirit/image-1.jpg" alt="NAFUME Red Spirit premium perfume 50ml" loading="lazy" decoding="async" width="1254" height="1254">
-                <img class="home-product-image--hover" src="assets/images/products/thumbnails/Red%20Spirit/image-2.jpg" alt="" loading="lazy" aria-hidden="true" decoding="async">
-              </a>
-              <div class="home-product-info">
-                <a href="pages/products/red-spirit.html" class="home-product-title">Red Spirit 50ML</a>
-                <p class="home-product-family">Spicy | Aromatic</p>
-                <p class="home-product-price">&#8377;799 <span class="home-product-mrp">&#8377;1,499</span></p>
-                <button class="home-add-cart-btn" onclick="handleGridAdd('red-spirit',this)">Add to Cart</button>
-              </div>
-            </div>
-
-            <!-- Aqua Manthan — HIGHLY RECOMMENDED -->
-            <div class="home-product-card">
-              <a href="pages/products/aqua-manthan.html" class="home-product-image-wrap">
-                <span class="home-product-badge">Highly Recommended</span>
-                <img class="home-product-image" src="assets/images/products/thumbnails/Aqua%20Manthan/image-1.jpg" alt="NAFUME Aqua Manthan premium perfume 50ml" loading="lazy" decoding="async" width="1254" height="1254">
-                <img class="home-product-image--hover" src="assets/images/products/thumbnails/Aqua%20Manthan/image-2.jpg" alt="" loading="lazy" aria-hidden="true" decoding="async">
-              </a>
-              <div class="home-product-info">
-                <a href="pages/products/aqua-manthan.html" class="home-product-title">Aqua Manthan 50ML</a>
-                <p class="home-product-family">Fresh | Aquatic</p>
-                <p class="home-product-price">&#8377;799 <span class="home-product-mrp">&#8377;1,499</span></p>
-                <button class="home-add-cart-btn" onclick="handleGridAdd('aqua-manthan',this)">Add to Cart</button>
-              </div>
-            </div>
-
-          </div>
-        </section>
-
-        <!-- ═══════════════════════════════════════════════════════════
-             HIM
-        ════════════════════════════════════════════════════════════ -->
-        <section class="home-product-section" id="for-him">
-          <div class="home-section-head">
-            <h2 class="home-section-title">Him</h2>
-            <p class="home-section-subtitle">Discover your signature fragrance from our exclusive collection for Men</p>
-            <a href="pages/collections/perfumes-for-men.html" class="home-section-cta">Discover</a>
-          </div>
-          <div class="home-product-grid">
-
-            <!-- Dark Oud -->
-            <div class="home-product-card">
-              <a href="pages/products/dark-oud.html" class="home-product-image-wrap">
-                <span class="home-product-badge badge-gold">Popular Choice</span>
-                <img class="home-product-image" src="assets/images/products/thumbnails/Dark%20Oud/image-1.jpg" alt="NAFUME Dark Oud premium perfume 50ml" loading="lazy" decoding="async" width="1254" height="1254">
-                <img class="home-product-image--hover" src="assets/images/products/thumbnails/Dark%20Oud/image-2.jpg" alt="" loading="lazy" aria-hidden="true" decoding="async">
-              </a>
-              <div class="home-product-info">
-                <a href="pages/products/dark-oud.html" class="home-product-title">Dark Oud 50ML</a>
-                <p class="home-product-family">Woody | Oud</p>
-                <p class="home-product-price">&#8377;799 <span class="home-product-mrp">&#8377;1,499</span></p>
-                <button class="home-add-cart-btn" onclick="handleGridAdd('dark-oud',this)">Add to Cart</button>
-              </div>
-            </div>
-
-            <!-- Red Spirit -->
-            <div class="home-product-card">
-              <a href="pages/products/red-spirit.html" class="home-product-image-wrap">
-                <img class="home-product-image" src="assets/images/products/thumbnails/Red%20Spirit/image-1.jpg" alt="NAFUME Red Spirit premium perfume 50ml" loading="lazy" decoding="async" width="1254" height="1254">
-                <img class="home-product-image--hover" src="assets/images/products/thumbnails/Red%20Spirit/image-2.jpg" alt="" loading="lazy" aria-hidden="true" decoding="async">
-              </a>
-              <div class="home-product-info">
-                <a href="pages/products/red-spirit.html" class="home-product-title">Red Spirit 50ML</a>
-                <p class="home-product-family">Spicy | Aromatic</p>
-                <p class="home-product-price">&#8377;799 <span class="home-product-mrp">&#8377;1,499</span></p>
-                <button class="home-add-cart-btn" onclick="handleGridAdd('red-spirit',this)">Add to Cart</button>
-              </div>
-            </div>
-
-            <!-- Aqua Manthan -->
-            <div class="home-product-card">
-              <a href="pages/products/aqua-manthan.html" class="home-product-image-wrap">
-                <img class="home-product-image" src="assets/images/products/thumbnails/Aqua%20Manthan/image-1.jpg" alt="NAFUME Aqua Manthan premium perfume 50ml" loading="lazy" decoding="async" width="1254" height="1254">
-                <img class="home-product-image--hover" src="assets/images/products/thumbnails/Aqua%20Manthan/image-2.jpg" alt="" loading="lazy" aria-hidden="true" decoding="async">
-              </a>
-              <div class="home-product-info">
-                <a href="pages/products/aqua-manthan.html" class="home-product-title">Aqua Manthan 50ML</a>
-                <p class="home-product-family">Fresh | Aquatic</p>
-                <p class="home-product-price">&#8377;799 <span class="home-product-mrp">&#8377;1,499</span></p>
-                <button class="home-add-cart-btn" onclick="handleGridAdd('aqua-manthan',this)">Add to Cart</button>
-              </div>
-            </div>
-
-            <!-- All Day -->
-            <div class="home-product-card">
-              <a href="pages/products/all-day-misfit.html" class="home-product-image-wrap">
-                <img class="home-product-image" src="assets/images/products/thumbnails/All%20Day%20Misfit/image-1.jpg" alt="NAFUME All Day premium perfume 50ml" loading="lazy" decoding="async" width="1254" height="1254">
-                <img class="home-product-image--hover" src="assets/images/products/thumbnails/All%20Day%20Misfit/image-2.jpg" alt="" loading="lazy" aria-hidden="true" decoding="async">
-              </a>
-              <div class="home-product-info">
-                <a href="pages/products/all-day-misfit.html" class="home-product-title">All Day 50ML</a>
-                <p class="home-product-family">Gourmand | Woody</p>
-                <p class="home-product-price">&#8377;799 <span class="home-product-mrp">&#8377;1,499</span></p>
-                <button class="home-add-cart-btn" onclick="handleGridAdd('all-day-misfit',this)">Add to Cart</button>
-              </div>
-            </div>
-
-          </div>
-        </section>
-
-        <!-- ═══════════════════════════════════════════════════════════
-             HER
-        ════════════════════════════════════════════════════════════ -->
-        <section class="home-product-section" id="for-her">
-          <div class="home-section-head">
-            <h2 class="home-section-title">Her</h2>
-            <p class="home-section-subtitle">Explore our curated collection of fragrances designed for the modern women</p>
-            <a href="pages/collections/perfumes-for-women.html" class="home-section-cta">Discover</a>
-          </div>
-          <div class="home-product-grid">
-
-            <!-- Seduction — TRENDING -->
-            <div class="home-product-card">
-              <a href="pages/products/seduction.html" class="home-product-image-wrap">
-                <span class="home-product-badge badge-gold">Trending</span>
-                <img class="home-product-image" src="assets/images/products/thumbnails/Seduction/image-1.jpg" alt="NAFUME Seduction premium perfume 50ml" loading="lazy" decoding="async" width="1254" height="1254">
-                <img class="home-product-image--hover" src="assets/images/products/thumbnails/Seduction/image-2.jpg" alt="" loading="lazy" aria-hidden="true" decoding="async">
-              </a>
-              <div class="home-product-info">
-                <a href="pages/products/seduction.html" class="home-product-title">Seduction 50ML</a>
-                <p class="home-product-family">Floral | Oriental</p>
-                <p class="home-product-price">&#8377;799 <span class="home-product-mrp">&#8377;1,499</span></p>
-                <button class="home-add-cart-btn" onclick="handleGridAdd('seduction',this)">Add to Cart</button>
-              </div>
-            </div>
-
-            <!-- Aqua Manthan — BESTSELLER -->
-            <div class="home-product-card">
-              <a href="pages/products/aqua-manthan.html" class="home-product-image-wrap">
-                <span class="home-product-badge badge-dark">Bestseller</span>
-                <img class="home-product-image" src="assets/images/products/thumbnails/Aqua%20Manthan/image-1.jpg" alt="NAFUME Aqua Manthan premium perfume 50ml" loading="lazy" decoding="async" width="1254" height="1254">
-                <img class="home-product-image--hover" src="assets/images/products/thumbnails/Aqua%20Manthan/image-2.jpg" alt="" loading="lazy" aria-hidden="true" decoding="async">
-              </a>
-              <div class="home-product-info">
-                <a href="pages/products/aqua-manthan.html" class="home-product-title">Aqua Manthan 50ML</a>
-                <p class="home-product-family">Fresh | Aquatic</p>
-                <p class="home-product-price">&#8377;799 <span class="home-product-mrp">&#8377;1,499</span></p>
-                <button class="home-add-cart-btn" onclick="handleGridAdd('aqua-manthan',this)">Add to Cart</button>
-              </div>
-            </div>
-
-            <!-- Red Spirit -->
-            <div class="home-product-card">
-              <a href="pages/products/red-spirit.html" class="home-product-image-wrap">
-                <img class="home-product-image" src="assets/images/products/thumbnails/Red%20Spirit/image-1.jpg" alt="NAFUME Red Spirit premium perfume 50ml" loading="lazy" decoding="async" width="1254" height="1254">
-                <img class="home-product-image--hover" src="assets/images/products/thumbnails/Red%20Spirit/image-2.jpg" alt="" loading="lazy" aria-hidden="true" decoding="async">
-              </a>
-              <div class="home-product-info">
-                <a href="pages/products/red-spirit.html" class="home-product-title">Red Spirit 50ML</a>
-                <p class="home-product-family">Spicy | Aromatic</p>
-                <p class="home-product-price">&#8377;799 <span class="home-product-mrp">&#8377;1,499</span></p>
-                <button class="home-add-cart-btn" onclick="handleGridAdd('red-spirit',this)">Add to Cart</button>
-              </div>
-            </div>
-
-            <!-- All Day -->
-            <div class="home-product-card">
-              <a href="pages/products/all-day-misfit.html" class="home-product-image-wrap">
-                <img class="home-product-image" src="assets/images/products/thumbnails/All%20Day%20Misfit/image-1.jpg" alt="NAFUME All Day premium perfume 50ml" loading="lazy" decoding="async" width="1254" height="1254">
-                <img class="home-product-image--hover" src="assets/images/products/thumbnails/All%20Day%20Misfit/image-2.jpg" alt="" loading="lazy" aria-hidden="true" decoding="async">
-              </a>
-              <div class="home-product-info">
-                <a href="pages/products/all-day-misfit.html" class="home-product-title">All Day 50ML</a>
-                <p class="home-product-family">Gourmand | Woody</p>
-                <p class="home-product-price">&#8377;799 <span class="home-product-mrp">&#8377;1,499</span></p>
-                <button class="home-add-cart-btn" onclick="handleGridAdd('all-day-misfit',this)">Add to Cart</button>
-              </div>
-            </div>
-
-          </div>
-        </section>
-
-        <!-- ═══════════════════════════════════════════════════════════
-             SHOP BY MOOD
-        ════════════════════════════════════════════════════════════ -->
-        <section class="home-product-section mood-section" id="shop-by-mood" aria-label="Shop perfumes by mood">
-          <div class="home-section-head">
-            <h2 class="home-section-title">Shop by Mood</h2>
-            <p class="home-section-subtitle">Find the right fragrance for every occasion and personality</p>
-            <span class="mood-divider" aria-hidden="true"></span>
-          </div>
-          <div class="mood-grid">
-
-            <a href="pages/collections/perfumes-for-men.html" class="mood-card">
-              <span class="mood-icon">
-                <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                  <path d="M16 3.5 26 7 V15.5 C26 22 21.5 26 16 28.5 10.5 26 6 22 6 15.5 V7 Z"/>
-                  <path d="M16 11 C13.5 14 13.5 17 16 19 18.5 17 18.5 14 16 11 Z"/>
-                </svg>
-              </span>
-              <span class="mood-title">For Him</span>
-              <span class="mood-sub">Bold &amp; Woody</span>
-            </a>
-
-            <a href="pages/collections/perfumes-for-women.html" class="mood-card">
-              <span class="mood-icon">
-                <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                  <path d="M16 6 C12.5 6 11 9.5 13 11.5 10.5 12 10.5 15.5 13.5 16 12.5 18.5 15.5 19.5 16.5 17.5 19 19 21 16 19 13.8 21.8 13 21 9 18 10 18 7.5 17.6 6 16 6 Z"/>
-                  <path d="M16 12.5 C15 13.5 15 15 16 15.8"/>
-                  <path d="M16 18 V26"/>
-                  <path d="M16 22 C18 20.5 20.5 21 21 23.5 18.5 24 16.5 23 16 22 Z"/>
-                </svg>
-              </span>
-              <span class="mood-title">For Her</span>
-              <span class="mood-sub">Romantic &amp; Floral</span>
-            </a>
-
-            <a href="pages/collections/unisex-perfumes.html" class="mood-card">
-              <span class="mood-icon">
-                <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                  <circle cx="12.5" cy="16" r="7.5"/>
-                  <circle cx="19.5" cy="16" r="7.5"/>
-                </svg>
-              </span>
-              <span class="mood-title">Unisex</span>
-              <span class="mood-sub">Versatile Everyday</span>
-            </a>
-
-            <a href="pages/collections/office-everyday-perfumes.html" class="mood-card">
-              <span class="mood-icon">
-                <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                  <rect x="5" y="11" width="22" height="15" rx="2.5"/>
-                  <path d="M12 11 V9 C12 7.9 12.9 7 14 7 H18 C19.1 7 20 7.9 20 9 V11"/>
-                  <line x1="5" y1="17.5" x2="27" y2="17.5"/>
-                  <path d="M14 17.5 V19 H18 V17.5"/>
-                </svg>
-              </span>
-              <span class="mood-title">Office &amp; Daily</span>
-              <span class="mood-sub">Subtle &amp; Long-Lasting</span>
-            </a>
-
-            <a href="pages/collections/date-night-perfumes.html" class="mood-card">
-              <span class="mood-icon">
-                <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                  <path d="M21 7 A9.5 9.5 0 1 0 21 25 A7.5 7.5 0 1 1 21 7 Z"/>
-                  <path d="M24.2 9 24.9 10.7 26.6 11.4 24.9 12.1 24.2 13.8 23.5 12.1 21.8 11.4 23.5 10.7 Z" fill="currentColor" stroke="none"/>
-                  <path d="M25.6 16 26.1 17.1 27.2 17.6 26.1 18.1 25.6 19.2 25.1 18.1 24 17.6 25.1 17.1 Z" fill="currentColor" stroke="none"/>
-                </svg>
-              </span>
-              <span class="mood-title">Date Night</span>
-              <span class="mood-sub">Intense &amp; Romantic</span>
-            </a>
-
-            <a href="pages/collections/fresh-aquatic-perfumes.html" class="mood-card">
-              <span class="mood-icon">
-                <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                  <path d="M4 12 C7 9 9 15 12 12 15 9 17 15 20 12 23 9 25 15 28 12"/>
-                  <path d="M4 18 C7 15 9 21 12 18 15 15 17 21 20 18 23 15 25 21 28 18"/>
-                  <path d="M4 24 C7 21 9 27 12 24 15 21 17 27 20 24 23 21 25 27 28 24" opacity="0.45"/>
-                </svg>
-              </span>
-              <span class="mood-title">Fresh &amp; Aquatic</span>
-              <span class="mood-sub">Light &amp; Clean</span>
-            </a>
-
-            <a href="pages/collections/oud-intense-perfumes.html" class="mood-card">
-              <span class="mood-icon">
-                <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                  <path d="M11 15 H21 V24.5 C21 25.9 19.9 27 18.5 27 H13.5 C12.1 27 11 25.9 11 24.5 Z"/>
-                  <path d="M13.5 15 V12 H18.5 V15"/>
-                  <rect x="14" y="8.5" width="4" height="3" rx="0.6"/>
-                  <path d="M15 8.5 C14 6.5 16 5.5 15 3.5"/>
-                  <path d="M17.5 8.5 C18.5 6.5 16.5 5.5 17.5 3.5"/>
-                  <line x1="13.5" y1="20" x2="18.5" y2="20"/>
-                </svg>
-              </span>
-              <span class="mood-title">Oud &amp; Intense</span>
-              <span class="mood-sub">Rich &amp; Powerful</span>
-            </a>
-
-          </div>
-        </section>
-
-        <!-- ═══════════════════════════════════════════════════════════
-             FRAGRANCE FINDER — entry point, sits directly under Shop by
-             Mood because it answers the same question ("which one is
-             for me?") for shoppers who don't already know their mood.
-        ════════════════════════════════════════════════════════════ -->
-        <section class="nf-quiz-teaser" id="fragrance-finder" aria-label="Fragrance finder quiz">
-          <div class="nf-quiz-teaser-inner">
-            <p class="nf-quiz-teaser-eyebrow">Not sure where to start?</p>
-            <h2 class="nf-quiz-teaser-title">Find your fragrance in 5 questions</h2>
-            <p class="nf-quiz-teaser-sub">
-              Tell us your mood, your occasion and how much presence you like — we'll
-              match you with the NAFUME scent that fits. No account needed.
-            </p>
-            <a class="nf-quiz-teaser-cta" href="/fragrance-finder.html">
-              <span class="material-symbols-outlined" style="font-size:18px;">auto_awesome</span>
-              Take the fragrance quiz
-            </a>
-          </div>
-        </section>
-
-        <!-- ═══════════════════════════════════════════════════════════
-             WHY NAFUME
-        ════════════════════════════════════════════════════════════ -->
-        <section class="why-nafume-section" id="why-nafume" aria-label="Why choose NAFUME perfumes">
-          <div class="why-nafume-inner">
-
-            <!-- Left: premium visual (hover image swap) -->
-            <div class="why-visual">
-              <img class="why-visual-img" src="assets/images/products/thumbnails/Dark%20Oud/image-1.jpg" alt="NAFUME premium perfume craftsmanship" loading="lazy" decoding="async">
-              <img class="why-visual-img--hover" src="assets/images/products/thumbnails/Dark%20Oud/image-2.jpg" alt="" loading="lazy" aria-hidden="true" decoding="async">
-            </div>
-
-            <!-- Right: editorial content -->
-            <div class="why-content">
-              <p class="why-eyebrow"><span class="why-eyebrow-rule"></span>The NAFUME Difference</p>
-              <h2 class="why-heading">Why NAFUME</h2>
-              <p class="why-intro">
-                Designing a fragrance is an act of architecture. We build for the realities of Indian life — the warmth of the sun, the weight of the monsoon, the long workdays and the evening plans. Every scent is made to feel present and wearable from the first spray to the final dry-down.
-              </p>
-
-              <div class="why-benefits">
-                <div class="why-benefit">
-                  <p class="why-benefit-title"><span class="why-benefit-num">01</span>Built for Indian Weather</p>
-                  <p class="why-benefit-text">Formulated to perform in heat and humidity — engineered for our climate, not for European winters.</p>
-                </div>
-                <div class="why-benefit">
-                  <p class="why-benefit-title"><span class="why-benefit-num">02</span>Highly Concentrated</p>
-                  <p class="why-benefit-text">A high perfume-oil concentration means fewer sprays and longer wear — true luxury at &#8377;799.</p>
-                </div>
-                <div class="why-benefit">
-                  <p class="why-benefit-title"><span class="why-benefit-num">03</span>Clean Ingredients</p>
-                  <p class="why-benefit-text">Phthalate-free, triclosan-free, and never tested on animals. Gentle on skin, considered in every detail.</p>
-                </div>
-                <div class="why-benefit">
-                  <p class="why-benefit-title"><span class="why-benefit-num">04</span>WhatsApp Ordering</p>
-                  <p class="why-benefit-text">Add to cart on site, confirm on WhatsApp — simple and direct. Pan-India delivery in 3&ndash;7 days.</p>
-                </div>
-              </div>
-
-              <a href="pages/collections/shop.html" class="why-cta">
-                Explore the Collection
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" xmlns="http://www.w3.org/2000/svg"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-              </a>
-            </div>
-
-          </div>
-        </section>
-
-        <!-- ═══════════════════════════════════════════════════════════
-             TRUST MARQUEE + REVIEWS
-        ════════════════════════════════════════════════════════════ -->
-
-        <!-- TRUST ICONS MARQUEE -->
         <section class="trust-marquee-section" aria-label="Quality certifications">
           <div class="trust-marquee">
             <div class="trust-marquee-track">
@@ -1240,7 +638,6 @@
           </div><!-- end .trust-marquee -->
         </section>
 
-        <!-- CUSTOMER REVIEWS -->
         <section class="reviews-section">
           <h2 class="reviews-heading">WHAT CUSTOMERS ARE SAYING</h2>
           <div class="reviews-grid">
@@ -1253,7 +650,7 @@
               <p class="review-text">This smells exactly like they have described. It smells so premium and beautifully balanced. Packaging is well-thought out and the spray quality is good.</p>
               <hr class="review-divider">
               <div class="review-product">
-                <img class="review-product-thumb" src="assets/images/products/thumbnails/Seduction/SEDUCTION%20(1).jpg" alt="NAFUME Seduction perfume" loading="lazy">
+                <img class="review-product-thumb" src="assets/images/products/thumbnails/Seduction/image-1.jpg" alt="NAFUME Seduction perfume" loading="lazy">
                 <span class="review-product-name">Seduction 50ML</span>
               </div>
             </div>
@@ -1266,7 +663,7 @@
               <p class="review-text">The notes are mixed so well, and the fragrance settles beautifully after a few minutes. It feels premium and long lasting.</p>
               <hr class="review-divider">
               <div class="review-product">
-                <img class="review-product-thumb" src="assets/images/products/thumbnails/Dark%20Oud/DARK%20OUD%20(1).jpg" alt="NAFUME Dark Oud perfume" loading="lazy">
+                <img class="review-product-thumb" src="assets/images/products/thumbnails/Dark%20Oud/image-1.jpg" alt="NAFUME Dark Oud perfume" loading="lazy">
                 <span class="review-product-name">Dark Oud 50ML</span>
               </div>
             </div>
@@ -1279,7 +676,7 @@
               <p class="review-text">I am in love with this fragrance. It never fails to pick up a compliment or two. It is quite versatile and works well for both day and evening.</p>
               <hr class="review-divider">
               <div class="review-product">
-                <img class="review-product-thumb" src="assets/images/products/thumbnails/All%20Day%20Misfit/ALL%20DAY%20(1).jpg" alt="NAFUME All Day perfume" loading="lazy">
+                <img class="review-product-thumb" src="assets/images/products/thumbnails/All%20Day%20Misfit/image-1.jpg" alt="NAFUME All Day perfume" loading="lazy">
                 <span class="review-product-name">All Day 50ML</span>
               </div>
             </div>
@@ -1292,13 +689,96 @@
               <p class="review-text">This is such a beautiful perfume. I bought it recently and the new branding looks very premium. The fragrance feels fresh, smooth and elegant.</p>
               <hr class="review-divider">
               <div class="review-product">
-                <img class="review-product-thumb" src="assets/images/products/thumbnails/Aqua%20Manthan/AQUA%20MANTHAN%20(1).jpg" alt="NAFUME Aqua Manthan perfume" loading="lazy">
+                <img class="review-product-thumb" src="assets/images/products/thumbnails/Aqua%20Manthan/image-1.jpg" alt="NAFUME Aqua Manthan perfume" loading="lazy">
                 <span class="review-product-name">Aqua Manthan 50ML</span>
               </div>
             </div>
 
           </div>
         </section>
+
+        
+
+        
+
+        
+
+        <section class="home-product-section" id="home-collections"><div class="home-section-head"><h2 class="home-section-title">Collections</h2></div><div class="cat-more cat-more--home"><a href="/pages/collections/collections.html">All Collections</a><a href="/pages/collections/gifting.html">Gifting</a><a href="/pages/collections/office-everyday-perfumes.html">Office & Everyday</a><a href="/pages/collections/date-night-perfumes.html">Date Night</a><a href="/pages/collections/fresh-aquatic-perfumes.html">Fresh & Aquatic</a><a href="/pages/collections/oud-intense-perfumes.html">Oud & Intense</a></div></section>
+
+        
+
+        <section class="why-nafume-section" id="why-nafume" aria-label="Why choose NAFUME perfumes">
+          <div class="why-nafume-inner">
+
+            <!-- Left: premium visual (hover image swap) -->
+            <div class="why-visual">
+              <img class="why-visual-img" src="assets/images/products/thumbnails/Dark%20Oud/image-1.jpg" alt="NAFUME premium perfume craftsmanship" loading="lazy" decoding="async">
+              <img class="why-visual-img--hover" src="assets/images/products/thumbnails/Dark%20Oud/image-2.jpg" alt="" loading="lazy" aria-hidden="true" decoding="async">
+            </div>
+
+            <!-- Right: editorial content -->
+            <div class="why-content">
+              <p class="why-eyebrow"><span class="why-eyebrow-rule"></span>The NAFUME Difference</p>
+              <h2 class="why-heading">Why NAFUME</h2>
+              <p class="why-intro">
+                Designing a fragrance is an act of architecture. We build for the realities of Indian life — the warmth of the sun, the weight of the monsoon, the long workdays and the evening plans. Every scent is made to feel present and wearable from the first spray to the final dry-down.
+              </p>
+
+              <div class="why-benefits">
+                <a class="why-benefit" href="/pages/guides/perfume-for-indian-weather.html">
+                  <p class="why-benefit-title"><span class="why-benefit-num">01</span>Built for Indian Weather</p>
+                  <p class="why-benefit-text">Formulated to perform in heat and humidity — engineered for our climate, not for European winters.</p>
+                </a>
+                <a class="why-benefit" href="/pages/brand/about.html">
+                  <p class="why-benefit-title"><span class="why-benefit-num">02</span>Highly Concentrated</p>
+                  <p class="why-benefit-text">A high perfume-oil concentration means fewer sprays and longer wear — true luxury at &#8377;799.</p>
+                </a>
+                <a class="why-benefit" href="/pages/brand/about.html">
+                  <p class="why-benefit-title"><span class="why-benefit-num">03</span>Clean Ingredients</p>
+                  <p class="why-benefit-text">Phthalate-free, triclosan-free, and never tested on animals. Gentle on skin, considered in every detail.</p>
+                </a>
+                <a class="why-benefit" href="/pages/support/faq.html">
+                  <p class="why-benefit-title"><span class="why-benefit-num">04</span>Easy Ordering</p>
+                  <p class="why-benefit-text">Pay online or choose cash on delivery. Pan-India delivery in 3&ndash;7 days.</p>
+                </a>
+              </div>
+
+              <a href="pages/collections/shop.html" class="why-cta">
+                Explore the Collection
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" xmlns="http://www.w3.org/2000/svg"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+
+          </div>
+        </section>
+
+        <section class="nf-quiz-teaser" id="fragrance-finder" aria-label="Fragrance finder quiz">
+          <div class="nf-quiz-teaser-inner">
+            <p class="nf-quiz-teaser-eyebrow">Not sure where to start?</p>
+            <h2 class="nf-quiz-teaser-title">Find your fragrance in 5 questions</h2>
+            <p class="nf-quiz-teaser-sub">
+              Tell us your mood, your occasion and how much presence you like — we'll
+              match you with the NAFUME scent that fits. No account needed.
+            </p>
+            <a class="nf-quiz-teaser-cta" href="/fragrance-finder.html">
+              <span class="material-symbols-outlined" style="font-size:18px;">auto_awesome</span>
+              Take the fragrance quiz
+            </a>
+          </div>
+        </section>
+
+        <!-- WATCH AND BUY SECTION -->
+        
+
+<!-- ═══════════════════════════════════════════════════════════
+             TRUST MARQUEE + REVIEWS
+        ════════════════════════════════════════════════════════════ -->
+
+        <!-- TRUST ICONS MARQUEE -->
+        
+
+        <!-- CUSTOMER REVIEWS -->
+        
 
         <!-- FAQ ACCORDION LIST -->
         <section class="nf-faq-section">
@@ -1337,7 +817,7 @@
                         <span class="material-symbols-outlined accordion-icon nf-faq-icon">expand_more</span>
                     </button>
                     <div class="accordion-content nf-faq-answer">
-                        <p>Select your fragrance, add it to cart, fill your shipping details, and confirm your order directly on WhatsApp.</p>
+                        <p>Select your fragrance, add it to cart, fill your shipping details, and pay online or choose cash on delivery.</p>
                     </div>
                 </div>
                 <div class="accordion-item nf-faq-item">
@@ -1346,7 +826,7 @@
                         <span class="material-symbols-outlined accordion-icon nf-faq-icon">expand_more</span>
                     </button>
                     <div class="accordion-content nf-faq-answer">
-                        <p>No. Payment and final confirmation are handled on WhatsApp for now.</p>
+                        <p>Yes. You can pay securely online at checkout, or choose cash on delivery.</p>
                     </div>
                 </div>
                 <div class="accordion-item nf-faq-item">
@@ -1373,7 +853,7 @@
                         <span class="material-symbols-outlined accordion-icon nf-faq-icon">expand_more</span>
                     </button>
                     <div class="accordion-content nf-faq-answer">
-                        <p>You can create a custom <a href="pages/collections/build-your-own-box.html" class="underline hover:text-accent-bronze">build-your-own box</a> with up to three fragrances and confirm it on WhatsApp. A great way to explore the full range before committing.</p>
+                        <p>You can create a custom <a href="pages/collections/build-your-own-box.html" class="underline hover:text-accent-bronze">build-your-own box</a> with up to three fragrances. A great way to explore the full range before committing.</p>
                     </div>
                 </div>
                 <div class="accordion-item nf-faq-item">
@@ -1405,7 +885,7 @@
                     <a href="pages/collections/shop.html" class="underline hover:text-accent-bronze">Shop all perfumes</a>, add your favourite to cart, and confirm your order directly on WhatsApp — a simple, trusted experience built for Indian customers. Delivery pan-India in 3–7 days. Free shipping above ₹999.
                 </p>
                 <p class="mb-4 font-light">
-                    Not sure which perfume suits you? Our <a href="pages/guides.html" class="underline hover:text-accent-bronze">fragrance guide</a> covers everything from choosing your first perfume to finding the right scent for Indian weather. Read <a href="pages/guides/perfume-for-indian-weather.html" class="underline hover:text-accent-bronze">perfume for Indian weather</a>, our <a href="pages/guides/best-perfume-for-office.html" class="underline hover:text-accent-bronze">office perfume guide</a>, or the <a href="pages/guides/how-to-choose-perfume.html" class="underline hover:text-accent-bronze">complete guide to choosing a perfume</a>.
+                    Not sure which perfume suits you? Our <a href="pages/guides/index.html" class="underline hover:text-accent-bronze">fragrance guide</a> covers everything from choosing your first perfume to finding the right scent for Indian weather. Read <a href="pages/guides/perfume-for-indian-weather.html" class="underline hover:text-accent-bronze">perfume for Indian weather</a>, our <a href="pages/guides/best-perfume-for-office.html" class="underline hover:text-accent-bronze">office perfume guide</a>, or the <a href="pages/guides/how-to-choose-perfume.html" class="underline hover:text-accent-bronze">complete guide to choosing a perfume</a>.
                 </p>
             </div>
             <button class="mt-6 text-label-sm font-semibold uppercase tracking-widest text-primary border-b border-primary hover:text-accent-bronze hover:border-accent-bronze transition-colors focus:outline-none" id="seo-toggle" onclick="toggleSeo()">Read More</button>
@@ -1426,6 +906,7 @@
     <script src="js/commerce/offer-service.js"></script>
     <script src="js/launch.js"></script>
     <script src="js/commerce/operations-service.js"></script>
+    <script src="js/home.js"></script>
     <!-- Email capture popup — exit-intent on desktop, 50% scroll everywhere.
          Suppresses itself on checkout/account pages and for returning
          customers; see js/commerce/lead-popup.js. Loaded last so it never
@@ -1443,9 +924,9 @@
                     { q: "Are NAFUME fragrances long-lasting?", a: "Yes. NAFUME perfumes are highly concentrated, long-lasting blends with a smooth dry-down, designed to perform in Indian weather." },
                     { q: "Which NAFUME perfume should I choose?", a: "Choose based on your personality and occasion. Seduction is floral and musky, Dark Oud is bold and woody, Red Spirit is spicy, Aqua Manthan is fresh and aquatic, and All Day is sweet and versatile." },
                     { q: "Are NAFUME perfumes suitable for Indian weather?", a: "Yes. NAFUME fragrances are created with Indian heat and humidity in mind, so they feel wearable and balanced through the day." },
-                    { q: "How do I order from NAFUME?", a: "Select your fragrance, add it to cart, fill your shipping details, and confirm your order directly on WhatsApp." },
+                    { q: "How do I order from NAFUME?", a: "Select your fragrance, add it to cart, fill your shipping details, and pay online or choose cash on delivery." },
                     { q: "Which NAFUME perfume is best for daily use?", a: "Aqua Manthan is a fresh, clean choice for everyday and office wear. All Day is a warmer, versatile everyday option." },
-                    { q: "Can I build a custom box?", a: "You can build a custom box with up to three fragrances and confirm it on WhatsApp." },
+                    { q: "Can I build a custom box?", a: "You can build a custom box with up to three fragrances." },
                     { q: "How can I track my order?", a: "Use the Track Order page and enter your order ID, phone number or AWB number. Courier tracking appears once your parcel is dispatched." }
                 ];
                 var faqSchema = SEO.createFAQSchema(homeFaqs);
@@ -1497,7 +978,30 @@
                 slider.addEventListener('mouseleave', start);
             }
 
+            if (slider) {
+                var x0 = null;
+                slider.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+                slider.addEventListener('touchend', function (e) {
+                    var dx = e.changedTouches[0].clientX - x0;
+                    if (Math.abs(dx) > 40) { stop(); goTo(current + (dx < 0 ? 1 : -1)); start(); }
+                }, { passive: true });
+            }
             if (slides.length > 1) start();
+        })();
+        // Each quality badge opens the page that explains it.
+        (function () {
+            var to = [[/whatsapp|cash|secure|dispatch/i, '/pages/support/faq.html'], [/shipping/i, '/pages/legal/shipping-policy.html'],
+                      [/new launch|summer/i, '/#new-launches'], [/instagram/i, 'https://www.instagram.com/nafume.official'],
+                      [/weather/i, '/pages/guides/perfume-for-indian-weather.html']];
+            var strip = document.querySelector('.trust-marquee-section');
+            if (!strip) return;
+            strip.style.cursor = 'pointer';
+            strip.addEventListener('click', function (e) {
+                var pill = e.target.closest('[class*="trust-item"], [class*="trust-pill"], [class*="marquee-item"]');
+                if (!pill) return;
+                var hit = to.filter(function (r) { return r[0].test(pill.textContent); })[0];
+                location.href = hit ? hit[1] : '/pages/brand/about.html';
+            });
         })();
 
         // ── Watch and Buy Carousel ────────────────────────────
@@ -1524,45 +1028,10 @@
                 new ResizeObserver(updateCentering).observe(carousel);
             }
 
-            // Lazy-load + play videos only once their card is actually visible
-            // within the carousel's own scroll strip (root: carousel — NOT the
-            // page viewport, since cards scrolled off to the side would still
-            // count as "in the page viewport" otherwise). Nothing downloads
-            // until a card scrolls into view; leaving view pauses (but does
-            // not discard) the video so scrolling back doesn't reload it.
-            var videos = carousel.querySelectorAll('video');
-            var visibleVideos = new Set();
 
-            function ensureLoaded(video) {
-                if (!video.src && video.dataset.videoSrc) {
-                    video.src = video.dataset.videoSrc;
-                    video.load();
-                }
-            }
-
-            // Exposed so the modal can resume exactly the videos still
-            // genuinely visible when it closes, instead of blindly playing
-            // all six regardless of whether they're loaded or on-screen.
-            window.watchCarouselResumeVisible = function () {
-                visibleVideos.forEach(function (v) { v.play().catch(function () {}); });
-            };
-
-            if ('IntersectionObserver' in window) {
-                var obs = new IntersectionObserver(function (entries) {
-                    entries.forEach(function (e) {
-                        var v = e.target;
-                        if (e.isIntersecting) {
-                            visibleVideos.add(v);
-                            ensureLoaded(v);
-                            v.play().catch(function () {});
-                        } else {
-                            visibleVideos.delete(v);
-                            v.pause();
-                        }
-                    });
-                }, { root: carousel, threshold: 0.3 });
-                videos.forEach(function (v) { obs.observe(v); });
-            }
+            /* Videos are fetched only when someone plays one (in the modal).
+               The cards show their poster image until then. */
+            window.watchCarouselResumeVisible = function () {};
         })();
 
         // ── Watch & Buy Modal ────────────────────────────────
@@ -1736,7 +1205,7 @@
                             <span class="wb-prod-name" id="wb-prod-name"></span>
                             <div class="wb-price-row">
                                 <span class="wb-price">&#8377;799</span>
-                                <span class="wb-mrp">&#8377;1499</span>
+                                <span class="wb-mrp">&#8377;1299</span>
                                 <span class="wb-off-badge">38% off</span>
                             </div>
                         </div>
