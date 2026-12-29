@@ -2126,3 +2126,8 @@ a.home-product-title:hover { color: #C5A059; }
        isn't flush against (or hidden under) the bottom edge. */
     .wb-product-bar { bottom: max(16px, calc(env(safe-area-inset-bottom) + 12px)); }
 }
+
+/* New fragrance blocks: six cards, three per row on desktop. */
+@media (min-width: 1024px) {
+    .home-product-grid.cols-3 { grid-template-columns: repeat(3, 1fr); max-width: 1080px; margin-left: auto; margin-right: auto; }
+}

@@ -1,4 +1,4 @@
-﻿/* ================================================================
+/* ================================================================
    NAFUME Artisan Luxe — launch.js
    Flow: Product Page / pages/collections/shop.html → Cart → pages/order/shipping.html → WhatsApp
    ================================================================ */
@@ -58,15 +58,18 @@ const LAUNCH_CONFIG = {
   whatsappNumber:        "918595862227",
   instagramUrl:          "https://www.instagram.com/nafume.official?igsh=djk0OHY0dnlmeXJ5",
   currency:              "₹",
-  mrp:                   1299,
+  mrp:                   1499,
   sellingPrice:          799,
-  discountLabel:         "38.5% OFF",
+  discountLabel:         "38% OFF",
   saleLabel:             "Summer Sale",
   freeShippingThreshold: 999,
   shippingCost:          99,
   shippingNote:          "Free shipping above ₹999"
 };
 window.LAUNCH_CONFIG = LAUNCH_CONFIG;
+
+// A product may carry its own selling price; otherwise the flat price applies.
+function priceOf(p) { return (p && p.price) || LAUNCH_CONFIG.sellingPrice; }
 
 // ─── Product catalogue ────────────────────────────────────────────
 const LAUNCH_PRODUCTS = [
@@ -325,6 +328,963 @@ const LAUNCH_PRODUCTS = [
     isGiftable:          true,
     isBundleEligible:    true,
     badges:              ["Cult Favourite", "Everyday Wear"]
+  },
+  {
+    "id": "vanilla-vibe",
+    "slug": "/pages/products/vanilla-vibe.html",
+    "name": "Vanilla Vibe",
+    "displayName": "VANILLA VIBE 50ML",
+    "price": 799,
+    "discountLabel": "38% OFF",
+    "edp": "Long-lasting Perfume",
+    "family": "Gourmand | Vanilla",
+    "notes": [
+      "Vanilla Tincture",
+      "Floral Notes",
+      "Sandalwood"
+    ],
+    "topNotes": "Vanilla Tincture, Vanilla Absolute",
+    "heartNotes": "Floral Notes, Bitter Almond",
+    "baseNotes": "Sandalwood, Tonka Bean Absolute",
+    "feelings": [
+      "Romantic",
+      "Sensual",
+      "Cozy",
+      "Attractive",
+      "Confident",
+      "Luxurious"
+    ],
+    "occasions": [
+      "Date Nights",
+      "Romantic Evenings",
+      "Parties",
+      "Winter",
+      "Anniversaries",
+      "Special Events"
+    ],
+    "description": "An indulgent expression of creamy sweetness and sensual sophistication. Rich vanilla blends seamlessly with delicate florals and bitter almond, while sandalwood and tonka bean create a warm, addictive and beautifully lasting fragrance.",
+    "behindPerfume": "Warm, Addictive, Irresistible. A creamy vanilla fragrance with sensual depth, crafted to leave a lasting impression long after you have left the room.",
+    "whyLove": "Warm, Addictive, Irresistible. A creamy vanilla fragrance with sensual depth, crafted to leave a lasting impression long after you have left the room.",
+    "usage": "Spray onto pulse points such as wrists, neck and behind the ears. Let it dry naturally and avoid rubbing.",
+    "image": "/assets/images/products/vanilla-vibe/01.jpg",
+    "thumbnails": [
+      "/assets/images/products/thumbnails/vanilla-vibe/image-1.jpg",
+      "/assets/images/products/thumbnails/vanilla-vibe/image-2.jpg"
+    ],
+    "gallery": [
+      "/assets/images/products/vanilla-vibe/01.jpg",
+      "/assets/images/products/vanilla-vibe/02.jpg",
+      "/assets/images/products/vanilla-vibe/03.jpg",
+      "/assets/images/products/vanilla-vibe/04.jpg",
+      "/assets/images/products/vanilla-vibe/05.jpg",
+      "/assets/images/products/vanilla-vibe/06.jpg",
+      "/assets/images/products/vanilla-vibe/07.jpg",
+      "/assets/images/products/vanilla-vibe/08.jpg"
+    ],
+    "galleryAlt": [
+      "NAFUME Vanilla Vibe 50ML perfume, image 1",
+      "NAFUME Vanilla Vibe 50ML perfume, image 2",
+      "NAFUME Vanilla Vibe 50ML perfume, image 3",
+      "NAFUME Vanilla Vibe 50ML perfume, image 4",
+      "NAFUME Vanilla Vibe 50ML perfume, image 5",
+      "NAFUME Vanilla Vibe 50ML perfume, image 6",
+      "NAFUME Vanilla Vibe 50ML perfume, image 7",
+      "NAFUME Vanilla Vibe 50ML perfume, image 8"
+    ],
+    "shopifyProductId": null,
+    "shopifyVariantId": null,
+    "collections": [
+      "new-launches",
+      "him",
+      "her",
+      "unisex",
+      "gifting",
+      "date-night"
+    ],
+    "primaryCollection": "date-night",
+    "gender": "unisex",
+    "isBestSeller": false,
+    "isNewLaunch": true,
+    "isGiftable": true,
+    "isBundleEligible": true,
+    "badges": [
+      "New"
+    ]
+  },
+  {
+    "id": "fresh",
+    "slug": "/pages/products/fresh.html",
+    "name": "Fresh",
+    "displayName": "FRESH 50ML",
+    "price": 799,
+    "discountLabel": "38% OFF",
+    "edp": "Long-lasting Perfume",
+    "family": "Fresh | Aquatic",
+    "notes": [
+      "Mandarin Orange",
+      "Sea Notes",
+      "Tonka Bean"
+    ],
+    "topNotes": "Mandarin Orange, Pear, Bergamot",
+    "heartNotes": "Sea Notes, Lavender, Cardamom",
+    "baseNotes": "Tonka Bean, Amberwood, Musk",
+    "feelings": [
+      "Fresh",
+      "Sporty",
+      "Energetic",
+      "Confident",
+      "Youthful",
+      "Adventurous"
+    ],
+    "occasions": [
+      "Daily Wear",
+      "Office",
+      "College",
+      "Gym",
+      "Summer",
+      "Casual Outings",
+      "Road Trips"
+    ],
+    "description": "A refreshing expression of modern aquatic elegance. Bright citrus, crisp fruits and invigorating sea notes blend beautifully with warm woods and musk, creating a clean, energetic and long-lasting fragrance. Freshness that stays with you throughout the day.",
+    "behindPerfume": "Fresh, Clean, Limitless. An energetic aquatic fragrance that keeps you feeling confident from morning to night. Made for those who never stop moving.",
+    "whyLove": "Fresh, Clean, Limitless. An energetic aquatic fragrance that keeps you feeling confident from morning to night. Made for those who never stop moving.",
+    "usage": "Spray onto pulse points such as wrists, neck and behind the ears. Let it dry naturally and avoid rubbing.",
+    "image": "/assets/images/products/fresh/01.jpg",
+    "thumbnails": [
+      "/assets/images/products/thumbnails/fresh/image-1.jpg",
+      "/assets/images/products/thumbnails/fresh/image-2.jpg"
+    ],
+    "gallery": [
+      "/assets/images/products/fresh/01.jpg",
+      "/assets/images/products/fresh/02.jpg",
+      "/assets/images/products/fresh/03.jpg",
+      "/assets/images/products/fresh/04.jpg",
+      "/assets/images/products/fresh/05.jpg",
+      "/assets/images/products/fresh/06.jpg",
+      "/assets/images/products/fresh/07.jpg",
+      "/assets/images/products/fresh/08.jpg"
+    ],
+    "galleryAlt": [
+      "NAFUME Fresh 50ML perfume, image 1",
+      "NAFUME Fresh 50ML perfume, image 2",
+      "NAFUME Fresh 50ML perfume, image 3",
+      "NAFUME Fresh 50ML perfume, image 4",
+      "NAFUME Fresh 50ML perfume, image 5",
+      "NAFUME Fresh 50ML perfume, image 6",
+      "NAFUME Fresh 50ML perfume, image 7",
+      "NAFUME Fresh 50ML perfume, image 8"
+    ],
+    "shopifyProductId": null,
+    "shopifyVariantId": null,
+    "collections": [
+      "new-launches",
+      "him",
+      "her",
+      "unisex",
+      "gifting",
+      "fresh-aquatic",
+      "office-wear"
+    ],
+    "primaryCollection": "fresh-aquatic",
+    "gender": "unisex",
+    "isBestSeller": false,
+    "isNewLaunch": true,
+    "isGiftable": true,
+    "isBundleEligible": true,
+    "badges": [
+      "New"
+    ]
+  },
+  {
+    "id": "lavender-oud",
+    "slug": "/pages/products/lavender-oud.html",
+    "name": "Lavender Oud",
+    "displayName": "LAVENDER OUD 50ML",
+    "price": 999,
+    "discountLabel": "33% OFF",
+    "edp": "Long-lasting Perfume",
+    "family": "Aromatic | Oud",
+    "notes": [
+      "Hyacinth",
+      "Iris",
+      "Vetiver"
+    ],
+    "topNotes": "Hyacinth, Lavender, Fruits",
+    "heartNotes": "Iris, Jasmine, Pink Pepper",
+    "baseNotes": "Vetiver, Amber, Oud, Musk",
+    "feelings": [
+      "Calm",
+      "Deep",
+      "Elegant",
+      "Spiritual",
+      "Mature",
+      "Confident"
+    ],
+    "occasions": [
+      "Evening Wear",
+      "Religious Gatherings",
+      "Office",
+      "Winter",
+      "Dinner",
+      "Special Occasions"
+    ],
+    "description": "A sophisticated composition where aromatic lavender meets the richness of precious oud. Delicate florals and subtle spices create an elegant opening, while warm amber, vetiver and musk add depth and character. A refined balance of freshness, serenity and woody intensity.",
+    "behindPerfume": "Calm on the surface, powerful underneath. A modern fusion of aromatic lavender and deep oud that balances freshness with rich woody depth.",
+    "whyLove": "Calm on the surface, powerful underneath. A modern fusion of aromatic lavender and deep oud that balances freshness with rich woody depth.",
+    "usage": "Spray onto pulse points such as wrists, neck and behind the ears. Let it dry naturally and avoid rubbing.",
+    "image": "/assets/images/products/lavender-oud/01.jpg",
+    "thumbnails": [
+      "/assets/images/products/thumbnails/lavender-oud/image-1.jpg",
+      "/assets/images/products/thumbnails/lavender-oud/image-2.jpg"
+    ],
+    "gallery": [
+      "/assets/images/products/lavender-oud/01.jpg",
+      "/assets/images/products/lavender-oud/02.jpg",
+      "/assets/images/products/lavender-oud/03.jpg",
+      "/assets/images/products/lavender-oud/04.jpg",
+      "/assets/images/products/lavender-oud/05.jpg",
+      "/assets/images/products/lavender-oud/06.jpg",
+      "/assets/images/products/lavender-oud/07.jpg",
+      "/assets/images/products/lavender-oud/08.jpg"
+    ],
+    "galleryAlt": [
+      "NAFUME Lavender Oud 50ML perfume, image 1",
+      "NAFUME Lavender Oud 50ML perfume, image 2",
+      "NAFUME Lavender Oud 50ML perfume, image 3",
+      "NAFUME Lavender Oud 50ML perfume, image 4",
+      "NAFUME Lavender Oud 50ML perfume, image 5",
+      "NAFUME Lavender Oud 50ML perfume, image 6",
+      "NAFUME Lavender Oud 50ML perfume, image 7",
+      "NAFUME Lavender Oud 50ML perfume, image 8"
+    ],
+    "shopifyProductId": null,
+    "shopifyVariantId": null,
+    "collections": [
+      "new-launches",
+      "him",
+      "her",
+      "unisex",
+      "gifting",
+      "oud-intense",
+      "office-wear"
+    ],
+    "primaryCollection": "oud-intense",
+    "gender": "unisex",
+    "isBestSeller": false,
+    "isNewLaunch": true,
+    "isGiftable": true,
+    "isBundleEligible": true,
+    "badges": [
+      "New"
+    ]
+  },
+  {
+    "id": "elite",
+    "slug": "/pages/products/elite.html",
+    "name": "Elite",
+    "displayName": "ELITE 50ML",
+    "price": 799,
+    "discountLabel": "38% OFF",
+    "edp": "Long-lasting Perfume",
+    "family": "Woody | Spicy",
+    "notes": [
+      "Italian Cypress",
+      "Sandalwood",
+      "Brazilian Rosewood"
+    ],
+    "topNotes": "Italian Cypress, Myrtle, Rose",
+    "heartNotes": "Sandalwood, Cedar",
+    "baseNotes": "Brazilian Rosewood, Spices, Amber, White Musk",
+    "feelings": [
+      "Romance",
+      "Attraction",
+      "Elegance",
+      "Confidence",
+      "Desire"
+    ],
+    "occasions": [
+      "Date Nights",
+      "Evening Walks",
+      "Weddings",
+      "Romantic Dinners",
+      "Special Occasions"
+    ],
+    "description": "A refined blend of fresh citrus, aromatic spices, soft woods and sensual oud. Elegant, romantic and effortlessly captivating, with a sophisticated depth that lingers beautifully.",
+    "behindPerfume": "Fresh woods and refined spices come together in a fragrance that feels modern, elegant and effortlessly romantic. Perfect for creating unforgettable moments.",
+    "whyLove": "Fresh woods and refined spices come together in a fragrance that feels modern, elegant and effortlessly romantic. Perfect for creating unforgettable moments.",
+    "usage": "Spray onto pulse points such as wrists, neck and behind the ears. Let it dry naturally and avoid rubbing.",
+    "image": "/assets/images/products/elite/01.jpg",
+    "thumbnails": [
+      "/assets/images/products/thumbnails/elite/image-1.jpg",
+      "/assets/images/products/thumbnails/elite/image-2.jpg"
+    ],
+    "gallery": [
+      "/assets/images/products/elite/01.jpg",
+      "/assets/images/products/elite/02.jpg",
+      "/assets/images/products/elite/03.jpg",
+      "/assets/images/products/elite/04.jpg",
+      "/assets/images/products/elite/05.jpg",
+      "/assets/images/products/elite/06.jpg",
+      "/assets/images/products/elite/07.jpg",
+      "/assets/images/products/elite/08.jpg"
+    ],
+    "galleryAlt": [
+      "NAFUME Elite 50ML perfume, image 1",
+      "NAFUME Elite 50ML perfume, image 2",
+      "NAFUME Elite 50ML perfume, image 3",
+      "NAFUME Elite 50ML perfume, image 4",
+      "NAFUME Elite 50ML perfume, image 5",
+      "NAFUME Elite 50ML perfume, image 6",
+      "NAFUME Elite 50ML perfume, image 7",
+      "NAFUME Elite 50ML perfume, image 8"
+    ],
+    "shopifyProductId": null,
+    "shopifyVariantId": null,
+    "collections": [
+      "new-launches",
+      "him",
+      "her",
+      "unisex",
+      "gifting",
+      "date-night"
+    ],
+    "primaryCollection": "date-night",
+    "gender": "unisex",
+    "isBestSeller": false,
+    "isNewLaunch": true,
+    "isGiftable": true,
+    "isBundleEligible": true,
+    "badges": [
+      "New"
+    ]
+  },
+  {
+    "id": "dark-fantasy",
+    "slug": "/pages/products/dark-fantasy.html",
+    "name": "Dark Fantasy",
+    "displayName": "DARK FANTASY 50ML",
+    "price": 799,
+    "discountLabel": "38% OFF",
+    "edp": "Long-lasting Perfume",
+    "family": "Fresh | Woody",
+    "notes": [
+      "Granny Smith Apple",
+      "Tea",
+      "White Musk"
+    ],
+    "topNotes": "Granny Smith Apple, Bitter Orange, Mandarin Orange",
+    "heartNotes": "Tea, Sea Water, Geranium, Nutmeg, Cardamom",
+    "baseNotes": "White Musk, Virginia Cedar, Sandalwood, Tonka Bean, Vetiver, Oakmoss",
+    "feelings": [
+      "Freshness",
+      "Confidence",
+      "Energy",
+      "Freedom",
+      "Sophistication"
+    ],
+    "occasions": [
+      "Office",
+      "Casual Outings",
+      "Evening Meetups",
+      "Daily Wear",
+      "Dinner Plans"
+    ],
+    "description": "A fresh and sophisticated blend of crisp apple, citrus, aromatic spices and smooth woods. Versatile yet distinctive, balancing refreshing brightness with a deep, elegant woody finish.",
+    "behindPerfume": "Modern freshness meets deep woody elegance in a versatile fragrance that delivers confidence from morning to night.",
+    "whyLove": "Modern freshness meets deep woody elegance in a versatile fragrance that delivers confidence from morning to night.",
+    "usage": "Spray onto pulse points such as wrists, neck and behind the ears. Let it dry naturally and avoid rubbing.",
+    "image": "/assets/images/products/dark-fantasy/01.jpg",
+    "thumbnails": [
+      "/assets/images/products/thumbnails/dark-fantasy/image-1.jpg",
+      "/assets/images/products/thumbnails/dark-fantasy/image-2.jpg"
+    ],
+    "gallery": [
+      "/assets/images/products/dark-fantasy/01.jpg",
+      "/assets/images/products/dark-fantasy/02.jpg",
+      "/assets/images/products/dark-fantasy/03.jpg",
+      "/assets/images/products/dark-fantasy/04.jpg",
+      "/assets/images/products/dark-fantasy/05.jpg",
+      "/assets/images/products/dark-fantasy/06.jpg",
+      "/assets/images/products/dark-fantasy/07.jpg",
+      "/assets/images/products/dark-fantasy/08.jpg"
+    ],
+    "galleryAlt": [
+      "NAFUME Dark Fantasy 50ML perfume, image 1",
+      "NAFUME Dark Fantasy 50ML perfume, image 2",
+      "NAFUME Dark Fantasy 50ML perfume, image 3",
+      "NAFUME Dark Fantasy 50ML perfume, image 4",
+      "NAFUME Dark Fantasy 50ML perfume, image 5",
+      "NAFUME Dark Fantasy 50ML perfume, image 6",
+      "NAFUME Dark Fantasy 50ML perfume, image 7",
+      "NAFUME Dark Fantasy 50ML perfume, image 8"
+    ],
+    "shopifyProductId": null,
+    "shopifyVariantId": null,
+    "collections": [
+      "new-launches",
+      "him",
+      "her",
+      "unisex",
+      "gifting",
+      "office-wear",
+      "date-night"
+    ],
+    "primaryCollection": "office-wear",
+    "gender": "unisex",
+    "isBestSeller": false,
+    "isNewLaunch": true,
+    "isGiftable": true,
+    "isBundleEligible": true,
+    "badges": [
+      "New"
+    ]
+  },
+  {
+    "id": "spicy-oud",
+    "slug": "/pages/products/spicy-oud.html",
+    "name": "Spicy Oud",
+    "displayName": "SPICY OUD 50ML",
+    "price": 799,
+    "discountLabel": "38% OFF",
+    "edp": "Long-lasting Perfume",
+    "family": "Spicy | Oud",
+    "notes": [
+      "Cardamom",
+      "Sandalwood",
+      "Vanilla"
+    ],
+    "topNotes": "Cardamom, Pink Pepper, Rosemary",
+    "heartNotes": "Sandalwood, Agarwood (Oud), Patchouli, Vetiver",
+    "baseNotes": "Vanilla, Tonka Bean, Amber",
+    "feelings": [
+      "Powerful",
+      "Luxurious",
+      "Mature",
+      "Bold",
+      "Dominant",
+      "Mysterious"
+    ],
+    "occasions": [
+      "Weddings",
+      "Parties",
+      "Date Nights",
+      "Winter",
+      "Evening Wear",
+      "Formal Events"
+    ],
+    "description": "A captivating blend of precious woods and warm spices, enriched with the depth of oud and the smoothness of amber and vanilla. Rich, powerful and beautifully sophisticated, this fragrance embodies timeless luxury with an unforgettable presence.",
+    "behindPerfume": "Bold, Powerful, Timeless. An elegant blend of rare woods and warm spices that leaves a rich, unforgettable impression wherever you go.",
+    "whyLove": "Bold, Powerful, Timeless. An elegant blend of rare woods and warm spices that leaves a rich, unforgettable impression wherever you go.",
+    "usage": "Spray onto pulse points such as wrists, neck and behind the ears. Let it dry naturally and avoid rubbing.",
+    "image": "/assets/images/products/spicy-oud/01.jpg",
+    "thumbnails": [
+      "/assets/images/products/thumbnails/spicy-oud/image-1.jpg",
+      "/assets/images/products/thumbnails/spicy-oud/image-2.jpg"
+    ],
+    "gallery": [
+      "/assets/images/products/spicy-oud/01.jpg",
+      "/assets/images/products/spicy-oud/02.jpg",
+      "/assets/images/products/spicy-oud/03.jpg",
+      "/assets/images/products/spicy-oud/04.jpg",
+      "/assets/images/products/spicy-oud/05.jpg",
+      "/assets/images/products/spicy-oud/06.jpg",
+      "/assets/images/products/spicy-oud/07.jpg",
+      "/assets/images/products/spicy-oud/08.jpg"
+    ],
+    "galleryAlt": [
+      "NAFUME Spicy Oud 50ML perfume, image 1",
+      "NAFUME Spicy Oud 50ML perfume, image 2",
+      "NAFUME Spicy Oud 50ML perfume, image 3",
+      "NAFUME Spicy Oud 50ML perfume, image 4",
+      "NAFUME Spicy Oud 50ML perfume, image 5",
+      "NAFUME Spicy Oud 50ML perfume, image 6",
+      "NAFUME Spicy Oud 50ML perfume, image 7",
+      "NAFUME Spicy Oud 50ML perfume, image 8"
+    ],
+    "shopifyProductId": null,
+    "shopifyVariantId": null,
+    "collections": [
+      "new-launches",
+      "him",
+      "her",
+      "unisex",
+      "gifting",
+      "oud-intense",
+      "date-night"
+    ],
+    "primaryCollection": "oud-intense",
+    "gender": "unisex",
+    "isBestSeller": false,
+    "isNewLaunch": true,
+    "isGiftable": true,
+    "isBundleEligible": true,
+    "badges": [
+      "New"
+    ]
+  },
+  {
+    "id": "black-orchid",
+    "slug": "/pages/products/black-orchid.html",
+    "name": "Black Orchid",
+    "displayName": "BLACK ORCHID 50ML",
+    "price": 799,
+    "discountLabel": "38% OFF",
+    "edp": "Long-lasting Perfume",
+    "family": "Floral | Woody",
+    "notes": [
+      "Truffle",
+      "Orchid",
+      "Mexican Chocolate"
+    ],
+    "topNotes": "Truffle, Gardenia, Black Currant, Ylang-Ylang, Jasmine, Bergamot, Mandarin Orange, Amalfi Lemon",
+    "heartNotes": "Orchid, Spices, Gardenia, Fruity Notes, Ylang-Ylang, Jasmine, Lotus",
+    "baseNotes": "Mexican Chocolate, Patchouli, Vanille, Incense, Amber, Sandalwood, Vetiver, White Musk",
+    "feelings": [
+      "Mystery",
+      "Luxury",
+      "Seduction",
+      "Power",
+      "Sophistication"
+    ],
+    "occasions": [
+      "Formal Events",
+      "Luxury Parties",
+      "Night Outs",
+      "Black-Tie Gatherings",
+      "Special Celebrations"
+    ],
+    "description": "A dark and captivating blend of exotic florals, warm spices, rich chocolate and deep woods. Mysterious, luxurious and unforgettable, with an intense character that leaves a powerful impression.",
+    "behindPerfume": "Dark, bold and irresistibly sophisticated. A rich floral and woody composition that creates an intense and powerful impression with every wear.",
+    "whyLove": "Dark, bold and irresistibly sophisticated. A rich floral and woody composition that creates an intense and powerful impression with every wear.",
+    "usage": "Spray onto pulse points such as wrists, neck and behind the ears. Let it dry naturally and avoid rubbing.",
+    "image": "/assets/images/products/black-orchid/01.jpg",
+    "thumbnails": [
+      "/assets/images/products/thumbnails/black-orchid/image-1.jpg",
+      "/assets/images/products/thumbnails/black-orchid/image-2.jpg"
+    ],
+    "gallery": [
+      "/assets/images/products/black-orchid/01.jpg",
+      "/assets/images/products/black-orchid/02.jpg",
+      "/assets/images/products/black-orchid/03.jpg",
+      "/assets/images/products/black-orchid/04.jpg",
+      "/assets/images/products/black-orchid/05.jpg",
+      "/assets/images/products/black-orchid/06.jpg",
+      "/assets/images/products/black-orchid/07.jpg"
+    ],
+    "galleryAlt": [
+      "NAFUME Black Orchid 50ML perfume, image 1",
+      "NAFUME Black Orchid 50ML perfume, image 2",
+      "NAFUME Black Orchid 50ML perfume, image 3",
+      "NAFUME Black Orchid 50ML perfume, image 4",
+      "NAFUME Black Orchid 50ML perfume, image 5",
+      "NAFUME Black Orchid 50ML perfume, image 6",
+      "NAFUME Black Orchid 50ML perfume, image 7"
+    ],
+    "shopifyProductId": null,
+    "shopifyVariantId": null,
+    "collections": [
+      "new-launches",
+      "him",
+      "her",
+      "unisex",
+      "gifting",
+      "date-night"
+    ],
+    "primaryCollection": "date-night",
+    "gender": "unisex",
+    "isBestSeller": false,
+    "isNewLaunch": true,
+    "isGiftable": true,
+    "isBundleEligible": true,
+    "badges": [
+      "New"
+    ]
+  },
+  {
+    "id": "nafume-blue",
+    "slug": "/pages/products/nafume-blue.html",
+    "name": "Blue",
+    "displayName": "BLUE 50ML",
+    "price": 799,
+    "discountLabel": "38% OFF",
+    "edp": "Long-lasting Perfume",
+    "family": "Fresh | Aquatic",
+    "notes": [
+      "Star Anise",
+      "Ginger",
+      "White Musk"
+    ],
+    "topNotes": "Star Anise, Lavender, Juniper Berries, Orange, Bergamot, Mandarin Orange, Basil",
+    "heartNotes": "Ginger, Orange Blossom, Lotus",
+    "baseNotes": "White Musk, Sandalwood, Benzoin",
+    "feelings": [
+      "Freshness",
+      "Energy",
+      "Freedom",
+      "Clarity",
+      "Confidence"
+    ],
+    "occasions": [
+      "Summer Days",
+      "Office Wear",
+      "Gym",
+      "Casual Outings",
+      "Weekend Trips"
+    ],
+    "description": "A fresh aquatic blend of vibrant citrus, aromatic herbs, ginger and smooth woods. Clean, energetic and effortlessly refreshing, with a crisp character that keeps you feeling fresh throughout the day.",
+    "behindPerfume": "Fresh, vibrant and energetic. A clean aquatic fragrance that brings a refreshing boost to every moment.",
+    "whyLove": "Fresh, vibrant and energetic. A clean aquatic fragrance that brings a refreshing boost to every moment.",
+    "usage": "Spray onto pulse points such as wrists, neck and behind the ears. Let it dry naturally and avoid rubbing.",
+    "image": "/assets/images/products/nafume-blue/01.jpg",
+    "thumbnails": [
+      "/assets/images/products/thumbnails/nafume-blue/image-1.jpg",
+      "/assets/images/products/thumbnails/nafume-blue/image-2.jpg"
+    ],
+    "gallery": [
+      "/assets/images/products/nafume-blue/01.jpg",
+      "/assets/images/products/nafume-blue/02.jpg",
+      "/assets/images/products/nafume-blue/03.jpg",
+      "/assets/images/products/nafume-blue/04.jpg",
+      "/assets/images/products/nafume-blue/05.jpg",
+      "/assets/images/products/nafume-blue/06.jpg",
+      "/assets/images/products/nafume-blue/07.jpg"
+    ],
+    "galleryAlt": [
+      "NAFUME Blue 50ML perfume, image 1",
+      "NAFUME Blue 50ML perfume, image 2",
+      "NAFUME Blue 50ML perfume, image 3",
+      "NAFUME Blue 50ML perfume, image 4",
+      "NAFUME Blue 50ML perfume, image 5",
+      "NAFUME Blue 50ML perfume, image 6",
+      "NAFUME Blue 50ML perfume, image 7"
+    ],
+    "shopifyProductId": null,
+    "shopifyVariantId": null,
+    "collections": [
+      "new-launches",
+      "him",
+      "her",
+      "unisex",
+      "gifting",
+      "fresh-aquatic",
+      "office-wear"
+    ],
+    "primaryCollection": "fresh-aquatic",
+    "gender": "unisex",
+    "isBestSeller": false,
+    "isNewLaunch": true,
+    "isGiftable": true,
+    "isBundleEligible": true,
+    "badges": [
+      "New"
+    ]
+  },
+  {
+    "id": "cafe-date",
+    "slug": "/pages/products/cafe-date.html",
+    "name": "Cafe Date",
+    "displayName": "CAFE DATE 50ML",
+    "price": 999,
+    "discountLabel": "33% OFF",
+    "edp": "Long-lasting Perfume",
+    "family": "Gourmand | Spicy",
+    "notes": [
+      "Cinnamon",
+      "Praline",
+      "Vanilla"
+    ],
+    "topNotes": "Cinnamon, Cardamom, Ginger",
+    "heartNotes": "Praline, Candied Fruits, White Flowers",
+    "baseNotes": "Vanilla, Coffee, Tonka Bean, Benzoin, Musk",
+    "feelings": [
+      "Comfort",
+      "Indulgence",
+      "Warmth",
+      "Attraction",
+      "Desire"
+    ],
+    "occasions": [
+      "Winter Evenings",
+      "Weddings",
+      "Festivals",
+      "Luxury Parties",
+      "Night Events"
+    ],
+    "description": "A rich blend of aromatic spices, sweet praline, creamy vanilla and addictive coffee. Warm, indulgent and irresistibly inviting, with a delicious depth that makes every moment feel more memorable.",
+    "behindPerfume": "A luxurious blend of warm spices, smooth coffee, creamy vanilla and rich amber. Bold, comforting and unforgettable, with an indulgent character.",
+    "whyLove": "A luxurious blend of warm spices, smooth coffee, creamy vanilla and rich amber. Bold, comforting and unforgettable, with an indulgent character.",
+    "usage": "Spray onto pulse points such as wrists, neck and behind the ears. Let it dry naturally and avoid rubbing.",
+    "image": "/assets/images/products/cafe-date/01.jpg",
+    "thumbnails": [
+      "/assets/images/products/thumbnails/cafe-date/image-1.jpg",
+      "/assets/images/products/thumbnails/cafe-date/image-2.jpg"
+    ],
+    "gallery": [
+      "/assets/images/products/cafe-date/01.jpg",
+      "/assets/images/products/cafe-date/02.jpg",
+      "/assets/images/products/cafe-date/03.jpg",
+      "/assets/images/products/cafe-date/04.jpg",
+      "/assets/images/products/cafe-date/05.jpg",
+      "/assets/images/products/cafe-date/06.jpg",
+      "/assets/images/products/cafe-date/07.jpg"
+    ],
+    "galleryAlt": [
+      "NAFUME Cafe Date 50ML perfume, image 1",
+      "NAFUME Cafe Date 50ML perfume, image 2",
+      "NAFUME Cafe Date 50ML perfume, image 3",
+      "NAFUME Cafe Date 50ML perfume, image 4",
+      "NAFUME Cafe Date 50ML perfume, image 5",
+      "NAFUME Cafe Date 50ML perfume, image 6",
+      "NAFUME Cafe Date 50ML perfume, image 7"
+    ],
+    "shopifyProductId": null,
+    "shopifyVariantId": null,
+    "collections": [
+      "new-launches",
+      "him",
+      "her",
+      "unisex",
+      "gifting",
+      "date-night"
+    ],
+    "primaryCollection": "date-night",
+    "gender": "unisex",
+    "isBestSeller": false,
+    "isNewLaunch": true,
+    "isGiftable": true,
+    "isBundleEligible": true,
+    "badges": [
+      "New"
+    ]
+  },
+  {
+    "id": "signature",
+    "slug": "/pages/products/signature.html",
+    "name": "Signature",
+    "displayName": "SIGNATURE 50ML",
+    "price": 799,
+    "discountLabel": "38% OFF",
+    "edp": "Long-lasting Perfume",
+    "family": "Fresh | Woody",
+    "notes": [
+      "Ambrette Seeds",
+      "Wood Sage",
+      "Driftwood"
+    ],
+    "topNotes": "Ambrette Seeds, Sea Salt",
+    "heartNotes": "Wood Sage, Red Algae, Sage",
+    "baseNotes": "Driftwood, Dry Rockrose",
+    "feelings": [
+      "Elegant",
+      "Sophisticated",
+      "Relaxed",
+      "Clean",
+      "Classy",
+      "Minimalist"
+    ],
+    "occasions": [
+      "Office",
+      "Brunch",
+      "Beach Holidays",
+      "Daytime Events",
+      "Everyday Luxury",
+      "Smart Casual"
+    ],
+    "description": "An understated expression of refined luxury. Delicate sea salt and aromatic sage blend with sophisticated woody accords, creating a beautifully balanced fragrance that feels effortlessly elegant, clean and timeless.",
+    "behindPerfume": "Quiet luxury in every spray. Fresh sea breeze meets refined woody elegance, creating a sophisticated fragrance that never tries too hard.",
+    "whyLove": "Quiet luxury in every spray. Fresh sea breeze meets refined woody elegance, creating a sophisticated fragrance that never tries too hard.",
+    "usage": "Spray onto pulse points such as wrists, neck and behind the ears. Let it dry naturally and avoid rubbing.",
+    "image": "/assets/images/products/signature/01.jpg",
+    "thumbnails": [
+      "/assets/images/products/thumbnails/signature/image-1.jpg",
+      "/assets/images/products/thumbnails/signature/image-2.jpg"
+    ],
+    "gallery": [
+      "/assets/images/products/signature/01.jpg",
+      "/assets/images/products/signature/02.jpg",
+      "/assets/images/products/signature/03.jpg",
+      "/assets/images/products/signature/04.jpg",
+      "/assets/images/products/signature/05.jpg",
+      "/assets/images/products/signature/06.jpg",
+      "/assets/images/products/signature/07.jpg"
+    ],
+    "galleryAlt": [
+      "NAFUME Signature 50ML perfume, image 1",
+      "NAFUME Signature 50ML perfume, image 2",
+      "NAFUME Signature 50ML perfume, image 3",
+      "NAFUME Signature 50ML perfume, image 4",
+      "NAFUME Signature 50ML perfume, image 5",
+      "NAFUME Signature 50ML perfume, image 6",
+      "NAFUME Signature 50ML perfume, image 7"
+    ],
+    "shopifyProductId": null,
+    "shopifyVariantId": null,
+    "collections": [
+      "new-launches",
+      "him",
+      "her",
+      "unisex",
+      "gifting",
+      "office-wear",
+      "fresh-aquatic"
+    ],
+    "primaryCollection": "office-wear",
+    "gender": "unisex",
+    "isBestSeller": false,
+    "isNewLaunch": true,
+    "isGiftable": true,
+    "isBundleEligible": true,
+    "badges": [
+      "New"
+    ]
+  },
+  {
+    "id": "forest",
+    "slug": "/pages/products/forest.html",
+    "name": "Forest",
+    "displayName": "FOREST 50ML",
+    "price": 799,
+    "discountLabel": "38% OFF",
+    "edp": "Long-lasting Perfume",
+    "family": "Green | Woody",
+    "notes": [
+      "Juniper Berries",
+      "Pine Tree Needles",
+      "Tobacco"
+    ],
+    "topNotes": "Juniper Berries, Basil, Artemisia, Caraway, Coriander, Bergamot",
+    "heartNotes": "Pine Tree Needles, Leather, Chamomile, Pepper, Carnation, Geranium, Jasmine, Rose",
+    "baseNotes": "Tobacco, Oakmoss, Patchouli, Cedar, Vetiver, Musk, Amber",
+    "feelings": [
+      "Confidence",
+      "Strength",
+      "Freedom",
+      "Adventure"
+    ],
+    "occasions": [],
+    "description": "A bold fusion of fresh greens, rugged woods, leather and earthy tobacco. Powerful yet refined, with a distinctive and lasting presence.",
+    "behindPerfume": "A powerful blend of green woods and earthy notes, reflecting confidence, strength and a commanding presence.",
+    "whyLove": "A powerful blend of green woods and earthy notes, reflecting confidence, strength and a commanding presence.",
+    "usage": "Spray onto pulse points such as wrists, neck and behind the ears. Let it dry naturally and avoid rubbing.",
+    "image": "/assets/images/products/forest/01.jpg",
+    "thumbnails": [
+      "/assets/images/products/thumbnails/forest/image-1.jpg",
+      "/assets/images/products/thumbnails/forest/image-2.jpg"
+    ],
+    "gallery": [
+      "/assets/images/products/forest/01.jpg",
+      "/assets/images/products/forest/02.jpg",
+      "/assets/images/products/forest/03.jpg",
+      "/assets/images/products/forest/04.jpg",
+      "/assets/images/products/forest/05.jpg",
+      "/assets/images/products/forest/06.jpg",
+      "/assets/images/products/forest/07.jpg"
+    ],
+    "galleryAlt": [
+      "NAFUME Forest 50ML perfume, image 1",
+      "NAFUME Forest 50ML perfume, image 2",
+      "NAFUME Forest 50ML perfume, image 3",
+      "NAFUME Forest 50ML perfume, image 4",
+      "NAFUME Forest 50ML perfume, image 5",
+      "NAFUME Forest 50ML perfume, image 6",
+      "NAFUME Forest 50ML perfume, image 7"
+    ],
+    "shopifyProductId": null,
+    "shopifyVariantId": null,
+    "collections": [
+      "new-launches",
+      "him",
+      "her",
+      "unisex",
+      "gifting"
+    ],
+    "primaryCollection": "unisex",
+    "gender": "unisex",
+    "isBestSeller": false,
+    "isNewLaunch": true,
+    "isGiftable": true,
+    "isBundleEligible": true,
+    "badges": [
+      "New"
+    ]
+  },
+  {
+    "id": "honey-oud",
+    "slug": "/pages/products/honey-oud.html",
+    "name": "Honey Oud",
+    "displayName": "HONEY OUD 50ML",
+    "price": 799,
+    "discountLabel": "38% OFF",
+    "edp": "Long-lasting Perfume",
+    "family": "Oud | Warm",
+    "notes": [
+      "Oud",
+      "Vanilla"
+    ],
+    "topNotes": "Oud, Saffron",
+    "heartNotes": "Oud, Rose",
+    "baseNotes": "Vanilla, Oud, Woody Notes, Praline",
+    "feelings": [
+      "Warmth",
+      "Luxury",
+      "Comfort",
+      "Confidence",
+      "Sophistication"
+    ],
+    "occasions": [
+      "Date Nights",
+      "Evening Outings",
+      "Winter Evenings",
+      "Romantic Dinners",
+      "Festive Celebrations"
+    ],
+    "description": "A rich blend of warm oud, golden saffron, soft rose and creamy vanilla. Smooth, luxurious and irresistibly comforting, with a refined warmth that lingers beautifully on the skin.",
+    "behindPerfume": "A warm blend of golden honey and refined woods that feels comforting yet luxurious. Smooth, elegant and effortlessly memorable.",
+    "whyLove": "A warm blend of golden honey and refined woods that feels comforting yet luxurious. Smooth, elegant and effortlessly memorable.",
+    "usage": "Spray onto pulse points such as wrists, neck and behind the ears. Let it dry naturally and avoid rubbing.",
+    "image": "/assets/images/products/honey-oud/01.jpg",
+    "thumbnails": [
+      "/assets/images/products/thumbnails/honey-oud/image-1.jpg",
+      "/assets/images/products/thumbnails/honey-oud/image-2.jpg"
+    ],
+    "gallery": [
+      "/assets/images/products/honey-oud/01.jpg",
+      "/assets/images/products/honey-oud/02.jpg",
+      "/assets/images/products/honey-oud/03.jpg",
+      "/assets/images/products/honey-oud/04.jpg",
+      "/assets/images/products/honey-oud/05.jpg",
+      "/assets/images/products/honey-oud/06.jpg",
+      "/assets/images/products/honey-oud/07.jpg"
+    ],
+    "galleryAlt": [
+      "NAFUME Honey Oud 50ML perfume, image 1",
+      "NAFUME Honey Oud 50ML perfume, image 2",
+      "NAFUME Honey Oud 50ML perfume, image 3",
+      "NAFUME Honey Oud 50ML perfume, image 4",
+      "NAFUME Honey Oud 50ML perfume, image 5",
+      "NAFUME Honey Oud 50ML perfume, image 6",
+      "NAFUME Honey Oud 50ML perfume, image 7"
+    ],
+    "shopifyProductId": null,
+    "shopifyVariantId": null,
+    "collections": [
+      "new-launches",
+      "him",
+      "her",
+      "unisex",
+      "gifting",
+      "oud-intense",
+      "date-night"
+    ],
+    "primaryCollection": "oud-intense",
+    "gender": "unisex",
+    "isBestSeller": false,
+    "isNewLaunch": true,
+    "isGiftable": true,
+    "isBundleEligible": true,
+    "badges": [
+      "New"
+    ]
   }
 ];
 window.LAUNCH_PRODUCTS = LAUNCH_PRODUCTS;
@@ -353,7 +1313,7 @@ function launchAddToCart(productId, qty) {
     launchCart.push({
       id:    productId,
       name:  product.displayName,
-      price: LAUNCH_CONFIG.sellingPrice,
+      price: priceOf(product),
       qty:   qty,
       image: product.image,
       slug:  product.slug
@@ -588,7 +1548,7 @@ function cartUpsellHtml() {
       '<div class="cart-upsell-info">' +
         '<a href="' + p.slug + '" class="cart-upsell-name">' + escapeHtml(p.name) + '</a>' +
         '<span class="cart-upsell-reason">' + escapeHtml(r.reason) + '</span>' +
-        '<span class="cart-upsell-price">' + LAUNCH_CONFIG.currency + LAUNCH_CONFIG.sellingPrice.toLocaleString("en-IN") + '</span>' +
+        '<span class="cart-upsell-price">' + LAUNCH_CONFIG.currency + priceOf(p).toLocaleString("en-IN") + '</span>' +
       '</div>' +
       '<button class="cart-upsell-add" onclick="handleUpsellAdd(\'' + p.id + '\',this)" aria-label="Add ' + escapeHtml(p.name) + '">+</button>' +
     '</div>';
@@ -694,7 +1654,7 @@ function renderLaunchGrid(containerId, products, context) {
         '<p class="prod-card-family">' + p.family + '</p>' +
         cardRatingHtml(p.id) +
         '<div class="prod-card-price">' +
-          '<span class="price-sell">&#8377;' + LAUNCH_CONFIG.sellingPrice.toLocaleString("en-IN") + '</span>' +
+          '<span class="price-sell">&#8377;' + priceOf(p).toLocaleString("en-IN") + '</span>' +
           '<span class="price-mrp">MRP &#8377;' + LAUNCH_CONFIG.mrp.toLocaleString("en-IN") + '</span>' +
         '</div>' +
         '<button class="prod-card-atc" id="atc-' + p.id + '" onclick="handleGridAdd(\'' + p.id + '\',this)">' +
@@ -850,7 +1810,7 @@ function initProductPage(productId) {
 
   // Price values
   var curr    = LAUNCH_CONFIG.currency;
-  var sellStr = LAUNCH_CONFIG.sellingPrice.toLocaleString('en-IN');
+  var sellStr = priceOf(p).toLocaleString('en-IN');
   var mrpStr  = LAUNCH_CONFIG.mrp.toLocaleString('en-IN');
 
   // ── Enhanced PDP (Fraganote-style) — applies to ALL products ───────────────
@@ -920,7 +1880,7 @@ function initProductPage(productId) {
         '<div class="product-price-block">' +
           '<span class="product-price-sell">' + curr + sellStr + '</span>' +
           '<span class="product-price-mrp">MRP ' + curr + mrpStr + '</span>' +
-          '<span class="product-price-off">' + LAUNCH_CONFIG.discountLabel + '</span>' +
+          '<span class="product-price-off">' + (p.discountLabel || LAUNCH_CONFIG.discountLabel) + '</span>' +
         '</div>' +
         '<p class="product-shipping-note">' +
           '<span class="material-symbols-outlined">local_shipping</span> ' + LAUNCH_CONFIG.shippingNote +
@@ -1032,7 +1992,7 @@ function initProductPage(productId) {
       '<div class="other-launches-wrap">' +
         '<p class="other-launches-title">' + (sameCollection.length ? 'More From This Collection' : 'Other New Launches') + '</p>' +
         '<div class="other-grid">' +
-          others.map(function(op, oi) {
+          others.slice(0, 4).map(function(op, oi) {
             var oErr = 'onerror="this.src=\'' + placeholderSrc(op.name) + '\'"';
             var oHoverSrc = getProductHoverThumbnail(op);
             var oHoverImg = oHoverSrc ? '<img class="prod-card-img prod-card-img--hover" src="' + oHoverSrc + '" alt="" loading="lazy" aria-hidden="true" decoding="async">' : '';
@@ -1047,7 +2007,7 @@ function initProductPage(productId) {
                 '<p class="prod-card-family">' + op.family + '</p>' +
                 cardRatingHtml(op.id) +
                 '<div class="prod-card-price">' +
-                  '<span class="price-sell">₹' + LAUNCH_CONFIG.sellingPrice + '</span>' +
+                  '<span class="price-sell">₹' + priceOf(op) + '</span>' +
                   '<span class="price-mrp">MRP ₹' + LAUNCH_CONFIG.mrp + '</span>' +
                 '</div>' +
                 '<button class="prod-card-atc" onclick="handleGridAdd(\'' + op.id + '\',this)">Add to Cart</button>' +
@@ -1091,7 +2051,7 @@ function buildPdpBuyBar(p) {
   if (!p || document.getElementById("pdp-buy-bar")) return;
 
   var curr = LAUNCH_CONFIG.currency;
-  var sell = LAUNCH_CONFIG.sellingPrice.toLocaleString("en-IN");
+  var sell = priceOf(p).toLocaleString("en-IN");
   var mrp  = LAUNCH_CONFIG.mrp.toLocaleString("en-IN");
 
   var bar = document.createElement("div");
@@ -1207,7 +2167,7 @@ function renderProductPairings(p) {
         '<a href="' + op.slug + '" class="prod-card-name">' + op.displayName + '</a>' +
         '<p class="prod-card-family">' + op.family + '</p>' +
         '<div class="prod-card-price">' +
-          '<span class="price-sell">' + curr + LAUNCH_CONFIG.sellingPrice.toLocaleString("en-IN") + '</span>' +
+          '<span class="price-sell">' + curr + priceOf(p).toLocaleString("en-IN") + '</span>' +
           '<span class="price-mrp">MRP ' + curr + LAUNCH_CONFIG.mrp.toLocaleString("en-IN") + '</span>' +
         '</div>' +
         '<div class="pairing-actions">' +
@@ -1333,7 +2293,7 @@ function renderProductSeoSections(p) {
 function applyProductSeo(p) {
   if (!window.SEO) return;
   try {
-    var price = LAUNCH_CONFIG.sellingPrice;
+    var price = priceOf(p);
     var productForSeo = {
       id:          p.id,
       name:        p.name,
@@ -2426,7 +3386,7 @@ function renderGlobalFooter() {
     var items = [
       ['WhatsApp Order Confirmation', 'chat'],
       ['Free Shipping Above ₹999', 'local_shipping'],
-      ['Summer Sale ₹799', 'sell'],
+      ['Summer Sale from ₹799', 'sell'],
       ['Secure Order Details', 'lock'],
       ['Premium Long-Lasting Perfume', 'water_drop'],
       ['Made for Indian Weather', 'wb_sunny'],
@@ -2523,6 +3483,18 @@ function renderGlobalFooter() {
     '      <a href="/pages/products/red-spirit.html" class="footer-link">Red Spirit</a>',
     '      <a href="/pages/products/aqua-manthan.html" class="footer-link">Aqua Manthan</a>',
     '      <a href="/pages/products/all-day-misfit.html" class="footer-link">All Day</a>',
+    '      <a href="/pages/products/vanilla-vibe.html" class="footer-link">Vanilla Vibe</a>',
+    '      <a href="/pages/products/fresh.html" class="footer-link">Fresh</a>',
+    '      <a href="/pages/products/lavender-oud.html" class="footer-link">Lavender Oud</a>',
+    '      <a href="/pages/products/elite.html" class="footer-link">Elite</a>',
+    '      <a href="/pages/products/dark-fantasy.html" class="footer-link">Dark Fantasy</a>',
+    '      <a href="/pages/products/spicy-oud.html" class="footer-link">Spicy Oud</a>',
+    '      <a href="/pages/products/black-orchid.html" class="footer-link">Black Orchid</a>',
+    '      <a href="/pages/products/nafume-blue.html" class="footer-link">Blue</a>',
+    '      <a href="/pages/products/cafe-date.html" class="footer-link">Cafe Date</a>',
+    '      <a href="/pages/products/signature.html" class="footer-link">Signature</a>',
+    '      <a href="/pages/products/forest.html" class="footer-link">Forest</a>',
+    '      <a href="/pages/products/honey-oud.html" class="footer-link">Honey Oud</a>',
     '    </div>',
     /* Column 2 — Shop by collection */
     '    <div class="footer-column">',

@@ -37,7 +37,7 @@
   var CFG       = global.COMMERCE_CONFIG || {};
   var OFFERS    = CFG.offers || {};
   var SELL      = CFG.sellingPrice || 799;
-  var MRP       = CFG.mrp || 1299;
+  var MRP       = CFG.mrp || 1499;
   var SHIP_COST = CFG.shippingCost || 99;
   var FREE_SHIP = (OFFERS.freeShipping && OFFERS.freeShipping.threshold) ||
                   CFG.freeShippingThreshold || 999;

@@ -92,12 +92,310 @@ const PRODUCTS = {
     moods: ["warm", "carefree", "unique"],
     occasions: ["everyday", "office", "evening"],
     blurb: "Lavender and bergamot melting into tonka, patchouli and tolu balsam — warm, unusual, and quietly addictive."
+  },
+  "vanilla-vibe": {
+    "id": "vanilla-vibe",
+    "name": "VANILLA VIBE 50ML",
+    "shortName": "Vanilla Vibe",
+    "price": 799,
+    "url": "/pages/products/vanilla-vibe",
+    "image": "/assets/images/products/vanilla-vibe/01.jpg",
+    "family": [
+      "gourmand"
+    ],
+    "gender": "unisex",
+    "strength": "balanced",
+    "moods": [
+      "romantic",
+      "sensual",
+      "warm"
+    ],
+    "occasions": [
+      "date-night",
+      "evening"
+    ],
+    "blurb": "An indulgent expression of creamy sweetness and sensual sophistication."
+  },
+  "fresh": {
+    "id": "fresh",
+    "name": "FRESH 50ML",
+    "shortName": "Fresh",
+    "price": 799,
+    "url": "/pages/products/fresh",
+    "image": "/assets/images/products/fresh/01.jpg",
+    "family": [
+      "fresh",
+      "aquatic"
+    ],
+    "gender": "unisex",
+    "strength": "balanced",
+    "moods": [
+      "fresh",
+      "energetic",
+      "confident"
+    ],
+    "occasions": [
+      "office",
+      "everyday",
+      "summer"
+    ],
+    "blurb": "A refreshing expression of modern aquatic elegance."
+  },
+  "lavender-oud": {
+    "id": "lavender-oud",
+    "name": "LAVENDER OUD 50ML",
+    "shortName": "Lavender Oud",
+    "price": 999,
+    "url": "/pages/products/lavender-oud",
+    "image": "/assets/images/products/lavender-oud/01.jpg",
+    "family": [
+      "oud",
+      "aromatic"
+    ],
+    "gender": "unisex",
+    "strength": "balanced",
+    "moods": [
+      "calm",
+      "elegant",
+      "confident"
+    ],
+    "occasions": [
+      "evening",
+      "office",
+      "festive"
+    ],
+    "blurb": "A sophisticated composition where aromatic lavender meets the richness of precious oud."
+  },
+  "elite": {
+    "id": "elite",
+    "name": "ELITE 50ML",
+    "shortName": "Elite",
+    "price": 799,
+    "url": "/pages/products/elite",
+    "image": "/assets/images/products/elite/01.jpg",
+    "family": [
+      "woody",
+      "spicy"
+    ],
+    "gender": "unisex",
+    "strength": "balanced",
+    "moods": [
+      "romantic",
+      "elegant",
+      "confident"
+    ],
+    "occasions": [
+      "date-night",
+      "evening",
+      "festive"
+    ],
+    "blurb": "A refined blend of fresh citrus, aromatic spices, soft woods and sensual oud."
+  },
+  "dark-fantasy": {
+    "id": "dark-fantasy",
+    "name": "DARK FANTASY 50ML",
+    "shortName": "Dark Fantasy",
+    "price": 799,
+    "url": "/pages/products/dark-fantasy",
+    "image": "/assets/images/products/dark-fantasy/01.jpg",
+    "family": [
+      "fresh",
+      "woody"
+    ],
+    "gender": "unisex",
+    "strength": "balanced",
+    "moods": [
+      "fresh",
+      "confident",
+      "energetic"
+    ],
+    "occasions": [
+      "office",
+      "everyday",
+      "evening"
+    ],
+    "blurb": "A fresh and sophisticated blend of crisp apple, citrus, aromatic spices and smooth woods."
+  },
+  "spicy-oud": {
+    "id": "spicy-oud",
+    "name": "SPICY OUD 50ML",
+    "shortName": "Spicy Oud",
+    "price": 799,
+    "url": "/pages/products/spicy-oud",
+    "image": "/assets/images/products/spicy-oud/01.jpg",
+    "family": [
+      "oud",
+      "spicy"
+    ],
+    "gender": "unisex",
+    "strength": "balanced",
+    "moods": [
+      "bold",
+      "powerful",
+      "luxurious"
+    ],
+    "occasions": [
+      "festive",
+      "date-night",
+      "evening"
+    ],
+    "blurb": "A captivating blend of precious woods and warm spices, enriched with the depth of oud and the smoothness of amber and vanilla."
+  },
+  "black-orchid": {
+    "id": "black-orchid",
+    "name": "BLACK ORCHID 50ML",
+    "shortName": "Black Orchid",
+    "price": 799,
+    "url": "/pages/products/black-orchid",
+    "image": "/assets/images/products/black-orchid/01.jpg",
+    "family": [
+      "floral",
+      "woody"
+    ],
+    "gender": "unisex",
+    "strength": "balanced",
+    "moods": [
+      "mysterious",
+      "luxurious",
+      "sensual"
+    ],
+    "occasions": [
+      "evening",
+      "festive",
+      "date-night"
+    ],
+    "blurb": "A dark and captivating blend of exotic florals, warm spices, rich chocolate and deep woods."
+  },
+  "nafume-blue": {
+    "id": "nafume-blue",
+    "name": "BLUE 50ML",
+    "shortName": "Blue",
+    "price": 799,
+    "url": "/pages/products/nafume-blue",
+    "image": "/assets/images/products/nafume-blue/01.jpg",
+    "family": [
+      "fresh",
+      "aquatic"
+    ],
+    "gender": "unisex",
+    "strength": "balanced",
+    "moods": [
+      "fresh",
+      "energetic",
+      "clean"
+    ],
+    "occasions": [
+      "summer",
+      "office",
+      "everyday"
+    ],
+    "blurb": "A fresh aquatic blend of vibrant citrus, aromatic herbs, ginger and smooth woods."
+  },
+  "cafe-date": {
+    "id": "cafe-date",
+    "name": "CAFE DATE 50ML",
+    "shortName": "Cafe Date",
+    "price": 999,
+    "url": "/pages/products/cafe-date",
+    "image": "/assets/images/products/cafe-date/01.jpg",
+    "family": [
+      "gourmand",
+      "spicy"
+    ],
+    "gender": "unisex",
+    "strength": "balanced",
+    "moods": [
+      "warm",
+      "sensual",
+      "romantic"
+    ],
+    "occasions": [
+      "evening",
+      "festive",
+      "date-night"
+    ],
+    "blurb": "A rich blend of aromatic spices, sweet praline, creamy vanilla and addictive coffee."
+  },
+  "signature": {
+    "id": "signature",
+    "name": "SIGNATURE 50ML",
+    "shortName": "Signature",
+    "price": 799,
+    "url": "/pages/products/signature",
+    "image": "/assets/images/products/signature/01.jpg",
+    "family": [
+      "fresh",
+      "woody"
+    ],
+    "gender": "unisex",
+    "strength": "balanced",
+    "moods": [
+      "elegant",
+      "clean",
+      "relaxed"
+    ],
+    "occasions": [
+      "office",
+      "everyday",
+      "summer"
+    ],
+    "blurb": "An understated expression of refined luxury."
+  },
+  "forest": {
+    "id": "forest",
+    "name": "FOREST 50ML",
+    "shortName": "Forest",
+    "price": 799,
+    "url": "/pages/products/forest",
+    "image": "/assets/images/products/forest/01.jpg",
+    "family": [
+      "woody",
+      "fresh"
+    ],
+    "gender": "unisex",
+    "strength": "balanced",
+    "moods": [
+      "bold",
+      "confident",
+      "adventurous"
+    ],
+    "occasions": [
+      "everyday",
+      "evening"
+    ],
+    "blurb": "A bold fusion of fresh greens, rugged woods, leather and earthy tobacco."
+  },
+  "honey-oud": {
+    "id": "honey-oud",
+    "name": "HONEY OUD 50ML",
+    "shortName": "Honey Oud",
+    "price": 799,
+    "url": "/pages/products/honey-oud",
+    "image": "/assets/images/products/honey-oud/01.jpg",
+    "family": [
+      "oud",
+      "gourmand"
+    ],
+    "gender": "unisex",
+    "strength": "balanced",
+    "moods": [
+      "warm",
+      "luxurious",
+      "confident"
+    ],
+    "occasions": [
+      "date-night",
+      "evening",
+      "festive"
+    ],
+    "blurb": "A rich blend of warm oud, golden saffron, soft rose and creamy vanilla."
   }
 };
 
 /* Deterministic tie-break order. When two products score identically the one
    earlier in this list wins, so the same answers always give the same result. */
-const TIEBREAK_ORDER = ["seduction", "dark-oud", "aqua-manthan", "all-day-misfit", "red-spirit"];
+const TIEBREAK_ORDER = ["seduction", "dark-oud", "aqua-manthan", "all-day-misfit", "red-spirit",
+  "vanilla-vibe", "fresh", "lavender-oud", "elite", "dark-fantasy", "spicy-oud", "black-orchid", "nafume-blue", "cafe-date", "signature", "forest", "honey-oud"];
 
 function getProduct(id) {
   return Object.prototype.hasOwnProperty.call(PRODUCTS, String(id)) ? PRODUCTS[String(id)] : null;
@@ -217,16 +515,22 @@ function calculateTotals(subtotal, totalQty, giftingRequested, opts) {
   opts = opts || {};
   const prepaid = opts.prepaid !== false;
 
-  // Buy Any 3 × 50ml — price cap per group of 3 units. All five NAFUME products
-  // are bundle-eligible and identically priced, so every group of 3 costs the same.
+  // Buy Any 3 × 50ml — price cap per group of 3 units. Prices differ per product,
+  // so units are grouped cheapest first, exactly as offer-service.js does.
   let bundleDiscount = 0;
   const bundleCfg = OFFER_RULES.buyAny3;
   if (bundleCfg.enabled) {
-    const groups = Math.floor(totalQty / bundleCfg.requiredQuantity);
-    if (groups > 0) {
-      const unitPrice  = PRODUCTS["seduction"].price;    // flat NAFUME selling price
-      const groupTotal = unitPrice * bundleCfg.requiredQuantity;
-      bundleDiscount = groups * Math.max(0, groupTotal - bundleCfg.bundlePrice);
+    // With no line detail every unit is priced at the average of the subtotal.
+    const units = [];
+    (opts.lines || []).forEach(function (l) {
+      for (let i = 0; i < l.quantity; i++) units.push(l.unitPrice);
+    });
+    while (!opts.lines && units.length < totalQty) units.push(subtotal / totalQty);
+    units.sort(function (a, b) { return a - b; });
+    const need = bundleCfg.requiredQuantity;
+    for (let g = 0; g + need <= units.length; g += need) {
+      const groupTotal = units.slice(g, g + need).reduce(function (t, p) { return t + p; }, 0);
+      bundleDiscount += Math.max(0, Math.round(groupTotal) - bundleCfg.bundlePrice);
     }
   }
 
@@ -299,21 +603,21 @@ const QUIZ = [
     id: "mood",
     question: "What do you want your fragrance to say about you?",
     options: [
-      { value: "romantic",  label: "Romantic & magnetic",  tags: ["romantic"],  weights: { "seduction": 3, "dark-oud": 1, "all-day-misfit": 1 } },
-      { value: "powerful",  label: "Mysterious & powerful", tags: ["powerful"],  weights: { "dark-oud": 3, "red-spirit": 2 } },
-      { value: "fresh",     label: "Fresh & effortless",    tags: ["fresh"],     weights: { "aqua-manthan": 3, "all-day-misfit": 1 } },
-      { value: "bold",      label: "Bold & energetic",      tags: ["bold"],      weights: { "red-spirit": 3, "dark-oud": 1 } },
-      { value: "warm",      label: "Warm & comforting",     tags: ["warm"],      weights: { "all-day-misfit": 3, "seduction": 1 } }
+      { value: "romantic",  label: "Romantic & magnetic",  tags: ["romantic"],  weights: { "seduction": 3, "dark-oud": 1, "all-day-misfit": 1, "vanilla-vibe": 2, "elite": 2, "cafe-date": 2 } },
+      { value: "powerful",  label: "Mysterious & powerful", tags: ["powerful"],  weights: { "dark-oud": 3, "red-spirit": 2, "spicy-oud": 2 } },
+      { value: "fresh",     label: "Fresh & effortless",    tags: ["fresh"],     weights: { "aqua-manthan": 3, "all-day-misfit": 1, "fresh": 2, "dark-fantasy": 2, "nafume-blue": 2, "signature": 2, "forest": 2 } },
+      { value: "bold",      label: "Bold & energetic",      tags: ["bold"],      weights: { "red-spirit": 3, "dark-oud": 1, "spicy-oud": 2, "forest": 2 } },
+      { value: "warm",      label: "Warm & comforting",     tags: ["warm"],      weights: { "all-day-misfit": 3, "seduction": 1, "vanilla-vibe": 2, "cafe-date": 2, "honey-oud": 2 } }
     ]
   },
   {
     id: "occasion",
     question: "Where will you wear it most?",
     options: [
-      { value: "date-night", label: "Date nights & evenings",   tags: ["date-night", "evening"], weights: { "seduction": 3, "dark-oud": 2, "red-spirit": 1 } },
-      { value: "office",     label: "Office & everyday",        tags: ["office", "daily"],       weights: { "aqua-manthan": 3, "all-day-misfit": 2 } },
-      { value: "festive",    label: "Weddings & celebrations",  tags: ["festive"],               weights: { "dark-oud": 3, "seduction": 2 } },
-      { value: "outdoors",   label: "Gym, travel & hot days",   tags: ["summer", "travel"],      weights: { "aqua-manthan": 3, "red-spirit": 1 } },
+      { value: "date-night", label: "Date nights & evenings",   tags: ["date-night", "evening"], weights: { "seduction": 3, "dark-oud": 2, "red-spirit": 1, "vanilla-vibe": 2, "lavender-oud": 2, "elite": 2, "dark-fantasy": 2, "spicy-oud": 2, "black-orchid": 2, "cafe-date": 2, "forest": 2, "honey-oud": 2 } },
+      { value: "office",     label: "Office & everyday",        tags: ["office", "daily"],       weights: { "aqua-manthan": 3, "all-day-misfit": 2, "fresh": 2, "lavender-oud": 2, "dark-fantasy": 2, "nafume-blue": 2, "signature": 2 } },
+      { value: "festive",    label: "Weddings & celebrations",  tags: ["festive"],               weights: { "dark-oud": 3, "seduction": 2, "lavender-oud": 2, "elite": 2, "spicy-oud": 2, "black-orchid": 2, "cafe-date": 2, "honey-oud": 2 } },
+      { value: "outdoors",   label: "Gym, travel & hot days",   tags: ["summer", "travel"],      weights: { "aqua-manthan": 3, "red-spirit": 1, "fresh": 2, "nafume-blue": 2, "signature": 2 } },
       { value: "allrounder", label: "A bit of everything",      tags: ["all-rounder"],           weights: { "all-day-misfit": 3, "aqua-manthan": 1, "red-spirit": 1 } }
     ]
   },
@@ -330,11 +634,11 @@ const QUIZ = [
     id: "family",
     question: "Which of these sounds most like you?",
     options: [
-      { value: "floral",   label: "Florals & soft musk",       tags: ["floral"],   weights: { "seduction": 3 } },
-      { value: "oud",      label: "Oud, woods & leather",      tags: ["oud", "woody"], weights: { "dark-oud": 3, "all-day-misfit": 1 } },
-      { value: "fresh",    label: "Citrus & sea air",          tags: ["fresh", "aquatic"], weights: { "aqua-manthan": 3 } },
-      { value: "spicy",    label: "Spice & warm amber",        tags: ["spicy"],    weights: { "red-spirit": 3, "dark-oud": 1 } },
-      { value: "gourmand", label: "Vanilla, tonka & sweetness", tags: ["gourmand"], weights: { "all-day-misfit": 3, "seduction": 1 } },
+      { value: "floral",   label: "Florals & soft musk",       tags: ["floral"],   weights: { "seduction": 3, "black-orchid": 2 } },
+      { value: "oud",      label: "Oud, woods & leather",      tags: ["oud", "woody"], weights: { "dark-oud": 3, "all-day-misfit": 1, "lavender-oud": 2, "elite": 2, "dark-fantasy": 2, "spicy-oud": 2, "black-orchid": 2, "signature": 2, "forest": 2, "honey-oud": 2 } },
+      { value: "fresh",    label: "Citrus & sea air",          tags: ["fresh", "aquatic"], weights: { "aqua-manthan": 3, "fresh": 2, "dark-fantasy": 2, "nafume-blue": 2, "signature": 2, "forest": 2 } },
+      { value: "spicy",    label: "Spice & warm amber",        tags: ["spicy"],    weights: { "red-spirit": 3, "dark-oud": 1, "elite": 2, "spicy-oud": 2, "cafe-date": 2 } },
+      { value: "gourmand", label: "Vanilla, tonka & sweetness", tags: ["gourmand"], weights: { "all-day-misfit": 3, "seduction": 1, "vanilla-vibe": 2, "cafe-date": 2, "honey-oud": 2 } },
       { value: "unsure",   label: "Honestly, no idea",          tags: ["exploring"], weights: { "aqua-manthan": 1, "all-day-misfit": 1, "seduction": 1 } }
     ]
   },

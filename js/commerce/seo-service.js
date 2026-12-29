@@ -42,7 +42,7 @@
     facebook:    (CFG.facebookUrl  || "https://www.facebook.com/profile.php?id=61590903942862"),
     whatsapp:    (CFG.whatsappNumber || "918595862227"),
     sellingPrice: CFG.sellingPrice || 799,
-    mrp:          CFG.mrp || 1299,
+    mrp:          CFG.mrp || 1499,
     currency:     CFG.currency || "INR"
   };
 
@@ -65,7 +65,7 @@
     shop: {
       path: "/pages/collections/shop",
       title: "Shop All Perfumes Online — NAFUME Artisan Luxe",
-      description: "Browse all NAFUME Eau De Parfum fragrances by mood, scent family, gender and occasion. Fresh, oud, floral, spicy and gourmand perfumes at ₹799."
+      description: "Browse all NAFUME Eau De Parfum fragrances by mood, scent family, gender and occasion. Fresh, oud, floral, spicy and gourmand perfumes from ₹799."
     },
     collections: {
       path: "/pages/collections/collections",

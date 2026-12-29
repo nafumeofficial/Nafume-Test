@@ -40,10 +40,10 @@
 
     // ── Pricing / shipping (mirrors js/launch.js LAUNCH_CONFIG) ─────────────
     sellingPrice:          799,
-    mrp:                   1299,
+    mrp:                   1499,
     freeShippingThreshold: 999,
     shippingCost:          99,
-    defaultSaleText: "Summer Sale — ₹799 each · Free shipping above ₹999",
+    defaultSaleText: "Summer Sale — from ₹799 · Free shipping above ₹999",
 
     // ── localStorage keys ───────────────────────────────────────────────────
     storageKeys: {

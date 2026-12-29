@@ -126,7 +126,7 @@ function makeHandler(mode) {
 
   const totals = (discountQuote && discountQuote.ok)
     ? discountQuote.totals
-    : catalog.calculateTotals(priced.subtotal, priced.totalQty, giftingRequested, { prepaid: false });
+    : catalog.calculateTotals(priced.subtotal, priced.totalQty, giftingRequested, { prepaid: false, lines: priced.lines });
 
   // The amount is informational for COD (nothing is charged online now), but it
   // is still checked so the customer is never shown one total and billed another.

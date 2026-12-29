@@ -134,7 +134,7 @@ module.exports = async function handler(req, res) {
 
   const totals = (discountQuote && discountQuote.ok)
     ? discountQuote.totals
-    : catalog.calculateTotals(priced.subtotal, priced.totalQty, giftingRequested, { prepaid: true });
+    : catalog.calculateTotals(priced.subtotal, priced.totalQty, giftingRequested, { prepaid: true, lines: priced.lines });
 
   const clientAmount = Number(body.amount);
   if (!Number.isFinite(clientAmount) || clientAmount <= 0) {

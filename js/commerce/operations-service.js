@@ -62,7 +62,7 @@
   function reviews()   { return global.ReviewService || null; }
   function tracking()  { return global.TrackingService || null; }
   function products()  { return (global.LAUNCH_PRODUCTS && global.LAUNCH_PRODUCTS.length) ? global.LAUNCH_PRODUCTS : []; }
-  function cfgPrices() { return { sell: CFG.sellingPrice || 799, mrp: CFG.mrp || 1299 }; }
+  function cfgPrices() { return { sell: CFG.sellingPrice || 799, mrp: CFG.mrp || 1499 }; }
 
   // ── Orders ────────────────────────────────────────────────────────────────
   function getAllLocalOrders() {
@@ -265,7 +265,7 @@
         productId: p.id, name: p.displayName || p.name, sku: p.sku || p.id,
         inventoryQuantity: rec.inventoryQuantity, stockStatus: rec.stockStatus,
         lowStockThreshold: rec.lowStockThreshold, allowBackorder: !!rec.allowBackorder,
-        price: prices.sell, mrp: prices.mrp,
+        price: p.price || prices.sell, mrp: prices.mrp,
         lowStock: rec.stockStatus === "low_stock" || rec.stockStatus === "out_of_stock"
       };
     });

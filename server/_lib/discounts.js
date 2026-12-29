@@ -282,7 +282,7 @@ async function quote(rawCode, opts) {
   const prepaid = opts.prepaid !== false;
   const gifting = opts.giftingAddOn === true;
 
-  const base = catalog.calculateTotals(priced.subtotal, priced.totalQty, gifting, { prepaid: prepaid });
+  const base = catalog.calculateTotals(priced.subtotal, priced.totalQty, gifting, { prepaid: prepaid, lines: priced.lines });
 
   const raw = String(rawCode == null ? "" : rawCode).trim();
   if (!raw) return { ok: false, reason: "no_code", message: null, totals: base };

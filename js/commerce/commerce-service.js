@@ -31,7 +31,7 @@
   var CART_KEY   = (CFG.storageKeys && CFG.storageKeys.cart)   || "nafumeLaunchCart";
   var ORDERS_KEY = (CFG.storageKeys && CFG.storageKeys.orders) || "nafume_orders_v2";
   var SELL       = CFG.sellingPrice || 799;
-  var MRP        = CFG.mrp || 1299;
+  var MRP        = CFG.mrp || 1499;
   var FREE_SHIP  = CFG.freeShippingThreshold || 999;
   var SHIP_COST  = CFG.shippingCost || 99;
 
@@ -68,7 +68,7 @@
       collection:     "New Launch",
       size:           "50ml",
       concentration:  p.edp || "Eau De Parfum",
-      price:          SELL,
+      price:          p.price || SELL,
       mrp:            MRP,
       discountPercent: discountPercent,
       images:         (p.gallery && p.gallery.length) ? p.gallery.slice() : [p.image],

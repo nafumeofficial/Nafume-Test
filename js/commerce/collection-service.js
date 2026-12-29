@@ -13,7 +13,7 @@
       slug:        "new-launches",
       title:       "New Launches",
       subtitle:    "Our latest Eau De Parfum collection",
-      description: "The complete NAFUME debut range — 5 premium Eau De Parfum fragrances crafted for everyday confidence, special occasions, and everything in between.",
+      description: "The complete NAFUME debut range — 17 premium Eau De Parfum fragrances crafted for everyday confidence, special occasions, and everything in between.",
       badge:       "New",
       type:        "product",
       sortOrder:   1,
@@ -22,7 +22,7 @@
       seoDescription: "Explore all 5 new launch perfumes from NAFUME. Premium Eau De Parfum blends crafted for Indian weather. Shop online, confirm on WhatsApp.",
       faqItems: [
         { q: "Are these perfumes really new?", a: "Yes. All 5 fragrances are from NAFUME's debut launch — crafted fresh with premium ingredients." },
-        { q: "Do new launches have discounts?", a: "Yes. All new launch fragrances are available at ₹799 during our Summer Sale (MRP ₹1,299)." }
+        { q: "Do new launches have discounts?", a: "Yes. New launch fragrances start from ₹799 during our Summer Sale (MRP ₹1,499)." }
       ]
     },
     {
@@ -210,10 +210,10 @@
       title:            "Floral & Oud Duo",
       includedProductIds: ["seduction", "dark-oud"],
       price:            1499,
-      mrp:              2598,
-      discountPercent:  42,
+      mrp:              2998,
+      discountPercent:  50,
       description:      "The contrast that commands attention — sensual floral meets intense oud.",
-      offerText:        "Save ₹1,099",
+      offerText:        "Save ₹1,499",
       isActive:         true,
       shopifyVariantId: null
     },
@@ -222,10 +222,10 @@
       title:            "Discovery Trio",
       includedProductIds: ["seduction", "aqua-manthan", "all-day-misfit"],
       price:            2199,
-      mrp:              3897,
-      discountPercent:  43,
+      mrp:              4497,
+      discountPercent:  51,
       description:      "Three distinct personalities — find your signature from our best variety trio.",
-      offerText:        "Save ₹1,698",
+      offerText:        "Save ₹2,298",
       isActive:         true,
       shopifyVariantId: null
     },
@@ -234,10 +234,10 @@
       title:            "His Essentials Duo",
       includedProductIds: ["dark-oud", "red-spirit"],
       price:            1499,
-      mrp:              2598,
-      discountPercent:  42,
+      mrp:              2998,
+      discountPercent:  50,
       description:      "The bold man's essential pair — deep oud for evenings, fiery spice for the day.",
-      offerText:        "Save ₹1,099",
+      offerText:        "Save ₹1,499",
       isActive:         true,
       shopifyVariantId: null
     },
@@ -246,10 +246,10 @@
       title:            "All-Rounder Trio",
       includedProductIds: ["aqua-manthan", "red-spirit", "dark-oud"],
       price:            2199,
-      mrp:              3897,
-      discountPercent:  43,
+      mrp:              4497,
+      discountPercent:  51,
       description:      "Fresh for the day, spicy for the meeting, intense for the night — the complete arsenal.",
-      offerText:        "Save ₹1,698",
+      offerText:        "Save ₹2,298",
       isActive:         true,
       shopifyVariantId: null
     }
@@ -316,12 +316,12 @@
   var COLLECTION_SEO_CONTENT = {
     "new-launches": {
       seoContentTitle: "About NAFUME New Launches",
-      seoContentBody: "Our new launch range is the complete NAFUME debut — five Eau De Parfum fragrances, each with its own personality. If you are new to the brand, this is the best place to start: explore a fresh aquatic, a deep oud, a warm floral, a spicy aromatic and a sweet gourmand, all crafted for Indian weather and everyday wear. Add your favourite to cart and confirm your order on WhatsApp.",
+      seoContentBody: "Our new launch range is the complete NAFUME debut — 17 Eau De Parfum fragrances, each with its own personality. If you are new to the brand, this is the best place to start: explore a fresh aquatic, a deep oud, a warm floral, a spicy aromatic and a sweet gourmand, all crafted for Indian weather and everyday wear. Add your favourite to cart and confirm your order on WhatsApp.",
       relatedCollections: ["best-sellers", "gifting"]
     },
     "best-sellers": {
       seoContentTitle: "Why These Are Our Best Sellers",
-      seoContentBody: "These are the NAFUME fragrances customers reach for again and again. They balance a premium scent profile with reliable, long-lasting performance — the kind of perfume that earns a compliment without being overpowering. If you want a safe, well-loved first choice, start here. Each is available at ₹799 during the Summer Sale and is beautifully packaged for gifting.",
+      seoContentBody: "These are the NAFUME fragrances customers reach for again and again. They balance a premium scent profile with reliable, long-lasting performance — the kind of perfume that earns a compliment without being overpowering. If you want a safe, well-loved first choice, start here. Each is available from ₹799 during the Summer Sale and is beautifully packaged for gifting.",
       relatedCollections: ["new-launches", "him", "her"]
     },
     "him": {
